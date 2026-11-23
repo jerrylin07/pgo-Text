@@ -22398,6 +22398,9 @@ TEXT: EVOLUTION PROGRESS
 RESOURCE ID: buddy_feature_name
 TEXT: Kumpel-Abenteuer
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Bist du sicher, dass du deinem Kumpel keine Snacks mehr geben möchtest?
 
@@ -42623,6 +42626,11 @@ RESOURCE ID: gifting_error_title
 TEXT: Geschenk kann nicht verschickt werden
 
 RESOURCE ID: gifting_error_description
+TEXT: Dieser Freund kann dieses gekaufte Geschenk leider nicht erhalten. Dies kann aus unterschiedlichen Gründen passieren.
+
+Du kannst einen anderen Freund wählen, um es jetzt zu verschenken.
+
+RESOURCE ID: gifting_error_description_out
 TEXT: Es tut uns leid.
 Dein Geschenk wurde nicht zugestellt, weil der vorgesehene Empfänger das gleiche Event-Ticket erhalten hat, bevor dein Kauf abgeschlossen werden konnte. Du kannst jetzt einen anderen Freund auswählen.
 Wenn du stattdessen eine Rückzahlung möchtest, kannst du diese über deinen App Store anfordern.
@@ -63858,10 +63866,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for de-DE
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for de-DE
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -122301,10 +122309,22 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: Geschenk kann nicht verschickt werden
 
 RESOURCE ID: shop_gift_friend_ineligible_description
-TEXT: Einige Freunde können eventuell aus folgenden Gründen keine bezahlten Geschenke erhalten:
-• Sie haben bereits das Ticket, das sie erhalten sollen.
-• Jemand anderes hat ihnen bereits ein Ticket geschickt.
-• Du erfüllst nicht den erforderlichen Freundschaftslevel, um diesem Freund ein Geschenk zu kaufen.
+TEXT: Du kannst kein gekauftes Geschenk versenden, wenn der Empfänger:
+• das Ticket oder den GO-Pass-Deluxe bereits besitzt
+• das Limit für dieses Item erreicht hat
+• eine Forschung hat, die den Erhalt von Tickets verhindert
+• den Freundschaftslevel noch nicht erreicht hat
+• gekaufte Geschenke deaktiviert hat
+• Einschränkungen hat, die ihn nicht berechtigen
+• eine andere Währung verwendet (nicht unterstützt)
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
+TEXT: Es kann sein, dass du an einige Freunde keine bezahlten Geschenke schicken kannst. Das kann aus folgenden Gründen passieren:
+ • Sie besitzen das Ticket bereits.
+ • Sie haben bereits Forschung (aktiv oder abgeschlossen), die sie vom Erhalt des Geschenkes ausschließt.
+ • Jemand anderes hat ihnen bereits ein Ticket geschickt.
+ • Ihr habt nicht den Freundschaftslevel, der erforderlich ist, um euch gegenseitig Geschenke zu kaufen.
+ • Sie haben die Möglichkeit deaktiviert, bezahlte Geschenke zu erhalten.
 
 RESOURCE ID: shop_gift_friend_ineligible_description_temp
 TEXT: Du kannst kein gekauftes Geschenk versenden, wenn der Empfänger:
