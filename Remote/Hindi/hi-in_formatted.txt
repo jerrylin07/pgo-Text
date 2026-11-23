@@ -21766,6 +21766,9 @@ TEXT: विकास
 RESOURCE ID: buddy_feature_name
 TEXT: पार्टनर के साथ एडवेंचर
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: क्या आपको वाकई अपने पार्टनर को ट्रीट देना बंद करना है?
 
@@ -39635,9 +39638,14 @@ RESOURCE ID: gifting_error_title
 TEXT: Unable to Send Gift
 
 RESOURCE ID: gifting_error_description
+TEXT: खेद है, ये दोस्त इस पेमेंट वाले गफ़्टि को नहीं पा सकते। ऐसा कई कारणों से हो सकता है।
+
+आप इसे भेजने के लिए अब कोई दूसरा दोस्त चुन सकते हैं।
+
+RESOURCE ID: gifting_error_description_out
 TEXT: हमें खेद है।
-आपका गिफ़्ट डिलीवर नहीं हो सका, क्योंकि आप जिसे यह टिकट भेजना चाहते हैं उसने आपकी खरीदारी पूरी होने से पहले ही ईवेंट की टिकट हासिल कर लिया था। आप किसी अन्य दोस्त को यह भेज सकते हैं।
-इसके बजाय, अगर आपको रिफ़ंड चाहिए, तो आप app store के ज़रिए इसका अनुरोध कर सकते हैं।
+आपका गफ़्टि डलिीवर नहीं हो सका, क्योंकि आप जसिे यह टकिट भेजना चाहते हैं उसने आपकी खरीदारी पूरी होने से पहले ही ईवेंट की टकिट हासलि कर लयिा था। आप कसिी अन्य दोस्त को यह भेज सकते हैं।
+इसके बजाय, अगर आपको रफ़िंड चाहिए, तो आप app store के ज़रिए इसका अनुरोध कर सकते हैं।
 
 RESOURCE ID: gifting_error_description_temp
 TEXT: खेद है, ये दोस्त इस पेमेंट वाले गफ़्टि को नहीं पा सकते। ऐसा कई कारणों से हो सकता है।
@@ -60829,10 +60837,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for hi-IN
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for hi-IN
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -119051,10 +119059,22 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: Cannot Send Gift
 
 RESOURCE ID: shop_gift_friend_ineligible_description
-TEXT: A friend may be ineligible to receive paid gifts for the following reasons.
-• They already have the ticket you are trying to give.
-• Someone else has sent them that ticket already.
-• You do not meet the minimum Friendship level requirement to give this friend a gift.
+TEXT: हो सकता है कि आप कुछ दोस्तों को पेमेंट वाले गफ़्टि—जैसे कि आइटम, टकिट और इवेंट पास—न भेज पाएं। ऐसा इन कारणों से हो सकता है -
+
+• उनके पास वह टकिट या इवेंट पास पहले से है, या कसिी और ने उन्हें भेज दयिा है
+• उनकी कोई रसिर्च चल रही हो या पूरी हो चुकी हो, जसिके कारण वे टकिट नहीं पा सकते
+• आपकी दोस्ती का लेवल पर्याप्त नहीं है
+• उन्होंने पेमेंट वाले गफ़्टि की सेटिंग चालू नहीं की है
+• प्रतबिंधों के कारण उनका अकाउंट योग्य नहीं है
+• मुद्राओं के अलग होने कारण गफ़्टि नहीं कयिा जा सकता।
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
+TEXT: ऐसा हो सकता है कि आप कुछ दोस्तों को पेमेंट गफ़्टि न भेज पाएँ। ऐसा नम्निलखिति कारणों की वजह से हो सकता है : 
+ • उनके पास पहले से टकिट है 
+ • उनके पास पहले ही यह रसिर्च चल रही है या वे पूरी कर चुके है इसलिए आप उन्हे गफ़्टि नहीं कर सकते 
+ • कसिी ने उन्हें पहले ही टकिट भेज दयिा है 
+ • आप दोस्ती के उस न्यूनतम लेवल पर नहीं पहुँचे हैं जो इस खलिाड़ी के लिए गफ़्टि खरीदने के लिए ज़रूरी है 
+ • उन्होंने पेमेंट गफ़्टि पाने के फ़ीचर को बंद कर दयिा है
 
 RESOURCE ID: shop_gift_friend_ineligible_description_temp
 TEXT: हो सकता है कि आप कुछ दोस्तों को पेमेंट वाले गफ़्टि—जैसे कि आइटम, टकिट और इवेंट पास—न भेज पाएं। ऐसा इन कारणों से हो सकता है -

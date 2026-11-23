@@ -22024,6 +22024,9 @@ TEXT: 進化
 RESOURCE ID: buddy_feature_name
 TEXT: 和夥伴一起冒險
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: 確定不餵夥伴吃點心了嗎？
 
@@ -42180,6 +42183,11 @@ RESOURCE ID: gifting_error_title
 TEXT: 無法贈送禮物
 
 RESOURCE ID: gifting_error_description
+TEXT: 基於某些原因（有多種可能），你的朋友無法收取這份贈禮。
+
+你可以選擇其他朋友來贈送。
+
+RESOURCE ID: gifting_error_description_out
 TEXT: 很抱歉，由於贈送對象已收到其他訓練家贈送的入場券，因此未能將這張入場券送出去。
 你可以選擇將它贈送給其他朋友，或是透過應用程式商店申請退費。
 
@@ -63426,10 +63434,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for zh-TW
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for zh-TW
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星雨
@@ -122034,6 +122042,17 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: 無法贈送入場券
 
 RESOURCE ID: shop_gift_friend_ineligible_description
+TEXT: 受贈人有可能因為以下因素而無法收取贈禮。
+
+・已自行購買入場券或GO Pass豪華版
+・道具的持有數量已達到上限
+・受到進行中或已完成的調查等影響而無法收取
+・友誼等級不夠高
+・關閉了收取付費贈禮的功能
+・帳號受到了限制
+・與贈禮人使用不同的貨幣
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
 TEXT: 朋友可能因為下列理由而無法接收付費贈禮：
 • 他已經買了入場券
 • 他已經開始或完成入場券可參加的調查或挑戰

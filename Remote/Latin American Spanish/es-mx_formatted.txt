@@ -22014,6 +22014,9 @@ TEXT: EVOLUCIÓN
 RESOURCE ID: buddy_feature_name
 TEXT: Aventuras con tu compañero
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: ¿De verdad quieres dejar de darle golosinas a tu compañero?
 
@@ -39916,6 +39919,11 @@ RESOURCE ID: gifting_error_title
 TEXT: No se puede enviar el regalo
 
 RESOURCE ID: gifting_error_description
+TEXT: Desafortunadamente, esta amistad no puede recibir este regalo de pago. Esto puede ocurrir por diferentes razones.
+
+Puedes elegir a otra amistad para enviar este regalo.
+
+RESOURCE ID: gifting_error_description_out
 TEXT: Lo sentimos.
 No se pudo enviar tu regalo porque el destinatario obtuvo la misma entrada para el evento antes de que tu compra se completara. Puedes elegir a otra amistad y enviarle la entrada.
 Si prefieres obtener un reembolso, puedes solicitarlo a través de tu tienda de aplicaciones.
@@ -61063,10 +61071,10 @@ at SHA 0b3915937aff7
 Pipeline 2177475, job 26434025
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for es-MX
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for es-MX
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEOROS
@@ -118749,6 +118757,16 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: No se puede enviar el regalo
 
 RESOURCE ID: shop_gift_friend_ineligible_description
+TEXT: No puedes enviar un regalo de pago si la persona:
+• Ya tiene una entrada o un Pase de GO Deluxe
+• Alcanzó el límite para el artículo
+• Tiene una investigación activa o completa que evita que reciba la entrada
+• Tiene un nivel de amistad por debajo del requisito
+• Desactivó los regalos de pago
+• Tiene restricciones que no le permiten recibirlos
+• Usa una moneda diferente; no se permiten los regalos entre monedas diferentes
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
 TEXT: Es posible que no puedas enviar regalos pagados a algunas de tus amistades. Las razones pueden ser las siguientes:
  • Ya disponen de una entrada.
  • Ya tienen una investigación (activa o completada) que no les permite recibirlo.

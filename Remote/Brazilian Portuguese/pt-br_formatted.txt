@@ -22113,6 +22113,9 @@ TEXT: EVOLUÇÃO
 RESOURCE ID: buddy_feature_name
 TEXT: Aventura de companheiros
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Tem certeza de que não quer mais dar guloseimas ao seu companheiro?
 
@@ -42325,6 +42328,11 @@ RESOURCE ID: gifting_error_title
 TEXT: Não foi possível enviar presente
 
 RESOURCE ID: gifting_error_description
+TEXT: Infelizmente, este amigo não pode receber este presente pago. Isso pode acontecer por vários motivos.
+
+Você pode escolher outro amigo para enviar o presente agora.
+
+RESOURCE ID: gifting_error_description_out
 TEXT: Sentimos muito!
 O presente não foi entregue porque o destinatário obteve o mesmo ingresso de evento antes que sua compra pudesse ser concluída. Você pode escolher um amigo diferente para enviar o ingresso agora.
 Se quiser, você pode solicitar um reembolso na sua loja de aplicativos.
@@ -63564,10 +63572,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for pt-BR
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for pt-BR
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: CHUVA DE METEOROS
@@ -122000,10 +122008,22 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: Não foi possível enviar o ingresso
 
 RESOURCE ID: shop_gift_friend_ineligible_description
-TEXT: Alguns amigos podem não ser elegíveis para receber presentes pagos pelos seguintes motivos:
-• Eles já têm o ingresso a ser enviado.
-• Outra pessoa já lhes enviou um ingresso.
-• Você não cumpre o requisito mínimo de nível de amizade para comprar um presente para esse amigo.
+TEXT: Você não pode enviar um presente pago se o destinatário:
+• Já tiver o ingresso ou o Passe GO Deluxe
+• Tiver atingido o limite para o item
+• Tiver pesquisa ativa ou completada que impeça o recebimento do ingresso
+• Estiver abaixo do nível de Amizade exigido
+• Tiver desativado o recebimento de presentes pagos
+• Tiver alguma restrição que torne a conta inelegível
+• Usar uma moeda diferente; não é possível enviar presentes em moedas diferentes
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
+TEXT: Alguns amigos podem não ser elegíveis para receber presentes comprados pelos seguintes motivos:
+ • Eles já possuem o ingresso que será enviado.
+ • Eles já têm pesquisa (ativa ou completada) e não podem receber novamente.
+ • Eles já receberam um ingresso de outra pessoa.
+ • Você não cumpre o requisito mínimo de nível de amizade para comprar um presente para esse amigo.
+ • Eles desativaram a opção de receber presentes pagos
 
 RESOURCE ID: shop_gift_friend_ineligible_description_temp
 TEXT: Você não pode enviar um presente pago se o destinatário:

@@ -21859,6 +21859,9 @@ TEXT: EVOLVE
 RESOURCE ID: buddy_feature_name
 TEXT: Buddy Adventure
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Are you sure you want to stop giving your buddy treats?
 
@@ -42032,6 +42035,11 @@ RESOURCE ID: gifting_error_title
 TEXT: Unable to Send Gift
 
 RESOURCE ID: gifting_error_description
+TEXT: Unfortunately, this friend cannot receive this paid gift. This can happen for a variety of reasons.
+
+You can choose a new friend to send this to now.
+
+RESOURCE ID: gifting_error_description_out
 TEXT: We’re sorry.
 Your gift was not delivered because the intended recipient obtained the same event ticket before your purchase could be completed. You can choose a different friend to send this to.
 If you would like a refund instead, you can request one through the app store.
@@ -63259,10 +63267,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for en-US
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for en-US
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR SHOWER
@@ -121660,10 +121668,22 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: Cannot Send Gift
 
 RESOURCE ID: shop_gift_friend_ineligible_description
-TEXT: A friend may be ineligible to receive paid gifts for the following reasons.
-• They already have the ticket you are trying to give.
-• Someone else has sent them that ticket already.
-• You do not meet the minimum Friendship level requirement to give this friend a gift.
+TEXT: You cannot send a paid gift if the recipient:
+• Already owns the ticket or GO Pass Deluxe
+• Has reached the limit for the item
+• Has active or completed research that prevents them from receiving the ticket
+• Is below the Friendship level requirement
+• Has disabled paid gifts
+• Has restrictions that make them ineligible
+• Uses a different currency; cross-currency gifting is not supported
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
+TEXT: You may not be able to send paid gifts to some friends. This can happen for the following reasons.
+ • They already own the ticket
+ • They already have research (active or completed) that prevents them from receiving it
+ • Someone else already sent them a ticket
+ • You do not meet the minimum friendship level required to buy the player a gift
+ • They have disabled the ability to receive paid gifts
 
 RESOURCE ID: shop_gift_friend_ineligible_description_temp
 TEXT: You cannot send a paid gift if the recipient:

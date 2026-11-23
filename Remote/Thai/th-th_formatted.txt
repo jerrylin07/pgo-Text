@@ -22282,6 +22282,9 @@ TEXT: วิวัฒนาการ
 RESOURCE ID: buddy_feature_name
 TEXT: การผจญภัยกับคู่หู
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: คุณแน่ใจหรือไม่ว่าจะหยุดให้ของว่างกับคู่หู?
 
@@ -43139,6 +43142,11 @@ RESOURCE ID: gifting_error_title
 TEXT: ส่งของขวัญไม่สำเร็จ
 
 RESOURCE ID: gifting_error_description
+TEXT: เพื่อนไม่สามารถรับของขวัญนี้ได้เนื่องด้วยเหตุผลบางอย่าง
+
+สามารถเลือกส่งให้เพื่อนคนอื่นได้
+
+RESOURCE ID: gifting_error_description_out
 TEXT: ไม่สามารถส่งของขวัญได้เนื่องจากผู้รับมีตั๋วของอีเวนต์เดียวกันในครอบครองก่อนที่การดำเนินการซื้อของคุณจะเสร็จสิ้น
 คุณสามารถเลือกเพื่อนคนอื่นเพื่อส่งตั๋วใบนี้ให้แทนได้
 หากคุณต้องการทำเรื่องขอเงินคืน กรุณาติดต่อร้านค้าแอปของคุณ
@@ -68219,10 +68227,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for th-TH
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for th-TH
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -133196,6 +133204,17 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: ไม่สามารถส่งตั๋วได้
 
 RESOURCE ID: shop_gift_friend_ineligible_description
+TEXT: ฝ่ายผู้รับอาจไม่สามารถรับของขวัญได้ด้วยเหตุผลดังต่อไปนี้
+
+・ซื้อตั๋วหรือบัตรผ่าน GO Deluxe ด้วยตนเองก่อนแล้ว
+・เป็นไอเท็มที่มีถึงขีดจำกัดจำนวนสูงสุดแล้ว
+・ไม่สามารถรับได้เนื่องจากเกี่ยวข้องกับงานวิจัยที่กำลังทำอยู่หรือทำเสร็จสิ้นไปแล้ว
+・ระดับมิตรภาพไม่สูงพอ
+・ปิดรับของขวัญแบบชำระเงินอยู่
+・เป็นบัญชีที่ถูกจำกัด
+・เป็นการรับส่งของขวัญข้ามสกุลเงิน
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
 TEXT: คุณอาจไม่สามารถส่งของขวัญ
 แบบชำระเงินให้เพื่อนบางคนได้
 ด้วยเหตุผลดังต่อไปนี้:

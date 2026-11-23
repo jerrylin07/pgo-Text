@@ -21711,6 +21711,9 @@ TEXT: 진화
 RESOURCE ID: buddy_feature_name
 TEXT: 파트너 포켓몬과 모험
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: 간식 주는 걸 관두겠습니까?
 
@@ -41752,6 +41755,11 @@ RESOURCE ID: gifting_error_title
 TEXT: 선물을 보낼 수 없습니다
 
 RESOURCE ID: gifting_error_description
+TEXT: 어떤 이유(다양한 가능성)으로 프렌드는 이 선물을 받을 수 없습니다.
+
+다른 프렌드에게 보낼 수 있습니다.
+
+RESOURCE ID: gifting_error_description_out
 TEXT: 구매 완료 직전에 상대방이 티켓을 손에 넣었기 때문에 선물을 보낼 수 없었습니다.
 다른 프렌드에게 보내거나 앱 스토어에서 환불을 요청해 주세요
 
@@ -62950,10 +62958,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for ko-KR
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for ko-KR
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 유성군
@@ -121314,10 +121322,23 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: 티켓을 보낼 수 없습니다
 
 RESOURCE ID: shop_gift_friend_ineligible_description
+TEXT: 상대가 다음 이유로 선물을 못 받을 수 있습니다.
+
+- 티켓 또는 GO패스 디럭스를 이미 구매했다.
+- 상한까지 도구를 보유하고 있다.
+- 진행 중 또는 완료한 리서치 관련이라 받을 수 없다.
+- 우정레벨이 낮다.
+- 유료 선물 수령 기능이 꺼져있다.
+- 제한이 걸려 있는 계정이다.
+- 다른 화폐를 넘나드는 선물인 경우.
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
 TEXT: 다음 이유로 프렌드가 유료 선물을 받을 수 없는 경우가 있습니다.
-•이미 티켓을 가지고 있는 경우
-•다른 사람이 이미 선물을 보낸 경우
-•선물을 보낼 수 있는 우정레벨이 아닌 경우
+• 이미 티켓을 가지고 있는 경우
+• 대상 리서치 또는 챌린지를 진행 중이거나 완료한 경우
+• 다른 사람이 이미 선물을 보낸 경우
+• 선물을 보낼 수 있는 우정레벨이 아닌 경우
+• 유료 선물을 안 받는 설정으로 한 경우
 
 RESOURCE ID: shop_gift_friend_ineligible_description_temp
 TEXT: 상대가 다음 이유로 선물을 못 받을 수 있습니다.

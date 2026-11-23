@@ -22069,6 +22069,9 @@ TEXT: ÉVOLUTION
 RESOURCE ID: buddy_feature_name
 TEXT: Aventure entre copains
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Veux-tu cesser de donner des friandises à ton copain ?
 
@@ -42276,6 +42279,11 @@ RESOURCE ID: gifting_error_title
 TEXT: Impossible d’envoyer ce Cadeau
 
 RESOURCE ID: gifting_error_description
+TEXT: Malheureusement, cette personne ne peut pas recevoir ce Cadeau payant. Cela peut être dû à diverses raisons.
+
+Tu peux choisir une autre personne à qui l’offrir.
+
+RESOURCE ID: gifting_error_description_out
 TEXT: Malheureusement,
 ton Cadeau n’a pas pu être envoyé, car la personne destinataire a reçu le même ticket d’évènement avant la finalisation de ton achat. Tu peux maintenant choisir une autre personne à laquelle l’envoyer.
 Si tu préfères te faire rembourser, tu peux le demander en passant par ta plateforme d’applications.
@@ -63509,10 +63517,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for fr-FR
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for fr-FR
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: PLUIE DE MÉTÉORES
@@ -121941,10 +121949,22 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: Envoi de ticket impossible
 
 RESOURCE ID: shop_gift_friend_ineligible_description
-TEXT: Certains amis ne peuvent pas recevoir de Cadeaux payants pour les raisons suivantes :
-• Ils ont déjà reçu le ticket en Cadeau.
-• Quelqu’un leur a déjà envoyé un ticket.
-• Tu n’as pas le Niveau d’amitié nécessaire pour acheter un Cadeau à cet ami.
+TEXT: Tu ne peux pas envoyer un Cadeau payant si le bénéficiaire :
+• possède déjà le ticket ou le Passe GO deluxe
+• a atteint la limite concernant cet objet
+• possède une Étude en cours ou une Étude terminée qui l’empêche de recevoir le ticket
+• n’a pas atteint le Niveau d’amitié requis
+• a désactivé les Cadeaux payants
+• est inéligible à cause de restrictions
+• utilise une monnaie différente ; l’envoi de Cadeaux payants dans une monnaie différente n’est pas pris en charge
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
+TEXT: Il est possible que tu ne puisses pas envoyer de Cadeaux payants à certains de tes amis. Cela peut être dû aux raisons suivantes :
+• ce ticket est déjà en leur possession ; 
+• une Étude (en cours ou terminée) les empêche de recevoir ce Cadeau ; 
+• quelqu’un leur a déjà envoyé un ticket ; 
+• tu n’as pas le Niveau d’amitié nécessaire pour leur acheter un Cadeau ; 
+• ils ont désactivé la fonctionnalité permettant de recevoir des Cadeaux payants.
 
 RESOURCE ID: shop_gift_friend_ineligible_description_temp
 TEXT: Tu ne peux pas envoyer un Cadeau payant si le bénéficiaire :

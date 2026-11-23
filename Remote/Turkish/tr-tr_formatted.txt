@@ -21913,6 +21913,9 @@ TEXT: EVRİM
 RESOURCE ID: buddy_feature_name
 TEXT: Dost Macerası
 
+RESOURCE ID: buddy_feed_berry_no_effect
+TEXT: Your buddy can't eat another berry right now.
+
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Dostunuza atıştırmalık vermeyi bırakmak istediğinizden emin misiniz?
 
@@ -39845,6 +39848,11 @@ RESOURCE ID: gifting_error_title
 TEXT: Hediye Gönderilemedi
 
 RESOURCE ID: gifting_error_description
+TEXT: Maalesef bu arkadaşınız bu ücretli hediyeyi alamaz. Bunun birkaç farklı nedeni olabilir.
+
+Bu hediyeyi göndermek için yeni bir arkadaş seçebilirsiniz.
+
+RESOURCE ID: gifting_error_description_out
 TEXT: Üzgünüz.
 Hedeflenen alıcı satın alma işleminiz tamamlanmadan önce aynı etkinlik biletini edindiği için hediyeniz gönderilemedi. Bu hediyeyi şimdi başka bir arkadaşınıza gönderebilirsiniz.
 Ücret iadesi almayı tercih ederseniz lütfen uygulama mağazanızla iletişime geçin.
@@ -61052,10 +61060,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-21T00:41:02.485792+00:00 for tr-TR
-at SHA 6b81df68fc1
-Pipeline 4123318, job 60861283
-Patch from: 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-3df493e8-RC2, 0.435.98-SHA-b3319c4b-RC1
+TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for tr-TR
+at SHA 3a27b402f02
+Pipeline 4127903, job 60909230
+Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -119264,10 +119272,22 @@ RESOURCE ID: shop_gift_friend_ineligible_title
 TEXT: Hediye Gönderilemiyor
 
 RESOURCE ID: shop_gift_friend_ineligible_description
-TEXT: Bazı arkadaşlarınız şu sebeplerden dolayı ücretli hediye kabul edemeyebilirler:
-• Hediye ettiğiniz bilete halihazırda sahipler.
-• Başka biri onlara bilet göndermiş.
-• Bu arkadaşa hediye göndermek için gereken minimum arkadaşlık seviyesinin altındasınız.
+TEXT: Şu nedenlerden dolayı ücretli hediye gönderemeyebilirsiniz:
+• Arkadaşınız halihazırda o bilete veya GO Lüks Biletine sahip olabilir
+• O eşyanın envanter sınırına ulaşmış olabilir
+• Bilet kapsamındaki araştırmayı halihazırda yapıyor veya tamamlamış olabilir
+• Gerekli arkadaşlık seviyesinin altında olabilir
+• Ücretli hediye özelliğini kapatmış olabilir
+• Hesabının birtakım kısıtlamaları olabilir
+• Farklı bir para birimi kullanıyor olabilir
+
+RESOURCE ID: shop_gift_friend_ineligible_description_out
+TEXT: Bazı arkadaşlarınız şu sebeplerden dolayı ücretli hediye kabul edemeyebilirler.
+ • Bilete zaten sahipler
+ • Hediyeyi almalarına engel olan bir araştırmaları (etkin veya tamamlanmış) var
+ • Başka biri onlara bilet göndermiş
+ • Oyuncuya hediye göndermek için gereken minimum arkadaşlık seviyesinin altındasınız
+ • Ücretli hediye almayı engellemişler
 
 RESOURCE ID: shop_gift_friend_ineligible_description_temp
 TEXT: Şu nedenlerden dolayı ücretli hediye gönderemeyebilirsiniz:
