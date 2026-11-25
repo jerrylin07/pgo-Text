@@ -21914,7 +21914,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Dost Macerası
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Your buddy can’t eat another Berry right now.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Dostunuza atıştırmalık vermeyi bırakmak istediğinizden emin misiniz?
@@ -28154,6 +28154,9 @@ TEXT: GO Maç Ligi: Daima İleri
 RESOURCE ID: combat_title_season_24
 TEXT: GO Maç Ligi: Akşamüstü Keyfi
 
+RESOURCE ID: combat_title_season_25
+TEXT: GO Maç Ligi: Hayallerdeki Seyahatler
+
 RESOURCE ID: combat_ultra_league
 TEXT: Ultra Lig
 
@@ -28264,6 +28267,9 @@ TEXT: Aralık Topluluk Günü 2025
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: Aralık Topluluk Günü 2025 – Hafta Sonu
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: Aralık Topluluk Günü 2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: Topluluk Günü: Deino
@@ -29335,6 +29341,27 @@ TEXT: Aralık Topluluk Günü Süreli Araştırması (5/6)
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: Aralık Topluluk Günü Süreli Araştırması (6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: Bisharp dostunuzken Karanlık tür veya Çelik türü bir Akın Canavarı alt ettiğinizde onu Kingambit’e evrimleştirebilirsiniz
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: Öne çıkan Pokémon’ları evrimleştirerek Topluluk Günü saldırılarını elde edebilirsiniz
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: Bu yılın öne çıkan Pokémon’larıyla karşılaşmalar kazandıran etkinlik temalı alan araştırması
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: Doğada daha fazla Grookey, Vulpix, Alolalı Vulpix, Scorbunny, Tinkatink ve Lechonk ortaya çıkıyor!
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: Bu yılın öne çıkan Pokémon’ları arasından Parlak Pokémon ve özel arka planlı Pokémon’larla karşılaşma şansında artış
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: Doğada daha fazla Frigibax, Sobble, Nickit, Zorua ve Pawniard ortaya çıkıyor!
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: 2026 boyunca Topluluk Günü ve Topluluk Günü Klasik etkinliklerinde öne çıkan Pokémon’lar doğada ortaya çıkıyor!
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: Mitolojik Kılıç Görevi
 
@@ -29607,6 +29634,9 @@ TEXT: Ayrıntıları <a href="https://pokemongo.com/news/10th-anniversary-party"
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Ayrıntıları <a href="happy-birthday-professor-willow-2026">internet sitemizden</a> öğrenebilirsiniz.
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: Ayrıntıları <a href="https://pokemongo.com/news/community-day-december-2026">internet sitemizden</a> öğrenebilirsiniz.
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: Ayrıntıları <a href="https://pokemongolive.com/news">internet sitemizden</a> öğrenebilirsiniz.
@@ -33413,6 +33443,9 @@ TEXT: Şu Anki Sezon: Daima İleri
 
 RESOURCE ID: event_season24_name
 TEXT: Şu Anki Sezon: Akşamüstü Keyfi
+
+RESOURCE ID: event_season25_name
+TEXT: Şu Anki Sezon: Hayallerdeki Seyahatler
 
 RESOURCE ID: event_season3_name
 TEXT: Keşif Sezonu
@@ -39251,6 +39284,9 @@ TEXT: Bellsprout Topluluk Günü Bileti
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: Bounsweet Topluluk Günü Bileti
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: Aralık Topluluk Günü 2026 Bileti
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: Flabébé Topluluk Günü Bileti
@@ -53211,6 +53247,9 @@ TEXT: 19 Mayıs’ta, yerel saatle 14.00’te başlayacak Bounsweet Topluluk Gü
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: 13 Şubat 2024 Salı, yerel saatle 10.00 - 15 Şubat 2024 Perşembe, yerel saatle 20.00 arasında gerçekleşecek Sevgi Karnavalı süreli araştırmasına dilediğiniz yerden katılmanıza olanak tanıyan bir bilet.
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: 12 Aralık’ta, yerel saatle 09.00’da başlayacak Aralık Topluluk Günü 2026 özel araştırmasına dilediğiniz yerden katılmanıza olanak tanıyan bir bilet.
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: 14 Eylül’de, yerel saatle 14.00’te başlayacak Flabébé Topluluk Günü özel araştırması Çiçek Gücü’ne dilediğiniz yerden katılmanıza olanak tanıyan bir bilet.
 
@@ -53606,6 +53645,9 @@ TEXT: Bu bilet 5 Kasım 2023’te gerçekleşecek Çamura Yatmak Yok özel araş
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: Bu bilet, 21 Kasım tarihinde gerçekleşecek Özel Araştırmaya dilediğiniz yerden erişebilmeniz için otomatik olarak etkinleştirilecek.
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: Bu bilet Aralık Topluluk Günü 2026 özel araştırmasına dilediğiniz yerden erişebilmeniz için 12 Aralık’ta otomatik olarak etkinleştirilecek.
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: Bu bilet Çiçek Gücü özel araştırmasına dilediğiniz yerden erişebilmeniz için 14 Eylül’de otomatik olarak etkinleştirilecek.
@@ -58300,6 +58342,57 @@ TEXT: Etkinlik, takvime eklenemedi.
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: Pokémon GO'nun takvime erişim izni yok.
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: GO Bileti: Tropikal Cennet
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: Lüks GO Bileti: Tropikal Cennet + 6 Rütbe
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: Lüks GO Bileti: Tropikal Cennet
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: Slowbro’yu en az bir kez mega evrimleştirdikten sonra Slowpoke, Slowbro veya Slowking dostunuzken keşif yaparak 5× mega enerji
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: Ayrıntıları <a href="https://pokemongo.com/news/tropical-paradise-2026">internet sitemizden</a> öğrenebilirsiniz.
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: 1-7 Aralık
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: Ek ödüller kazanın ve 30. rütbede <b>Pyukumuku ile bir karşılaşmanın</b> kilidini açın!
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: Lüks GO Bileti: Tropikal Cennet’i satın alarak şu ödüllerin kilidini açabilirsiniz!
+
+• Pyukumuku ile bir karşılaşma
+• Etkinlik temalı Pokémon’larla karşılaşmalar
+• 1500 Slowbro mega enerjisi
+• Nadir Büyük Şeker
+• Ve dahası!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: Ayrıntıları <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">internet sitemizden</a> öğrenebilirsiniz.
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: 8-14 Aralık
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: Saatte 7× GO Taşıyıcı Enerjisi kazanımı
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: Ek ödüller kazanın ve 30. rütbede <b>Elit Güçlü TM’in</b> kilidini açın!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: Lüks GO Bileti: İşbirliği Kutlama Etkinliği’ni satın alarak şu ödüllerin kilidini açabilirsiniz!
+
+• Incineroar ile karşılaşma
+• Etkinlik temalı Pokémon’larla karşılaşmalar
+• Elit Güçlü TM
+• Nadir Büyük Şeker
+• Ve dahası!
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: Şans Dilekleri
 
@@ -61060,10 +61153,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for tr-TR
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for tr-TR
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -73548,6 +73641,9 @@ TEXT: Elma Yılanı Pokémon
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: DAMGA TOPLAMA SIRASINDA YAKALANDI
 
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: Pokémon Champions Kutlama Etkinliği
+
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: Bu Etkinlik Pokémon’u gerçekten gönderilsin mi?
 
@@ -77838,7 +77934,10 @@ RESOURCE ID: pokemon_info_mega_evolution_really_confirm
 TEXT: {0} gerçekten mega evrimleştirilsin mi?
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
-TEXT: Aynı anda yalnızca 1 Pokémon Mega Evrim geçirebilir.
+TEXT: Aynı anda yalnızca bir Pokémon mega evrimleşmiş veya kadim formunda olabilir.
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
+TEXT: Aynı anda yalnızca 1 Pokémon mega evrim geçirebilir.
 
 RESOURCE ID: pokemon_info_mega_evolve_need_resources
 TEXT: {0} Mega Enerji daha gerekli
@@ -84997,6 +85096,9 @@ TEXT: Dratini Topluluk Günü için oy verin! {0} Pokémon yakalayın
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT: {0} Su veya Dövüşçü türü Pokémon yakalayın
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: {0} Bitki veya Su türü Pokémon yakalayın
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: Hava Durumu Desteği olan {0} Pokémon yakalayın
@@ -116784,6 +116886,9 @@ TEXT: Evrimleşmenin Applin’i ne kadar yükseğe taşıyabileceğinin gerçekt
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: Hadi biraz Ekşi Elma toplayıp bu araştırmanın kanatlanıp yükselmesine yardım edelim!
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: Hayallerdeki Seyahatler
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Season of GO
 
@@ -116834,6 +116939,9 @@ TEXT: Pokémon GO: Daima İleri
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO: Akşamüstü Keyfi
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO: Hayallerdeki Seyahatler
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -117087,6 +117195,19 @@ TEXT: Lüks GO Bileti: Aralık’ı satın alarak şu ödüllerin kilidini açab
 • Keşif yaparken yumurta çatlatmak için sınırlı süreliğine kullanabileceğiniz ilave bir sonsuz Kuluçka Makinesi olan bir <a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">Süreli Kuluçka Makinesi</a>!
 • Ve daha fazlası!
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: 1 Aralık - 5 Ocak
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: 20. rütbede ilave ödüller kazanıp <b>Süreli Kuluçka Makinesinin</b> kilidini açın!
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: Lüks GO Bileti: Aralık’ı satın alarak şu ödüllerin kilidini açabilirsiniz:
+
+• Bir Süper Kuluçka Makinesi
+• Keşif yaparken yumurta çatlatmak için sınırlı süreliğine kullanabileceğiniz ilave bir sonsuz Kuluçka Makinesi olan bir <a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">Süreli Kuluçka Makinesi</a>!
+• Ve daha fazlası!
+
 RESOURCE ID: season_pass_details_link
 TEXT: Ayrıntıları <a href="https://pokemongolive.com/post/go-pass-test-2025">internet sitemizden</a> öğrenebilirsiniz.
 
@@ -117109,6 +117230,9 @@ RESOURCE ID: season_pass_details_link_candela2026
 TEXT: Ayrıntıları <a href="https://pokemongolive.com/news/global-events-gofest2026-overlays">internet sitemizden</a> öğrenebilirsiniz.
 
 RESOURCE ID: season_pass_details_link_december2025
+TEXT: Ayrıntıları <a href="https://pokemongo.com/go-pass">internet sitemizden</a> öğrenebilirsiniz.
+
+RESOURCE ID: season_pass_details_link_december2026
 TEXT: Ayrıntıları <a href="https://pokemongo.com/go-pass">internet sitemizden</a> öğrenebilirsiniz.
 
 RESOURCE ID: season_pass_details_link_february2026
@@ -127625,6 +127749,11 @@ TEXT: <b>Şu ödülleri içerir:</b>
 • Poké Topları ve meyveler
 • 12.000 TP ve 3000 yıldız tozu
 
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>Şu ödülleri içerir:</b>
+• Tamamı özel arka planlı 2026 Topluluk Günü ve Topluluk Günü Klasik Pokémon’larıyla karşılaşmalar
+• Bir Elit Güçlü TM, bir Elit Hızlı TM ve dahası!
+
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>Şu ödülleri içerir:</b>
 • Premium Maç Bileti, Güçlü TM ve Nadir Şeker gibi premium oyun içi eşyalar
@@ -132467,6 +132596,9 @@ TEXT: Ghost in the Machine (1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Sihirli Kış Sezonu
 
@@ -133159,6 +133291,9 @@ TEXT: Beraber Zafere Premium Süreli Araştırması
 
 RESOURCE ID: triumph_together_event_name
 TEXT: Beraber Zafere
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: Tropikal Cennet
 
 RESOURCE ID: troydisk.1_title
 TEXT: Yem Modülü

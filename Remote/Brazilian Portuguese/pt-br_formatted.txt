@@ -22114,7 +22114,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Aventura de companheiros
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Your buddy can’t eat another Berry right now.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Tem certeza de que não quer mais dar guloseimas ao seu companheiro?
@@ -30535,6 +30535,9 @@ TEXT: Liga de Batalha GO: Sempre em Frente
 RESOURCE ID: combat_title_season_24
 TEXT: Liga de Batalha GO: Trilhas do Entardecer
 
+RESOURCE ID: combat_title_season_25
+TEXT: Liga de Batalha GO: Destinos dos Sonhos
+
 RESOURCE ID: combat_ultra_league
 TEXT: ULTRA
 
@@ -30645,6 +30648,9 @@ TEXT: Dia Comunitário de dezembro de 2025
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: Fim de semana do Dia Comunitário de dezembro de 2025
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: Dia Comunitário de dezembro de 2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: Dia Comunitário: Deino
@@ -31716,6 +31722,27 @@ TEXT: Pesquisa temporária do Dia Comunitário de dezembro (5/6)
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: Pesquisa temporária do Dia Comunitário de dezembro (6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: Derrote 1 Chefe de Reide de tipo Sombrio ou de tipo Aço com Bisharp como seu companheiro para evoluí-lo para Kingambit
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: Evolua os Pokémon em destaque para obter seus ataques do Dia Comunitário
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: Pesquisas de Campo temáticas de evento concedendo encontros com Pokémon em destaque deste ano
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: Grookey, Vulpix, Vulpix de Alola, Scorbunny, Tinkatink e Lechonk estão aparecendo com mais frequência!
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: Mais chances de encontrar Pokémon Brilhantes e Pokémon com Fundos Especiais entre os Pokémon em destaque deste ano
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: Frigibax, Sobble, Nickit, Zorua e Pawniard estão aparecendo com mais frequência!
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: Pokémon em destaque nos Dias Comunitários e nos Clássicos do Dia Comunitário de 2026 estão aparecendo com mais frequência!
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: Desafio Lâmina Mítica
 
@@ -31988,6 +32015,9 @@ TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/10th
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Para mais informações, visite o <a href="happy-birthday-professor-willow-2026">site</a>.
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/community-day-december-2026">site</a>.
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: Para mais informações, visite o <a href="https://pokemongolive.com/news">site</a>.
@@ -35796,6 +35826,9 @@ TEXT: Temporada atual: Sempre em Frente
 
 RESOURCE ID: event_season24_name
 TEXT: Temporada atual: Trilhas do Entardecer
+
+RESOURCE ID: event_season25_name
+TEXT: Temporada atual: Destinos dos Sonhos
 
 RESOURCE ID: event_season3_name
 TEXT: Temporada de descobertas
@@ -41731,6 +41764,9 @@ TEXT: Ingresso para o Dia Comunitário de Bellsprout
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: Ingresso para o Dia Comunitário de Bounsweet
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: Ingresso para o Dia Comunitário de dezembro de 2026
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: Ingresso para o Dia Comunitário de Flabébé
@@ -55696,6 +55732,9 @@ TEXT: Um ingresso para acessar a pesquisa especial do Dia Comunitário de Bounsw
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: Um ingresso para acessar a pesquisa temporária de Carnaval do Amor de terça-feira, 13 de fevereiro de 2024, às 10h, até quinta-feira, 15 de fevereiro de 2024, às 20h do seu horário local, de onde você estiver.
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: Um ingresso para acessar a Pesquisa Especial do Dia Comunitário de dezembro de 2026 a partir de 12 de dezembro, às 9h do seu horário local, de onde você estiver.
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: Um ingresso para acessar a Pesquisa Especial do Dia Comunitário de Flabébé, Flores Fortes, a partir de 14 de setembro, às 14h do seu horário local, de onde você estiver.
 
@@ -56091,6 +56130,9 @@ TEXT: Esse ingresso será ativado automaticamente para lhe garantir acesso à na
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: Este ingresso será ativado automaticamente para lhe garantir acesso a uma pesquisa especial no dia 21 de novembro, de onde você estiver.
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: Este ingresso será ativado automaticamente em 12 de dezembro para lhe garantir acesso à Pesquisa Especial do Dia Comunitário de dezembro de 2026, de onde você estiver.
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: Este ingresso será ativado automaticamente para lhe garantir acesso à Pesquisa Especial de Flores Fortes no dia 14 de setembro, de onde você estiver.
@@ -60788,6 +60830,57 @@ TEXT: Não foi possível adicionar o evento ao seu calendário.
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: O Pokémon GO não tem permissão para acessar o calendário.
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: Passe GO: Paraíso Tropical
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: Passe GO Deluxe: Paraíso Tropical + 6 Ranques
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: Passe GO Deluxe: Paraíso Tropical
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: 5× Megaenergia ao explorar com Slowpoke, Slowbro ou Slowking como seu companheiro após Megaevoluir Slowbro pelo menos uma vez
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/tropical-paradise-2026">site</a>.
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: 1º de dezembro – 7 de dezembro
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: Ganhe recompensas adicionais e desbloqueie <b>um encontro com Pyukumuku</b> no Ranque 30!
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: Compre o Passe GO Deluxe: Paraíso Tropical para desbloquear as seguintes recompensas!
+
+• Um encontro com Pyukumuku
+• Encontros com Pokémon temáticos de evento
+• 1.500 Megaenergias de Slowbro
+• Doce Raro GG
+• E muito mais!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">site</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: 8 de dezembro – 14 de dezembro
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: 7× Energia do Transportador GO recebida por hora
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: Ganhe recompensas adicionais e desbloqueie uma <b>MT Elite de Ataque Carregado</b> no Ranque 30!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: Compre o Passe GO Deluxe: Evento de Celebração de Colaboração para desbloquear as seguintes recompensas!
+
+• Encontro com Incineroar
+• Encontros com Pokémon temáticos de evento
+• MT Elite de Ataque Carregado
+• Doce Raro GG
+• E muito mais!
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: Desejos Afortunados
 
@@ -63572,10 +63665,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for pt-BR
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for pt-BR
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: CHUVA DE METEOROS
@@ -76101,6 +76194,9 @@ TEXT: Pokémon Maçã Hidra
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: PEGO DURANTE UMA CAÇA AOS SELOS
 
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: Evento de Celebração de Pokémon Champions
+
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: Quer mesmo transferir este Pokémon de evento?
 
@@ -80418,6 +80514,9 @@ RESOURCE ID: pokemon_info_mega_evolution_really_confirm
 TEXT: Você quer mesmo Megaevoluir {0}?
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
+TEXT: Apenas um Pokémon pode estar Megaevoluído ou estar em sua forma primitiva por vez.
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
 TEXT: Não é possível Megaevoluir mais de um Pokémon ao mesmo tempo.
 
 RESOURCE ID: pokemon_info_mega_evolve_need_resources
@@ -87583,6 +87682,9 @@ TEXT: Vote no Dia Comunitário de Dratini! Pegue {0} Pokémon.
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT: Pegar {0} Pokémon de tipo Água ou Lutador.
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: Pegar {0} Pokémon de tipo Planta ou Água.
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: Pegar {0} Pokémon por fortalecimento de clima.
@@ -119504,6 +119606,9 @@ TEXT: É um exemplo maravilhoso de como a Evolução pode ajudar Applin a se ada
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: Vamos reunir algumas Maçãs Azedas para ajudar essa pesquisa a decolar!
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: Destinos dos Sonhos
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Season of GO
 
@@ -119554,6 +119659,9 @@ TEXT: Pokémon GO: Sempre em Frente
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO: Trilhas do Entardecer
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO: Destinos dos Sonhos
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -119812,6 +119920,19 @@ TEXT: Compre o Passe GO Deluxe: dezembro para desbloquear as seguintes recompens
 • 1 <a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">Incubadora Temporária</a>, que é uma Incubadora adicional de uso ilimitado que você pode usar por tempo limitado para chocar Ovos enquanto explora! 
 • E muito mais!
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: 1º de dezembro – 5 de janeiro
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: Ganhe recompensas adicionais e desbloqueie uma <b>Incubadora Temporária</b> no Ranque 20!
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: Compre o Passe GO Deluxe: dezembro para desbloquear as seguintes recompensas!
+
+• 1 Superincubadora
+• 1 <a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">Incubadora Temporária</a>, que é uma Incubadora adicional de uso ilimitado que você pode usar por tempo limitado para chocar Ovos enquanto explora!
+• E muito mais!
+
 RESOURCE ID: season_pass_details_link
 TEXT: Para mais informações, visite o <a href="https://pokemongolive.com/post/go-pass-test-2025">site</a>.
 
@@ -119834,6 +119955,9 @@ RESOURCE ID: season_pass_details_link_candela2026
 TEXT: Para mais informações, visite o <a href="https://pokemongolive.com/news/global-events-gofest2026-overlays">site</a>.
 
 RESOURCE ID: season_pass_details_link_december2025
+TEXT: Para mais informações, visite o <a href="https://pokemongo.com/go-pass">site</a>.
+
+RESOURCE ID: season_pass_details_link_december2026
 TEXT: Para mais informações, visite o <a href="https://pokemongo.com/go-pass">site</a>.
 
 RESOURCE ID: season_pass_details_link_february2026
@@ -130369,6 +130493,11 @@ TEXT: <b>As recompensas incluem:</b>
 • Poké Bolas e Frutas
 • 12.000 PE e 3.000 Poeira Estelar
 
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>As recompensas incluem:</b>
+• Encontros com Pokémon do Dia Comunitário e do Clássicos do Dia Comunitário de 2026, todos com Fundos Especiais
+• 1 MT Elite de Ataque Carregado, 1 MT Elite de Ataque Ágil, 2 Incubadoras e muito mais!
+
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>As recompensas incluem:</b>
 • Itens premium de jogo, como 1 Passe de Batalha Premium, 1 MT de Ataque Carregado e Doces Raros
@@ -135228,6 +135357,9 @@ TEXT: Ghost in the Machine (1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Magia de Fim de Ano
 
@@ -135920,6 +136052,9 @@ TEXT: Pesquisa Temporária Premium de Triunfo de Equipe
 
 RESOURCE ID: triumph_together_event_name
 TEXT: Triunfo de Equipe
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: Paraíso Tropical
 
 RESOURCE ID: troydisk.1_title
 TEXT: Módulo Atrair

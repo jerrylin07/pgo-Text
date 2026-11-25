@@ -21767,7 +21767,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: पार्टनर के साथ एडवेंचर
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Your buddy can’t eat another Berry right now.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: क्या आपको वाकई अपने पार्टनर को ट्रीट देना बंद करना है?
@@ -28002,6 +28002,9 @@ TEXT: GO बैटल लीग - सदा आगे
 RESOURCE ID: combat_title_season_24
 TEXT: GO बैटल लीग - संध्या की सैरें
 
+RESOURCE ID: combat_title_season_25
+TEXT: GO बैटल लीग - सपनों के ठकिाने
+
 RESOURCE ID: combat_ultra_league
 TEXT: अल्ट्रा लीग
 
@@ -28112,6 +28115,9 @@ TEXT: दिसम्बर कम्युनिटी डे 2025
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: दिसम्बर कम्युनिटी डे 2025 - वीकेंड
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: दसिंबर कम्युनटिी डे 2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: कम्युनिटी डे : डाइनो
@@ -29183,6 +29189,27 @@ TEXT: दिसम्बर कम्युनिटी डे 2023 सीमि
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: दिसम्बर कम्युनिटी डे 2023 सीमित समय वाली रिसर्च (6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: बशिार्प को किंगैम्बटि में वकिसति करने के लिए, उसे अपना पार्टनर बनाकर कसिी एक डार्क या स्टील टाइप रेड बॉस को हराएँ
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: फ़ीचर्ड पोकेमॉन को वकिसति कर उनके कम्युनटिी डे अटैक पाएँ
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: इस वर्ष के फ़ीचर्ड पोकेमॉन से मुलाकातें देने वाली, इवेंट थीम वाली फ़ील्ड रसिर्च
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: जंगल में और भी अधकि ग्रूकी, वलपक्सि, अलोला वलपक्सि, स्कोरबनी, टिंकाटिंक, और लचॉन्क दखिाई दे रहें हैं!
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: इस वर्ष के फ़ीचर्ड पोकेमॉन में शाइनी और स्पेशल बैकग्राउंड वाले पोकेमॉन से मुलाकात होने की अधकि संभावना
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: जंगल में और भी अधकि फ़्रजिबिैक्स, सॉबल, नकिटि और पॉन्यार्ड दखिाई दे रहें हैं!
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: जंगल में 2026 के कम्युनटिी डे और कम्युनटिी डे क्लासकि वाले फ़ीचर्ड पोकेमॉन दखिाई दे रहे हैं!
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: Mythic Blade Challenge
 
@@ -29455,6 +29482,9 @@ TEXT: अधकि जानकारी की लिए <a href="https://pokem
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: अधकि जानकारी की लिए <a href="happy-birthday-professor-willow-2026">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/community-day-december-2026">वेबसाइट</a> पर जाएँ।
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: अधिक जानकारी के लिए, <a href="https://pokemongolive.com/news">वेबसाइट</a> देखें।
@@ -33260,6 +33290,9 @@ TEXT: वर्तमान सीज़न - सदा आगे
 
 RESOURCE ID: event_season24_name
 TEXT: वर्तमान सीज़न - संध्या की सैरें
+
+RESOURCE ID: event_season25_name
+TEXT: वर्तमान सीज़न - सपनों के ठकिाने
 
 RESOURCE ID: event_season3_name
 TEXT: जंगल में ईवी का स्नैपशॉट लें
@@ -39041,6 +39074,9 @@ TEXT: बेलस्प्राउट कम्युनिटी डे ट�
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: फ्रूशिरी कम्युनिटी डे टिकट
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: दसिंबर कम्युनटिी डे 2026 की टकिट
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: फ़्लबेबे कम्युनिटी डे टिकट
@@ -53008,6 +53044,9 @@ TEXT: स्थानीय समयानुसार 19 मई, दोपह�
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: स्थानीय समयानुसार मंगलवार, 13 फ़रवरी सुबह 10 बजे से बृहस्पतिवार, 15 फ़रवरी शाम 8 बजे तक होने वाली प्यार का मेला सीमित समय वाली रिसर्च का एक्सेस टिकट।
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: स्थानीय समयानुसार 6 दसिंबर, सुबह 9 बजे से शुरू होने वाली दसिंबर कम्युनटिी डे 2026 स्पेशल रसिर्च को एक्सेस करने की टकिट।
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: स्थानीय समयानुसार 14 सितम्बर, दुपहर 2:00 बजे से शुरू होने वाली फ़्लबेबे कम्युनिटी डे स्पेशल रिसर्च को एक्सेस करने की टिकट।
 
@@ -53403,6 +53442,9 @@ TEXT: यह टिकट अपने आप ऐक्टिवेट होक
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: आप चाहे कहीं पर भी हों, यह टिकेट अपने आप ऐक्टिवेट होकर 12 नवंबर, 2022 को हो रही स्पेशल रिसर्च का एक्सेस आपको देगा।
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: यह टकिट अपने आप ऐक्टविेट होकर स्थानीय समयानुसार 12 दसिंबर को आपको दसिंबर कम्युनटिी डे 2026 स्पेशल रसिर्च का ऐक्सेस देगी।
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: यह टिकट 14 सितम्बर को अपने आप ऐक्टिवेट होकर, आपको स्पेशल रिसर्च फ़्लावर पावर का ऐक्सेस देगी।
@@ -58097,6 +58139,57 @@ TEXT: कैलेंडर में इवेंट नहीं जोड़�
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: Pokémon GO के पास कैलेंडर से जुड़ी अनुमतियां नहीं हैं।
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: GO पास - ट्रॉपकिल पैराडाइस
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: GO पास डीलक्स - ट्रॉपकिल पैराडाइस + 6 रैंक
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: GO पास डीलक्स - ट्रॉपकिल पैराडाइस
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: स्लोब्रो को कम-से-कम एक बार मेगा एवॉल्व कर लेने के बाद, स्लोपोक, स्लोब्रो या स्लोकिंग को अपने पार्टनर बनाकर साथ में एक्सप्लोर करने पर 5× मेगा एनर्जी पाएँ
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/tropical-paradise-2026">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: 1 दसिंबर – 7 दसिंबर
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: अतरिक्ति रविॉर्ड पायें और लेवल 30 पर <b>प्युकुमुकु के साथ एक मुलाकात</b> अनलॉक करें!
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: नीचे दयिे गए रविॉर्ड को अनलॉक करने के लिए GO पास डीलक्स - ट्रॉपकिल पैराडाइस खरीदें!
+
+• प्युकुमुकु के साथ एक मुलाकात
+• इवेंट की थीम वाले पोकेमॉन से मुलाकातें
+• 1,500 स्लोब्रो मेगा एनर्जी
+• रेयर कैंडी XL
+• और-भी बहुत कुछ! 
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: 8 दसिंबर – 14 दसिंबर
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: 7× हर घंटे मलिने वाली GO ट्रांसपोर्टर एनर्जी
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: अतरिक्ति रविॉर्ड पाएँ और रैंक 30 पर एक <b>एलीट चार्ज्ड TM</b> अनलॉक करें!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: नीचे दयिे गए रविॉर्ड को अनलॉक करने के लिए GO पास डीलक्स - कोलैबोरेशन सेलब्रिेशन इवेंट खरीदें!
+
+• इंसनिरिोर के साथ मुलाकात
+• इवेंट की थीम वाले पोकेमॉन से मुलाकातें
+• एलीट चार्ज्ड TM
+• रेयर कैंडी XL
+• और-भी बहुत कुछ! 
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: Lucky Wishes
 
@@ -60837,10 +60930,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for hi-IN
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for hi-IN
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -73361,6 +73454,9 @@ TEXT: ऐप्पल हाइड्रा पोकेमॉन
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: स्टैम्प रैली के दौरान पकड़ा
 
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: Pokémon Champions सेलब्रिेशन इवेंट
+
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: क्या आप वाकई इस इवेंट पोकेमॉन को ट्रांसफ़र करना चाहते हैं?
 
@@ -77638,6 +77734,9 @@ RESOURCE ID: pokemon_info_mega_evolution_really_confirm
 TEXT: क्या आप वाकई {0} को मेगा एवॉल्व करना चाहते हैं?
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
+TEXT: एक बार में सर्फ़ि एक पोकेमॉन मेगा एवॉल्व हो सकता है या अपने प्राइमल फ़ॉर्म में रह सकता है।
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
 TEXT: एक समय पर एक ही पोकेमॉन मेगा एवॉल्व हो सकता है।
 
 RESOURCE ID: pokemon_info_mega_evolve_need_resources
@@ -84793,6 +84892,9 @@ TEXT: ड्रटिनी कम्युनिटी डे के लिए 
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT:  {0} वॉटर टाइप या फ़ाइटिंग टाइप पोकेमॉन पकड़ें
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: {0} ग्रास या वॉटर टाइप पोकेमॉन पकड़ें
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: मौसम बूस्ट वाले {0} पोकेमॉन पकड़ें
@@ -116571,6 +116673,9 @@ TEXT: यह इस बात का बहुत अच्छा उदाह�
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: तो चलिए हम कुछ टार्ट ऐप्पल ढूंढकर इस रसिर्च को पंख दें!
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: सपनों के ठकिाने
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Season of GO
 
@@ -116621,6 +116726,9 @@ TEXT: Pokémon GO - सदा आगे
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO - संध्या की सैरें
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO - सपनों के ठकिाने
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -116875,6 +116983,18 @@ TEXT: नीचे दयिे गए रविॉर्ड को अनलॉ
 • एक <a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">समयबद्ध इन्क्यूबेटर</a>, जो एक अतरिक्ति असीमति उपयोग वाला इनक्यूबेटर है, जसिका उपयोग आप अंडे हैच करने हेतु सीमति समय के लिए कर सकते हैं!
 • और और-भी बहुत कुछ!
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: 1 दसिंबर – 5 जनवरी
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: अतरिक्ति रविॉर्ड जीतकर रैंक 20 पर <b>समयबद्ध इन्क्यूबेटर</b> अनलॉक करें!
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: नीचे दयिे गए रविॉर्ड को अनलॉक करने के लिए GO पास डीलक्स - दसिंबर खरीदें!
+• एक सुपर इनक्यूबेटर
+• एक <a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">समयबद्ध इन्क्यूबेटर</a>, जो एक अतरिक्ति असीमति उपयोग वाला इनक्यूबेटर है, जसिका उपयोग आप अंडे हैच करने के लिए सीमति समय के लिए कर सकते हैं!
+• और और-भी बहुत कुछ! 
+
 RESOURCE ID: season_pass_details_link
 TEXT: अधिक जानकारी के लिए, <a href="https://pokemongolive.com/post/go-pass-test-2025">वेबसाइट</a> देखें।
 
@@ -116898,6 +117018,9 @@ TEXT: अधकि जानकारी की लिए <a href="https://pokem
 
 RESOURCE ID: season_pass_details_link_december2025
 TEXT: अधिक जानकारी की लिए <a href="https://pokemongo.com/go-pass">वेबसाइट</a> पर जाएं।
+
+RESOURCE ID: season_pass_details_link_december2026
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/go-pass">वेबसाइट</a> पर जाएँ।
 
 RESOURCE ID: season_pass_details_link_february2026
 TEXT: अधिक जानकारी की लिए <a href="https://pokemongo.com/news/go-pass-february-2026">वेबसाइट</a> पर जाएं।
@@ -127414,6 +127537,11 @@ TEXT: <b>शामलि रविॉर्ड -</b>
 • पोके बॉल और बेरी
 • 12,000 XP और 3,000 स्टार-डस्ट
 
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>शामलि रविार्ड -</b>
+• कम्युनटिी डे और कम्युनटिी डे क्लासकि वाले पोकेमॉन से मुलाकातें, और सब के पास स्पैशल बैकग्राउंड होंगे
+• एक एलीट चार्ज्ड TM, एक एलीट फ़ास्ट TM, दो इन्क्यूबेटर, और और भी!
+
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>शामिल रिवॉर्ड -</b>
 • प्रीमियम इन-गेम आइटम, जैसे कि प्रीमियम बैटल पास, चार्ज्ड TM और रेयर कैंडी
@@ -132254,6 +132382,9 @@ TEXT: Ghost in the Machine (1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: हॉलिडे मौजिक
 
@@ -132946,6 +133077,9 @@ TEXT: सब का दम प्रीमियम सीमित समय �
 
 RESOURCE ID: triumph_together_event_name
 TEXT: सब का दम
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: ट्रॉपकिल पैराडाइस
 
 RESOURCE ID: troydisk.1_title
 TEXT: अट्रैक्ट मॉड्यूल

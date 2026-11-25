@@ -21921,7 +21921,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Приключение с приятелем
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Твой приятель сейчас не может съесть ещё одну Ягоду.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Are you sure you want to stop giving your buddy treats?
@@ -30342,6 +30342,9 @@ TEXT: Боевая Лига GO: Всегда Вперёд
 RESOURCE ID: combat_title_season_24
 TEXT: Боевая Лига GO: Сумеречные Тропы
 
+RESOURCE ID: combat_title_season_25
+TEXT: Боевая Лига GO: Путешествия Мечты
+
 RESOURCE ID: combat_ultra_league
 TEXT: Ultra League
 
@@ -30452,6 +30455,9 @@ TEXT: Декабрьский День Сообщества 2025
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: Декабрьский День Сообщества 2025 – Выходные
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: Декабрьский День Сообщества 2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: День сообщества: Дейно
@@ -31521,6 +31527,27 @@ TEXT: Квест на время Декабрьского дня сообщес
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: Квест на время Декабрьского дня сообщества (6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: Победи одного Рейдового Босса типов Тёмный или Сталь с Бишарпом в качестве приятеля, чтобы эволюционировать его в Кингамбита
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: Эволюционируй Покемонов события, чтобы получить их атаки Дня Сообщества
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: Тематические Полевые Ивент-Квесты, наградами за которые являются встречи с Покемонами события этого года
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: Появляется больше диких Груки, Валпиксов, Алольских Валпиксов, Скорбанни, Тинкатинк и Лечонков!
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: Больше шансов встретить Сияющих Покемонов и Покемонов с Особыми Фонами среди Покемонов события этого года
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: Появляется больше диких Фриджибаксов, Собблов, Никитов, Зоруа и Поуниардов!
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: Появляется больше диких Покемонов, представленных в Днях Сообщества 2026 и Классическом Дне Сообщества!
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: Испытание: Мифический клинок
 
@@ -31793,6 +31820,9 @@ TEXT: Чтобы узнать больше, посети <a href="https://pokemo
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Чтобы узнать больше, посети <a href="happy-birthday-professor-willow-2026">этот сайт</a>.
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/community-day-december-2026">этот сайт</a>.
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongolive.com/news">этот сайт</a>.
@@ -35604,6 +35634,9 @@ TEXT: Текущий Сезон: Всегда Вперёд
 
 RESOURCE ID: event_season24_name
 TEXT: Текущий Сезон: Сумеречные Тропы
+
+RESOURCE ID: event_season25_name
+TEXT: Текущий Сезон: Путешествия Мечты
 
 RESOURCE ID: event_season3_name
 TEXT: Сезон открытий
@@ -41540,6 +41573,9 @@ TEXT: Билет на день сообщества Беллспраут
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: Билет на день сообщества Баунсвит
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: Билет: Декабрьский День Сообщества 2026
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: Билет: День Сообщества Флабебе
@@ -55505,6 +55541,9 @@ TEXT: Билет на специальный квест дня сообщест
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: Билет, дающий доступ к квесту на время Карнавал всех влюблённых с 10:00 13 февраля до 20:00 15 февраля 2024 по местному времени, вне зависимости от твоего местонахождения.
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: Билет, дающий доступ к Специальному Квесту Декабрьский День Сообщества 2026 с 9:00 12 декабря по местному времени, вне зависимости от твоего местонахождения.
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: Билет на Специальный Квест День Сообщества Флабебе Сила Цветов с 14:00 14 сентября по местному времени, вне зависимости от твоего местонахождения.
 
@@ -55900,6 +55939,9 @@ TEXT: Этот билет активируется автоматически, �
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальному квесту 21 ноября, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: Этот билет активируется автоматически 12 декабря, чтобы дать тебе доступ к Специальному Квесту Декабрьский День Сообщества 2026, вне зависимости от твоего местонахождения.
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: Этот билет активируется автоматически 14 сентября, чтобы дать тебе доступ к Специальному Квесту Сила Цветов, вне зависимости от твоего местонахождения.
@@ -60597,6 +60639,57 @@ TEXT: Не удалось добавить событие в календарь.
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: <i>Pokémon GO</i> не имеет прав доступа к календарю.
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: Пропуск GO: Тропический Рай
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: Делюкс-Пропуск GO: Тропический Рай + 6 Рангов
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: Делюкс-Пропуск GO: Тропический Рай
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: 5× Мегаэнергии во время исследований со Слоупоком, Слоубро или Слоукингом в качестве приятеля после хотя бы одной Мегаэволюции Слоубро
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/tropical-paradise-2026">этот сайт</a>.
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: 1 декабря – 7 декабря
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: Заработай дополнительные награды и получи доступ к <b>встрече с Пьюкумуку</b> в Ранге 30!
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: Приобрети Делюкс-Пропуск GO: Тропический Рай, чтобы получить доступ к следующим наградам!
+
+• Встреча с Пьюкумуку
+• Встречи с тематическими Ивент-Покемонами
+• 1500 Мегаэнергии Слоубро
+• Редкие Конфеты XL
+ • И многим другим!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">этот сайт</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: 8 декабря – 14 декабря
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: 7× Энергии Транспортёра GO в час
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: Заработай дополнительные награды и получи доступ к <b>Элитной Заряженной ТМ</b> в Ранге 30!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: Приобрети Праздничное Событие Делюкс-Пропуск GO: Коллаборация, чтобы получить доступ к следующим наградам!
+
+• Встреча с Инсинероаром
+• Встречи с тематическими Ивент-Покемонами
+• Элитная Заряженная ТМ
+• Редкие Конфеты XL
+• И многим другим!
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: Счастливые желания
 
@@ -63373,10 +63466,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for ru-RU
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for ru-RU
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -75888,6 +75981,9 @@ TEXT: Покемон-Яблочная Гидра
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: ПОЙМАН ВО ВРЕМЯ МАРАФОНА ПЕЧАТЕЙ
 
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: Праздничное Событие Pokémon Champions
+
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: Ты действительно хочешь передать этого Ивент-Покемона?
 
@@ -80207,7 +80303,10 @@ RESOURCE ID: pokemon_info_mega_evolution_really_confirm
 TEXT: Ты действительно хочешь, чтобы Покемон {0} мегаэволюционировал?
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
-TEXT: Only one Pokémon may be Mega Evolved at a time.
+TEXT: Только один Покемон может проходить мегаэволюцию или протопревращение за раз.
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
+TEXT: Только один Покемон может мегаэволюционировать за раз.
 
 RESOURCE ID: pokemon_info_mega_evolve_need_resources
 TEXT: Нужно больше мегаэнергии: {0}
@@ -87375,6 +87474,9 @@ TEXT: Голосуй за День сообщества с Дратини! По�
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT: Поймай Покемонов типов Вода или Боевой ×{0}
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: Поймай Покемонов типов Трава или Вода ×{0}
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: Поймай Покемонов при погодном усилении ×{0}
@@ -119281,6 +119383,9 @@ TEXT: Отличный пример того, как Эволюция может
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: Давай соберём Кислые Яблоки, чтобы помочь этому исследованию взлететь!
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: Путешествия Мечты
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Сезон GO
 
@@ -119331,6 +119436,9 @@ TEXT: Pokémon GO: Всегда Вперёд
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO: Сумеречные Тропы
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO: Путешествия Мечты
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -119590,6 +119698,19 @@ TEXT: Приобрети Делюкс-Пропуск GO: Декабрь, что�
 • 1 <a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">Временный Инкубатор</a> – это дополнительный бесконечный Инкубатор с ограниченным сроком действия для вынашивания Яиц во время исследований!
 • И многим другим!
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: 1 декабря – 5 января
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: Заработай дополнительные награды и получи доступ к <b>Временному Инкубатору</b> в Ранге 20!
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: Приобрети Делюкс-Пропуск GO: Декабрь, чтобы получить доступ к следующим наградам!
+
+• 1 Суперинкубатор
+• 1 <a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">Временный Инкубатор</a> – это дополнительный бесконечный Инкубатор с ограниченным сроком действия для вынашивания Яиц во время исследований!
+• И многим другим!
+
 RESOURCE ID: season_pass_details_link
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongolive.com/post/go-pass-test-2025">этот сайт</a>.
 
@@ -119612,6 +119733,9 @@ RESOURCE ID: season_pass_details_link_candela2026
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongolive.com/news/global-events-gofest2026-overlays">этот сайт</a>.
 
 RESOURCE ID: season_pass_details_link_december2025
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/go-pass">этот сайт</a>.
+
+RESOURCE ID: season_pass_details_link_december2026
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/go-pass">этот сайт</a>.
 
 RESOURCE ID: season_pass_details_link_february2026
@@ -130144,6 +130268,11 @@ TEXT: <b>Включает следующие награды:</b>
 • Поке-Боллы и Ягоды
 • 12 000 XP и 3000 Звёздной Пыли
 
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>Включает следующие награды:</b>
+• Встречи с Покемонами Дня Сообщества 2026 и Классического Дня Сообщества, все с Особыми Фонами
+• Элитная Заряженная ТМ, Элитная Быстрая ТМ, 2 Инкубатора и другие!
+
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>Включает следующие награды:</b>
 • Внутриигровые премиум-предметы, такие как Боевой Премиум-Пропуск, Заряженная TM и Редкая Конфета
@@ -134990,6 +135119,9 @@ TEXT: Ghost in the Machine (1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Поймай Новогоднее Настроение
 
@@ -135682,6 +135814,9 @@ TEXT: Премиум-квест на время Общие успехи
 
 RESOURCE ID: triumph_together_event_name
 TEXT: Общие успехи
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: Тропический Рай
 
 RESOURCE ID: troydisk.1_title
 TEXT: Приманка

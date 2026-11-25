@@ -21792,7 +21792,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Partner Petualangan
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Your buddy can’t eat another Berry right now.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Yakin ingin berhenti memberi camilan kepada partner?
@@ -28029,6 +28029,9 @@ TEXT: GO Battle League: Terus Melangkah Maju
 RESOURCE ID: combat_title_season_24
 TEXT: GO Battle League: Jejak Senja
 
+RESOURCE ID: combat_title_season_25
+TEXT: GO Battle League: Destinasi Dambaan
+
 RESOURCE ID: combat_ultra_league
 TEXT: Liga Ultra
 
@@ -28139,6 +28142,9 @@ TEXT: Hari Komunitas Desember 2025
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: Hari Komunitas Desember 2025 – Akhir Pekan
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: Hari Komunitas Desember 2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: Community Day: Deino
@@ -29210,6 +29216,27 @@ TEXT: Penelitian Berwaktu Hari Komunitas Desember (5/6)
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: Penelitian Berwaktu Hari Komunitas Desember (6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: Kalahkan satu Bos Raid tipe Kegelapan atau Logam dengan Bisharp sebagai partnermu untuk mengevolusikannya menjadi Kingambit
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: Evolusikan Pokémon yang terpilih untuk memperoleh jurus Hari Komunitas
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: Penelitian Lapangan bertema event berhadiah pertemuan dengan Pokémon yang terpilih pada tahun ini
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: Lebih banyak Grookey, Vulpix, Alolan Vulpix, Scorbunny, Tinkatink, dan Lechonk yang muncul di alam liar!
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: Peningkatan peluang bertemu dengan Pokémon Bersinar dan Pokémon dengan Latar Belakang Spesial di antara para Pokémon yang terpilih pada tahun ini
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: Lebih banyak Frigibax, Sobble, Nickit, Zorua, dan Pawniard yang muncul di alam liar!
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: Pokémon yang terpilih selama Hari Komunitas 2026 dan Hari Komunitas Klasik kini muncul di alam liar!
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: Tantangan Pedang Mitos
 
@@ -29482,6 +29509,9 @@ TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/10
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="happy-birthday-professor-willow-2026">situs web</a>.
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/community-day-december-2026">situs web</a>.
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongolive.com/news">situs web</a>.
@@ -33285,6 +33315,9 @@ TEXT: Musim Sekarang: Terus Melangkah Maju
 
 RESOURCE ID: event_season24_name
 TEXT: Musim Sekarang: Jejak Senja
+
+RESOURCE ID: event_season25_name
+TEXT: Musim Sekarang: Destinasi Dambaan
 
 RESOURCE ID: event_season3_name
 TEXT: Musim Penjelajahan
@@ -39124,6 +39157,9 @@ TEXT: Tiket Hari Komunitas Bellsprout
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: Tiket Hari Komunitas Bounsweet
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: Tiket Hari Komunitas Desember 2026
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: Tiket Hari Komunitas Flabébé
@@ -53077,6 +53113,9 @@ TEXT: Tiket untuk mengakses Penelitian Spesial: Hari Komunitas Bounsweet mulai 1
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: Tiket untuk mengakses Penelitian Berwaktu: Karnaval Kasih Sayang dari Selasa, 13 Februari, pukul 10.00 hingga Kamis, 15 Februari 2024, pukul 20.00 waktu setempat, di mana pun kamu berada.
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: Tiket untuk mengakses Penelitian Spesial Hari Komunitas Desember 2026 mulai 12 Desember, pukul 9.00 waktu setempat, di mana pun kamu berada.
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: Tiket untuk mengakses Penelitian Spesial: Hari Komunitas Flabébé mulai 14 September, pukul 14.00 waktu setempat, di mana pun kamu berada.
 
@@ -53472,6 +53511,9 @@ TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke cerita Penelit
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: Tiket ini akan aktif secara otomatis untuk memberikan akses ke Penelitian Spesial pada tanggal 12 November 2022, di mana pun kamu berada.
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: Tiket ini akan aktif secara otomatis pada 12 Desember dan memberimu akses ke Penelitian Spesial Hari Komunitas Desember 2026, di mana pun kamu berada.
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: Tiket ini akan aktif secara otomatis pada 14 September dan memberimu akses ke Penelitian Spesial Kekuatan Bunga, di mana pun kamu berada.
@@ -58167,6 +58209,57 @@ TEXT: Event tidak dapat ditambahkan ke kalender.
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: Pokémon GO tidak memiliki izin ke kalender.
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: Tiket GO: Surga Tropis
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: Tiket GO Luks: Surga Tropis + 6 Rank
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: Tiket GO Luks: Surga Tropis
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: Energi Mega ×5 saat menjelajah bersama Slowpoke, Slowbro, atau Slowking sebagai partnermu setelah melakukan Evolusi Mega pada Slowbro setidaknya satu kali
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/tropical-paradise-2026">situs web</a>.
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: 1 Desember – 7 Desember
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: Dapatkan hadiah tambahan dan buka <b>Pertemuan dengan Pyukumuku</b> di Rank 30!
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: Beli Tiket GO Luks: Surga Tropis untuk membuka hadiah berikut!
+
+• Pertemuan dengan Pyukumuku
+• Pertemuan dengan Pokémon bertema event
+• 1.500 Energi Mega Slowbro
+• Permen Langka XL
+• Dan masih banyak lagi!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">situs web</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: 8 Desember – 14 Desember
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: Energi Alat Transfer GO yang diperoleh per jam ×7
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: Dapatkan hadiah tambahan dan buka <b>MJ Super Elite </b> di Rank 30!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: Beli Tiket GO Luks: Event Selebrasi Kolaborasi untuk membuka hadiah berikut!!
+
+• Pertemuan dengan Incineroar
+• Pertemuan dengan Pokémon bertema event
+• MJ Super Elite
+• Permen Langka XL
+• Dan masih banyak lagi!
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: Harapan Keberuntungan
 
@@ -60908,10 +61001,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for id-ID
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for id-ID
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR
@@ -68282,7 +68375,7 @@ RESOURCE ID: phantump_mastery_sep2026
 TEXT: Master Menangkap: Phantump
 
 RESOURCE ID: phenomenaandeffects_filter_group_key
-TEXT: Phenomena and Effects
+TEXT: Fenomena dan Efek
 
 RESOURCE ID: photo_saved
 TEXT: Foto disimpan
@@ -73479,6 +73572,9 @@ TEXT: Pokémon Boa Apel
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: DITANGKAP DI RELI STEMPEL
 
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: Event Selebrasi Pokémon Champions
+
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: Yakin ingin mentransfer Pokémon Event ini?
 
@@ -77755,6 +77851,9 @@ RESOURCE ID: pokemon_info_mega_evolution_really_confirm
 TEXT: Yakin ingin Evolusi Mega {0}?
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
+TEXT: Hanya satu Pokémon yang bisa Evolusi Mega atau Reversi Primal di saat yang sama.
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
 TEXT: Hanya satu Pokémon yang bisa Evolusi Mega di saat yang sama.
 
 RESOURCE ID: pokemon_info_mega_evolve_need_resources
@@ -84911,6 +85010,9 @@ TEXT: Beri suara untuk Hari Komunitas Dratini! Tangkap {0} Pokémon
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT: Tangkap {0} Pokémon tipe Air atau Petarung
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: Tangkap {0} Pokémon tipe Daun atau Air
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: Tangkap {0} Pokémon dengan Pemacu Cuaca
@@ -116687,6 +116789,9 @@ TEXT: Ini adalah contoh luar biasa tentang bagaimana Evolusi dapat membantu Appl
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: Ayo kita kumpulkan beberapa Apel Kecut untuk memulai penelitian ini!
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: Destinasi Dambaan
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Musim GO
 
@@ -116737,6 +116842,9 @@ TEXT: Pokémon GO: Terus Melangkah Maju
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO: Jejak Senja
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO: Destinasi Dambaan
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -116994,6 +117102,19 @@ TEXT: Beli Tiket GO Luks: Desember untuk membuka hadiah berikut!
 • 1 <a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">Mesin Penetas Berwaktu</a>, mesin penetas tambahan dengan penggunaan tak terbatas yang bisa kamu gunakan dalam waktu tertentu untuk menetaskan Telur saat kamu menjelajah!
 • Dan masih banyak lagi!
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: 1 Desember – 5 Januari
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: Dapatkan hadiah tambahan dan buka <b>Mesin Penetas Berwaktu</b> di Rank 20!
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: Beli Tiket GO Luks: Desember untuk membuka hadiah berikut!
+
+• 1 Mesin Penetas Super
+• 1 <a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">Mesin Penetas Berwaktu</a>, yaitu mesin penetas tambahan dengan penggunaan tak terbatas yang bisa kamu gunakan dalam waktu tertentu untuk menetaskan Telur saat kamu menjelajah!
+• Dan masih banyak lagi!
+
 RESOURCE ID: season_pass_details_link
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongolive.com/post/go-pass-test-2025">situs web</a>.
 
@@ -117016,6 +117137,9 @@ RESOURCE ID: season_pass_details_link_candela2026
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongolive.com/news/global-events-gofest2026-overlays">situs web</a>.
 
 RESOURCE ID: season_pass_details_link_december2025
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/go-pass">situs web</a>.
+
+RESOURCE ID: season_pass_details_link_december2026
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/go-pass">situs web</a>.
 
 RESOURCE ID: season_pass_details_link_february2026
@@ -127535,6 +127659,11 @@ TEXT: <b>Termasuk hadiah:</b>
 • Bola Pokémon dan Beri
 • 12.000 XP dan 3.000 Debu Bintang
 
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>Termasuk hadiah:</b>
+• Pertemuan dengan Pokémon dari Hari Komunitas 2026 dan Hari Komunitas Klasik, semuanya memiliki Latar Belakang Spesial
+• MJ Super Elite, MJ Cepat Elite, 2 Mesin Penetas, dan masih banyak lagi!
+
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>Termasuk Hadiah:</b>
 • Item Premium dalam game seperti Tiket Pertarungan Premium, MJ Super, dan Permen Langka
@@ -132365,6 +132494,9 @@ TEXT: Ghost in the Machine (1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Tangkap Keajaiban Liburan
 
@@ -133057,6 +133189,9 @@ TEXT: Penelitian Berwaktu Premium Kemenangan Bersama
 
 RESOURCE ID: triumph_together_event_name
 TEXT: Kemenangan Bersama
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: Surga Tropis
 
 RESOURCE ID: troydisk.1_title
 TEXT: Modul Umpan

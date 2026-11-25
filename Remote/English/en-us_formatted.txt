@@ -21860,7 +21860,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Buddy Adventure
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Your buddy can’t eat another Berry right now.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Are you sure you want to stop giving your buddy treats?
@@ -30281,6 +30281,9 @@ TEXT: GO Battle League: Forever Forward
 RESOURCE ID: combat_title_season_24
 TEXT: GO Battle League: Twilight Trails
 
+RESOURCE ID: combat_title_season_25
+TEXT: GO Battle League: Daydream Destinations
+
 RESOURCE ID: combat_ultra_league
 TEXT: Ultra League
 
@@ -30391,6 +30394,9 @@ TEXT: December Community Day 2025
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: December Community Day 2025 – Weekend
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: December Community Day 2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: Community Day: Deino
@@ -31462,6 +31468,27 @@ TEXT: December Community Day Timed Research (5/6)
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: December Community Day Timed Research (6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: Defeat one Dark- or Steel-type Raid Boss with Bisharp as your buddy to evolve it into Kingambit
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: Evolve featured Pokémon to obtain their Community Day attacks
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: Event-themed Field Research awarding encounters with this year’s featured Pokémon
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: More Grookey, Vulpix, Alolan Vulpix, Scorbunny, Tinkatink, and Lechonk are appearing in the wild!
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: Increased chance to encounter Shiny Pokémon and Pokémon with Special Backgrounds among this year’s featured Pokémon
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: More Frigibax, Sobble, Nickit, Zorua, and Pawniard are appearing in the wild!
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: Pokémon featured during 2026 Community Days and Community Day Classics are appearing in the wild!
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: Mythic Blade Challenge
 
@@ -31734,6 +31761,9 @@ TEXT: For more details, visit the <a href="https://pokemongo.com/news/10th-anniv
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: For more details, visit the <a href="happy-birthday-professor-willow-2026">website</a>.
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: For more details, visit the <a href="https://pokemongo.com/news/community-day-december-2026">website</a>.
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: For more details, visit the <a href="https://pokemongolive.com/news">website</a>.
@@ -35542,6 +35572,9 @@ TEXT: Current Season: Forever Forward
 
 RESOURCE ID: event_season24_name
 TEXT: Current Season: Twilight Trails
+
+RESOURCE ID: event_season25_name
+TEXT: Current Season: Daydream Destinations
 
 RESOURCE ID: event_season3_name
 TEXT: Season of Discovery
@@ -41438,6 +41471,9 @@ TEXT: Bellsprout Community Day Ticket
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: Bounsweet Community Day Ticket
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: December Community Day 2026 Ticket
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: Flabébé Community Day Ticket
@@ -55402,6 +55438,9 @@ TEXT: A ticket to access the Bounsweet Community Day Special Research starting M
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: A ticket to access the Carnival of Love Timed Research from Tuesday, February 13, at 10:00 a.m. to Thursday, February 15, 2024, at 8:00 p.m. local time, wherever you are.
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: A ticket to access the December Community Day 2026 Special Research starting December 12 at 9:00 a.m. local time, wherever you are.
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: A ticket to access the Flabébé Community Day Special Research, Flower Power, starting September 14 at 2:00 p.m. local time, wherever you are.
 
@@ -55797,6 +55836,9 @@ TEXT: This ticket will automatically activate to give you access to the Special 
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: This ticket will automatically activate to give you access to Special Research on November 21, wherever you are in the world.
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: This ticket will automatically activate on December 12 to give you access to the December Community Day 2026 Special Research, wherever you are.
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: This ticket will automatically activate on September 14 to give you access to the Special Research Flower Power, wherever you are.
@@ -60494,6 +60536,57 @@ TEXT: Could not add event to calendar.
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: Pokémon GO does not have calendar permissions.
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: GO Pass: Tropical Paradise
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: GO Pass Deluxe: Tropical Paradise + 6 Ranks
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: GO Pass Deluxe: Tropical Paradise
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: 5× Mega Energy when exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: For more details, visit the <a href="https://pokemongo.com/news/tropical-paradise-2026">website</a>.
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: December 1 – December 7
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: Earn additional rewards and unlock an <b>encounter with Pyukumuku</b> at Rank 30!
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: Purchase GO Pass Deluxe: Tropical Paradise to unlock the following rewards!
+
+• An encounter with Pyukumuku
+• Encounters with event-themed Pokémon
+• 1,500 Slowbro Mega Energy
+• Rare Candy XL
+• And much more!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: For more details, visit the <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">website</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: December 8 – December 14
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: 7× GO Transporter Energy gained per hour
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: Earn additional rewards and unlock an <b>Elite Charged TM</b> at Rank 30!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: Purchase GO Pass Deluxe: Collaboration Celebration Event to unlock the following rewards!
+
+• Encounter with Incineroar
+• Encounters with event-themed Pokémon
+• Elite Charged TM
+• Rare Candy XL
+• And much more!
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: Lucky Wishes
 
@@ -63267,10 +63360,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for en-US
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for en-US
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR SHOWER
@@ -75788,6 +75881,9 @@ TEXT: Apple Hydra Pokémon
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: CAUGHT DURING A STAMP RALLY
 
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: Pokémon Champions Celebration Event
+
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: Do you really want to transfer this Event Pokémon?
 
@@ -80105,6 +80201,9 @@ RESOURCE ID: pokemon_info_mega_evolution_really_confirm
 TEXT: Do you really want to Mega Evolve {0}?
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
+TEXT: Only one Pokémon may be Mega Evolved or be in its primal form at a time.
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
 TEXT: Only one Pokémon may be Mega Evolved at a time.
 
 RESOURCE ID: pokemon_info_mega_evolve_need_resources
@@ -87267,6 +87366,9 @@ TEXT: Vote for Dratini Community Day! Catch {0} Pokémon
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT: Catch {0} Water- or Fighting-type Pokémon
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: Catch {0} Grass- or Water-type Pokémon
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: Catch {0} Pokémon with Weather Boost
@@ -119164,6 +119266,9 @@ TEXT: It’s a wonderful example of how Evolution can help Applin adapt and reac
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: Let’s gather some Tart Apples to help this research get off the ground!
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: Daydream Destinations
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Season of GO
 
@@ -119214,6 +119319,9 @@ TEXT: Pokémon GO: Forever Forward
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO: Twilight Trails
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO: Daydream Destinations
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -119472,6 +119580,19 @@ TEXT: Purchase GO Pass Deluxe: December to unlock the following rewards!
 • One <a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">Timed Incubator</a>, which is an additional unlimited-use Incubator that you can use for a limited time to hatch Eggs as you explore!
 • And much more!
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: December 1 – January 5
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: Earn additional rewards and unlock a <b>Timed Incubator</b> at Rank 20!
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: Purchase GO Pass Deluxe: December to unlock the following rewards!
+
+• One Super Incubator
+• One <a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">Timed Incubator</a>, which is an additional unlimited-use Incubator that you can use for a limited time to hatch Eggs as you explore!
+• And much more!
+
 RESOURCE ID: season_pass_details_link
 TEXT: For more details, visit the <a href="https://pokemongolive.com/post/go-pass-test-2025">website</a>.
 
@@ -119494,6 +119615,9 @@ RESOURCE ID: season_pass_details_link_candela2026
 TEXT: For more details, visit the <a href="https://pokemongolive.com/news/global-events-gofest2026-overlays">website</a>.
 
 RESOURCE ID: season_pass_details_link_december2025
+TEXT: For more details, visit the <a href="https://pokemongo.com/go-pass">website</a>.
+
+RESOURCE ID: season_pass_details_link_december2026
 TEXT: For more details, visit the <a href="https://pokemongo.com/go-pass">website</a>.
 
 RESOURCE ID: season_pass_details_link_february2026
@@ -130033,6 +130157,11 @@ TEXT: <b>Included rewards:</b>
 • Poké Balls and Berries
 • 12,000 XP and 3,000 Stardust
 
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>Included rewards:</b>
+• Encounters with 2026 Community Day and Community Day Classic Pokémon, all with Special Backgrounds
+• An Elite Charged TM, an Elite Fast TM, two Incubators, and more!
+
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>Included rewards:</b>
 • Premium in-game items, such as a Premium Battle Pass, a Charged TM, and Rare Candy
@@ -134904,6 +135033,9 @@ TEXT: Ghost in the Machine (1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Catch the Holiday Magic
 
@@ -135596,6 +135728,9 @@ TEXT: Triumph Together Premium Timed Research
 
 RESOURCE ID: triumph_together_event_name
 TEXT: Triumph Together
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: Tropical Paradise
 
 RESOURCE ID: troydisk.1_title
 TEXT: Lure Module

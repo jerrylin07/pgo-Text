@@ -22283,7 +22283,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: การผจญภัยกับคู่หู
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Your buddy can’t eat another Berry right now.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: คุณแน่ใจหรือไม่ว่าจะหยุดให้ของว่างกับคู่หู?
@@ -29873,7 +29873,7 @@ RESOURCE ID: collection_wcs2024_irl_bonus
 TEXT: คำท้านักสะสมช่อดอกไม้ของแชมเปี้ยน
 
 RESOURCE ID: collections_filter_group_key
-TEXT: Collections
+TEXT: รายการสะสม
 
 RESOURCE ID: color_cup_great_title
 TEXT: การแข่งขัน 4 สี (ver. เกรตลีก)
@@ -30767,6 +30767,9 @@ TEXT: โกแบตเทิลลีก: ก้าวเดินครั้
 RESOURCE ID: combat_title_season_24
 TEXT: โกแบตเทิลลีก: เส้นทางสนธยา
 
+RESOURCE ID: combat_title_season_25
+TEXT: โกแบตเทิลลีก: ปลายทางในห้วงเคลิ้มฝัน
+
 RESOURCE ID: combat_ultra_league
 TEXT: อัลตร้าลีก
 
@@ -30877,6 +30880,9 @@ TEXT: คอมมิวนิตี้เดย์ธันวาคม 2025
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: คอมมิวนิตี้เดย์ธันวาคม 2025 - สุดสัปดาห์
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: คอมมิวนิตี้เดย์ธันวาคม 2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: คอมมิวนิตี้เดย์ : โมโนซึ
@@ -31982,6 +31988,27 @@ TEXT: งานวิจัยแบบจำกัดเวลาคอมม�
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: งานวิจัยแบบจำกัดเวลาคอมมิวนิตี้เดย์ธันวาคม (6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: เอาชนะบอสประเภทความมืดหรือโลหะโดยมีคิริคิซันเป็นคู่หู จะสามารถวิวัฒนาการเป็นโดโดเกซันได้
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: วิวัฒนาการโปเกมอนเด่นเพื่อเรียนรู้ท่าโจมตีของคอมมิวนิตี้เดย์
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: งานวิจัยภาคสนามตามธีมอีเวนต์ที่มีรางวัลเป็นการเผชิญหน้ากับโปเกมอนเด่นปีนี้
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: ซารุโนริ, โรคอน, โรคอน (ร่างอโลลา), ฮิบานี, คานุจัง และกูร์ตงปรากฏตัวมากขึ้นในธรรมชาติ
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: เพิ่มโอกาสเผชิญหน้ากับโปเกมอนสีแตกต่างและโปเกมอนเด่นปีนี้ (มีพื้นหลังพิเศษ)
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: เซบิเอะ, เมซซอน, คุสุเนะ, โซรัว และโคมาทานาปรากฏตัวมากขึ้นในธรรมชาติ
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: โปเกมอนคอมมิวนิตี้เดย์และคอมมิวนิตี้เดย์ (รีเทิร์น) ปี 2026 ปรากฏตัวในธรรมชาติ
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: คำท้าดาบศักดิ์สิทธิ์
 
@@ -32256,6 +32283,9 @@ TEXT: ตรวจสอบรายละเอียดได้ที่<a hr
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="happy-birthday-professor-willow-2026">เว็บไซต์</a>นี้
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/community-day-december-2026">เว็บไซต์</a>นี้
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongolive.com/news">เว็บไซต์</a>นี้
@@ -36205,6 +36235,9 @@ TEXT: ฤดูกาลปัจจุบัน: ก้าวเดินคร
 RESOURCE ID: event_season24_name
 TEXT: ฤดูกาลปัจจุบัน: เส้นทางสนธยา
 
+RESOURCE ID: event_season25_name
+TEXT: ฤดูกาลปัจจุบัน: ปลายทางในห้วงเคลิ้มฝัน
+
 RESOURCE ID: event_season3_name
 TEXT: ฤดูกาลแห่งการค้นพบ
 
@@ -36572,7 +36605,7 @@ RESOURCE ID: evolution_item_use
 TEXT: ใช้ไอเท็มนี้กับโปเกมอนของคุณ!
 
 RESOURCE ID: evolutions_filter_group_key
-TEXT: Evolutions
+TEXT: เกี่ยวกับวิวัฒนาการ
 
 RESOURCE ID: evolve_best_buddy_confirmation
 TEXT: ต้องการวิวัฒนาการคู่หูมิตรแท้
@@ -37882,7 +37915,7 @@ RESOURCE ID: filter_key_dough
 TEXT: กิกะแมกซ์
 
 RESOURCE ID: filter_key_event
-TEXT: event
+TEXT: อีเวนต์
 
 RESOURCE ID: filter_key_evolvemega
 TEXT: วิวัฒนาการเมก้า
@@ -38008,10 +38041,10 @@ RESOURCE ID: filter_key_mega_level
 TEXT: เมก้า
 
 RESOURCE ID: filter_key_more_than
-TEXT: morethan
+TEXT: มากกว่า
 
 RESOURCE ID: filter_key_new_pokedex_entry
-TEXT: newpokedexentry
+TEXT: บันทึกใหม่
 
 RESOURCE ID: filter_key_profile_background
 TEXT: พื้นหลังโพรไฟล์
@@ -38128,10 +38161,10 @@ RESOURCE ID: filter_label_max_pokemon
 TEXT: โปเกมอนแมกซ์
 
 RESOURCE ID: filter_label_more_than_one
-TEXT: More Than 1
+TEXT: มากกว่า 1 ตัว
 
 RESOURCE ID: filter_label_new_pokedex_entry
-TEXT: New Pokédex Entry
+TEXT: บันทึกใหม่
 
 RESOURCE ID: filter_legwear_socks
 TEXT: ถุงเท้า
@@ -42539,6 +42572,9 @@ TEXT: ตั๋วมาดาซึโบมิคอมมิวนิตี�
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: ตั๋วอมาคาจิคอมมิวนิตี้เดย์
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: ตั๋วคอมมิวนิตี้เดย์ธันวาคม 2026
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: ตั๋วฟลาเบเบคอมมิวนิตี้เดย์
@@ -59297,6 +59333,12 @@ TEXT: ตั๋วสำหรับเข้าร่วมงานวิจ�
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยแบบจำกัดเวลา "งานฉลองแห่งความรัก" ตั้งแต่วันที่ 13 กุมภาพันธ์ เวลา 10:00 น. ถึงวันที่ 15 กุมภาพันธ์ 2024 เวลา 20:00 น. ตามเวลาท้องถิ่นไม่ว่าคุณจะอยู่ที่ใด
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ
+คอมมิวนิตี้เดย์ธันวาคม 2026
+ในวันที่ 12 ธันวาคม 2026 9:00 น.
+ตามเวลาท้องถิ่นทั่วโลก
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ
 ฟลาเบเบคอมมิวนิตี้เดย์
@@ -60008,6 +60050,13 @@ TEXT: ตั๋วสำหรับเข้าร่วมงานวิจ�
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: ตั๋วนี้จะทำให้คุณเข้าร่วมงานวิจัยพิเศษในวันที่ 21 พฤศจิกายนได้โดยอัตโนมัติไม่ว่าคุณจะอยู่ที่ใดในโลก
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ
+คอมมิวนิตี้เดย์ธันวาคม 2026
+ในวันที่ 12 ธันวาคม
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ "พลังดอกไม้"
@@ -65184,6 +65233,57 @@ TEXT: ไม่สามารถเพิ่มอีเวนต์ไปย�
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: โปเกมอนโกไม่ได้รับอนุญาตให้เข้าถึงปฏิทิน
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: บัตรผ่าน GO: สรวงสวรรค์เขตร้อน
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: บัตรผ่าน GO Deluxe: สรวงสวรรค์เขตร้อน + 6 ระดับ
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: บัตรผ่าน GO Deluxe: สรวงสวรรค์เขตร้อน
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: 5× พลังงานเมก้าเมื่อสำรวจโดยมียาดง, ยาโดรัน หรือยาโดคิงเป็นคู่หู หลังจากวิวัฒนาการเมก้ายาโดรันอย่างน้อย 1 ครั้ง
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/tropical-paradise-2026">เว็บไซต์</a>นี้
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: 1 ถึง 7 ธันวาคม
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: รับรางวัลเพิ่มเติมและปลดล็อก<b>การเผชิญหน้ากับนามาโคบูชิ</b>ที่ระดับ 30!
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: ซื้อบัตรผ่าน GO Deluxe: สรวงสวรรค์เขตร้อน เพื่อปลดล็อกรางวัลต่อไปนี้!
+
+- การเผชิญหน้ากับนามาโคบูชิ
+- การเผชิญหน้ากับโปเกมอนธีมอีเวนต์
+- 1,500 พลังงานเมก้ายาโดรัน
+- ลูกอมประหลาด XL
+- และอื่น ๆ
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">เว็บไซต์</a>นี้
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: 8 ธันวาคม ถึง 14 ธันวาคม
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: 7× พลังงานเครื่องเคลื่อนย้ายโกที่ได้รับใน 1 ชั่วโมง
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: รับรางวัลเพิ่มเติมและปลดล็อก<b>TM ท่าชาร์จชั้นเลิศ</b>ที่ระดับ 30!
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: ซื้อบัตรผ่าน GO Deluxe: อีเวนต์ฉลองคอลแลป เพื่อปลดล็อกรางวัลต่อไปนี้!
+
+- การเผชิญหน้ากับกาโอกาเอ็น
+- การเผชิญหน้ากับโปเกมอนธีมอีเวนต์
+- TM ท่าชาร์จชั้นเลิศ
+- ลูกอมประหลาด XL
+- และอื่น ๆ
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: คำอธิษฐานแห่งโชคลาภ
 
@@ -68227,10 +68327,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for th-TH
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for th-TH
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -75734,7 +75834,7 @@ RESOURCE ID: phantump_mastery_sep2026
 TEXT: ผู้เชี่ยวชาญการจับ: โบคุเร
 
 RESOURCE ID: phenomenaandeffects_filter_group_key
-TEXT: Phenomena and Effects
+TEXT: ปรากฏการณ์/เอฟเฟกต์ต่าง ๆ
 
 RESOURCE ID: photo_saved
 TEXT: บันทึกรูปภาพแล้ว
@@ -76376,7 +76476,7 @@ RESOURCE ID: plural_friend_sent_you_gift_notification
 TEXT: {0} และเพื่อนอีก {1} คนส่งของขวัญมาให้คุณ!
 
 RESOURCE ID: plus_ranks
-TEXT: +{0} RANKS
+TEXT: +{0} ระดับ
 
 RESOURCE ID: plus_symbol_number_icons
 TEXT: +{0}
@@ -80955,6 +81055,9 @@ TEXT: โปเกมอนงูยักษ์แอปเปิล
 
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: จับระหว่างเล่นแสตมป์แรลลี
+
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: อีเวนต์คอลแลป Pokémon Champions
 
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: คุณแน่ใจใช่ไหมว่าต้องการถ่ายโอน
@@ -87548,6 +87651,10 @@ TEXT: ต้องการวิวัฒนาการเมก้า
 {0}หรือไม่?
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
+TEXT: สามารถวิวัฒนาการเมก้าโปเกมอน
+หรือให้คืนสู่ต้นกำเนิดได้ทีละตัวเท่านั้น
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
 TEXT: สามารถวิวัฒนาการเมก้าโปเกมอนได้เพียง
 ตัวเดียวเท่านั้นในเวลาเดียวกัน
 
@@ -87782,7 +87889,7 @@ RESOURCE ID: pokemon_inventory_remove_favorites
 TEXT: คุณแน่ใจหรือไม่ว่าจะลบการค้นหานี้ออกจากรายการโปรดของคุณ?
 
 RESOURCE ID: pokemon_inventory_see_all
-TEXT: SEE ALL ({0})
+TEXT: ดูโปเกมอนที่เหมือนกัน ({0})
 
 RESOURCE ID: pokemon_inventory_select_all
 TEXT: เลือกทั้งหมด
@@ -87803,7 +87910,7 @@ RESOURCE ID: pokemon_inventory_special_eggs_title
 TEXT: ที่เก็บพิเศษ
 
 RESOURCE ID: pokemon_inventory_storage_full_banner_subtitle
-TEXT: Upgrade?
+TEXT: ต้องการอัปเกรดหรือไม่?
 
 RESOURCE ID: pokemon_inventory_too_many_favorites
 TEXT: คุณมีรายการค้นหาโปรดอยู่มากเกินไป จำเป็นต้องลบการค้นหาส่วนหนึ่งออกจากรายการโปรดก่อน จึงจะบันทึกเพิ่มได้
@@ -91429,7 +91536,7 @@ RESOURCE ID: pokemon_run_2026_thailand_title
 TEXT: Pokémon RUN 30: Thailand Edition
 
 RESOURCE ID: pokemon_search_did_you_mean
-TEXT: Did you mean...
+TEXT: หรือว่า: 
 
 RESOURCE ID: pokemon_shiny_info_transfer_to_professor_confirmation
 TEXT: คุณแน่ใจใช่ไหมว่าต้องการถ่ายโอน
@@ -93150,7 +93257,7 @@ RESOURCE ID: pups_tutorial_p3_body
 TEXT: ด้วยระบบนี้ คุณสามารถสแกนเสาโปเกสต็อปและยิมด้วยการเดินไปรอบ ๆ สถานที่จริงในขณะที่ถ่ายวิดีโอด้วยอุปกรณ์ของคุณ วิดีโอเหล่านี้จะช่วยในการพัฒนาแผนที่ 3 มิติของสถานที่ดังกล่าว
 
 RESOURCE ID: purchase_includes
-TEXT: Purchase Includes:
+TEXT: การซื้อนี้รวมถึง: 
 
 RESOURCE ID: purchase_limit_one
 TEXT: ครั้งเดียวเท่านั้น
@@ -93159,7 +93266,7 @@ RESOURCE ID: purchase_on_web_store_string_key
 TEXT: ซื้อที่ WEB STORE
 
 RESOURCE ID: purchase_options_with_number
-TEXT: PURCHASE OPTIONS ({0})
+TEXT: ตัวเลือกเสริม ({0})
 
 RESOURCE ID: purchases_remaining_text
 TEXT: เหลืออีก {0} ครั้ง
@@ -94914,6 +95021,9 @@ TEXT: จับโปเกมอน {0} ตัวเพื่อโหวตใ
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT: จับโปเกมอนประเภทน้ำหรือต่อสู้ {0} ตัว
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: จับโปเกมอนประเภทหญ้าหรือน้ำ {0} ตัว
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: จับโปเกมอนที่ได้รับบูสต์สภาพอากาศ {0} ตัว
@@ -130604,6 +130714,9 @@ TEXT: เป็นตัวอย่างที่วิเศษที่ช�
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: มาเริ่มจากการเก็บแอปเปิลอมเปรี้ยวกันเถอะ!
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: ปลายทางในห้วงเคลิ้มฝัน
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Season of GO
 
@@ -130654,6 +130767,9 @@ TEXT: Pokémon GO: ก้าวเดินครั้งใหม่
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO: เส้นทางสนธยา
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO: ปลายทางในห้วงเคลิ้มฝัน
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -130920,6 +131036,19 @@ TEXT: ซื้อบัตรผ่าน GO Deluxe: ธันวาคม เ�
 - <a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">เครื่องฟักไข่จำกัดเวลา</a>ที่สามารถฟักไข่ได้ไม่จำกัดจำนวนครั้ง 1 ชิ้น
 - และอื่น ๆ
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: 1 ธันวาคม ถึง 5 มกราคม
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: รับรางวัลเพิ่มเติมและปลดล็อก<b>เครื่องฟักไข่จำกัดเวลา</b>ที่ระดับ 20!
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: ซื้อบัตรผ่าน GO Deluxe: ธันวาคม เพื่อปลดล็อกรางวัลต่อไปนี้!
+
+- เครื่องฟักไข่ชั้นเยี่ยม 1 ชิ้น
+- <a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">เครื่องฟักไข่จำกัดเวลา</a>ที่สามารถฟักไข่ได้ไม่จำกัดจำนวนครั้ง 1 ชิ้น
+- และอื่น ๆ
+
 RESOURCE ID: season_pass_details_link
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongolive.com/post/go-pass-test-2025">เว็บไซต์</a>นี้
 
@@ -130942,6 +131071,9 @@ RESOURCE ID: season_pass_details_link_candela2026
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongolive.com/news/global-events-gofest2026-overlays">เว็บไซต์</a>นี้
 
 RESOURCE ID: season_pass_details_link_december2025
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/go-pass">เว็บไซต์</a>นี้
+
+RESOURCE ID: season_pass_details_link_december2026
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/go-pass">เว็บไซต์</a>นี้
 
 RESOURCE ID: season_pass_details_link_february2026
@@ -133739,7 +133871,7 @@ RESOURCE ID: sizeable_surprises_event_name
 TEXT: ไซส์สุดเซอร์ไพรส์
 
 RESOURCE ID: sizes_filter_group_key
-TEXT: Sizes
+TEXT: ขนาด
 
 RESOURCE ID: skiddo_o_clock
 TEXT: เมเคิลต้นชั่วโมง
@@ -141301,7 +141433,7 @@ RESOURCE ID: team_yellow_intro|5
 TEXT: คุณจะไม่มีวันแพ้หากเชื่อในสัญชาตญาณของตัวเอง!
 
 RESOURCE ID: teamgorocket_filter_group_key
-TEXT: Team GO Rocket
+TEXT: แก๊งโกร็อกเกต
 
 RESOURCE ID: teammedallion_title
 TEXT: เหรียญรางวัลเปลี่ยนทีม
@@ -142682,6 +142814,12 @@ TEXT: <b>รางวัลที่จะได้รับ:</b>
 - การเผชิญหน้ากับโบคุเร 40 ครั้ง
 - มอนสเตอร์บอลและผลไม้
 - 12,000 XP และ 3,000 สตาร์ดัสต์
+
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>รางวัลที่จะได้รับ:</b>
+- การเผชิญหน้ากับโปเกมอนคอมมิวนิตี้เดย์
+และคอมมิวนิตี้เดย์ (รีเทิร์น) ปี 2026 (มีพื้นหลังพิเศษ)
+- TM ท่าชาร์จชั้นเลิศ, TM ท่าเร็วชั้นเลิศ, เครื่องฟักไข่ 2 ชิ้นและอื่น ๆ
 
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>รางวัลที่จะได้รับ:</b>
@@ -148073,6 +148211,9 @@ TEXT: Ghost in the Machine (1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: ฮอลิเดย์เมจิก
 
@@ -148832,6 +148973,9 @@ TEXT: งานวิจัยแบบจำกัดเวลาพร้อ�
 
 RESOURCE ID: triumph_together_event_name
 TEXT: พร้อมหน้าคว้าชัย
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: สรวงสวรรค์เขตร้อน
 
 RESOURCE ID: troydisk.1_title
 TEXT: อุปกรณ์ปล่อยลัวร์
@@ -151633,7 +151777,7 @@ RESOURCE ID: weather_week_event_name
 TEXT: สัปดาห์สภาพอากาศ
 
 RESOURCE ID: web_includes
-TEXT: WEB INCLUDES:
+TEXT: การซื้อผ่านเว็บ: 
 
 RESOURCE ID: web_store_homepage_url_key
 TEXT: https://store.pokemongo.com/?utm_source=PGO&utm_medium=in-game-shop&utm_campaign=pgo_webstore_linkout&utm_content=webstore_icon

@@ -22025,7 +22025,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: 和夥伴一起冒險
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can't eat another berry right now.
+TEXT: Your buddy can’t eat another Berry right now.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: 確定不餵夥伴吃點心了嗎？
@@ -30454,6 +30454,9 @@ TEXT: GO對戰聯盟：嶄新的步伐
 RESOURCE ID: combat_title_season_24
 TEXT: GO對戰聯盟：黃昏之旅
 
+RESOURCE ID: combat_title_season_25
+TEXT: GO對戰聯盟：夢途漫漫
+
 RESOURCE ID: combat_ultra_league
 TEXT: 高級聯盟
 
@@ -30565,6 +30568,9 @@ TEXT: 2025年12月社群日
 
 RESOURCE ID: community_day_dec2025_weekend_event_name
 TEXT: 2025年12月社群日 – 週末
+
+RESOURCE ID: community_day_dec2026_event_name
+TEXT: 12月社群日2026
 
 RESOURCE ID: community_day_deino_event_name
 TEXT: 社群日：單首龍
@@ -31640,6 +31646,27 @@ TEXT: 12月社群日限時調查(5/6)
 RESOURCE ID: dec_2023_timed_research_5
 TEXT: 12月社群日限時調查(6/6)
 
+RESOURCE ID: dec2026_cd_bisharp_evolution
+TEXT: 將劈斬司令設成夥伴，並打倒1隻惡屬性或鋼屬性的頭目寶可夢，就能讓劈斬司令進化成仆斬將軍
+
+RESOURCE ID: dec2026_cd_event_moves
+TEXT: 讓焦點寶可夢進化後，牠們就能學會社群日的招式！
+
+RESOURCE ID: dec2026_cd_field_research
+TEXT: 可遇見今年的焦點寶可夢的田野調查
+
+RESOURCE ID: dec2026_cd_saturday_spawns
+TEXT: 更多敲音猴、六尾、阿羅拉六尾、炎兔兒、小鍛匠、愛吃豚出現在地圖上
+
+RESOURCE ID: dec2026_cd_shiny_background
+TEXT: 容易遇見異色寶可夢與今年的焦點寶可夢（擁有特別背卡）
+
+RESOURCE ID: dec2026_cd_sunday_spawns
+TEXT: 更多涼脊龍、淚眼蜥、偷兒狐、索羅亞、駒刀小兵出現在地圖上
+
+RESOURCE ID: dec2026_cd_weekend_spawns
+TEXT: 2026年的社群日和經典社群日的寶可夢出現在地圖上
+
 RESOURCE ID: dec22_kel_collection_challenge_1
 TEXT: 神幻之劍
 
@@ -31912,6 +31939,9 @@ TEXT: 詳情請至<a href="https://pokemongo.com/news/10th-anniversary-party">�
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: 詳情請至<a href="happy-birthday-professor-willow-2026">網站</a>確認
+
+RESOURCE ID: details_link_key_cd_dec2026
+TEXT: 詳情請至<a href="https://pokemongo.com/news/community-day-december-2026">網站</a>確認
 
 RESOURCE ID: details_link_key_cd_recap2024
 TEXT: 詳情請至<a href="https://pokemongolive.com/news">網站</a>確認
@@ -35749,6 +35779,9 @@ TEXT: 本季：嶄新的步伐
 RESOURCE ID: event_season24_name
 TEXT: 本季：黃昏之旅
 
+RESOURCE ID: event_season25_name
+TEXT: 本季：夢途漫漫
+
 RESOURCE ID: event_season3_name
 TEXT: 探索的季節
 
@@ -37388,7 +37421,7 @@ RESOURCE ID: filter_key_dough
 TEXT: 超極巨化
 
 RESOURCE ID: filter_key_event
-TEXT: 特殊
+TEXT: 服飾＆特殊
 
 RESOURCE ID: filter_key_evolvemega
 TEXT: 超級進化
@@ -37514,7 +37547,7 @@ RESOURCE ID: filter_key_mega_level
 TEXT: 超級
 
 RESOURCE ID: filter_key_more_than
-TEXT: 更多
+TEXT: 超過
 
 RESOURCE ID: filter_key_new_pokedex_entry
 TEXT: 新登錄
@@ -41585,6 +41618,9 @@ TEXT: 喇叭芽社群日入場券
 
 RESOURCE ID: general1.ticket_bounsweetcd2024_title
 TEXT: 甜竹竹社群日入場券
+
+RESOURCE ID: general1.ticket_cd_dec2026_title
+TEXT: 12月社群日2026入場券
 
 RESOURCE ID: general1.ticket_cd_flabebe25_title
 TEXT: 花蓓蓓社群日入場券
@@ -55557,6 +55593,9 @@ TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時�
 RESOURCE ID: item_event_ticket_pink_desc_carnivaloflove
 TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時間2024年2月13日10:00～2月15日20:00領取「愛之嘉年華」限時調查的課題。
 
+RESOURCE ID: item_event_ticket_pink_desc_cd_dec2026
+TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時間2026年12月12日09:00開始參與「12月社群日2026」的特殊調查。
+
 RESOURCE ID: item_event_ticket_pink_desc_cd_flabebe25
 TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時間2025年9月14日14:00開始參與花蓓蓓社群日的特殊調查。
 
@@ -55952,6 +55991,9 @@ TEXT: 入場券將會自動啟用，不論你身在何處，都可以在活動�
 
 RESOURCE ID: item_event_ticket_pink_details_2
 TEXT: 入場券將會自動啟用。不論你身在何處，都可以在當地時間11月21日的活動時間內領取到特殊調查課題。
+
+RESOURCE ID: item_event_ticket_pink_details_cd_dec2026
+TEXT: 入場券將會自動啟用，不論你身在何處，都能在當地時間12月12日參與「12月社群日2026」的特殊調查。
 
 RESOURCE ID: item_event_ticket_pink_details_cd_flabebe25
 TEXT: 入場券將會自動啟用，不論你身在何處，都能在當地時間9月14日開始參與「解開單朵寶可夢之謎！」的特殊調查。
@@ -60658,6 +60700,57 @@ TEXT: 無法新增活動到行事曆
 RESOURCE ID: live_events_ticket_ticket_calendar_event_permission_denied
 TEXT: 尚未允許Pokémon GO使用行事曆
 
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_base_track_title
+TEXT: GO Pass：熱帶樂園
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_plus_6_ranks_title
+TEXT: GO Pass豪華版：熱帶樂園＋6級
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
+TEXT: GO Pass豪華版：熱帶樂園
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
+TEXT: 讓呆殼獸超級進化最少1次後，將呆呆獸、呆殼獸或呆呆王設為夥伴並和牠一起探索時獲得的超級能量增為5倍
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_details_link
+TEXT: 詳情請至<a href="https://pokemongo.com/news/tropical-paradise-2026">網站</a>確認
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_event_duration
+TEXT: 12月1日～7日
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
+TEXT: 可獲得追加的獎勵，並且在級別升上30級後解鎖<b>與拳海參相遇的機會</b>！
+
+RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
+TEXT: 如果購買GO Pass豪華版：熱帶樂園，將能解鎖下列獎勵！
+
+・與拳海參相遇
+・與活動主題寶可夢相遇
+・1500呆殼獸超級能量
+・神奇糖果XL
+・其他
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
+TEXT: 詳情請至<a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">網站</a>確認
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_event_duration
+TEXT: 12月8日～14日
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_home_transfer_energy
+TEXT: 1小時內可獲得的GO傳送裝置能量增為7倍
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_track_unlock_description
+TEXT: 可獲得追加的獎勵，並且在級別升上30級後解鎖<b>厲害特殊招式學習器</b>！
+
+RESOURCE ID: live_ops_event_pass_2027_synapse_winter_upgrade_description
+TEXT: 如果購買GO Pass豪華版：聯名慶典活動，將能解鎖下列獎勵！
+
+・與熾焰咆哮虎相遇
+・與活動主題寶可夢相遇
+・厲害特殊招式學習器
+・神奇糖果XL
+・其他
+
 RESOURCE ID: lny_wishes_tr_title
 TEXT: 幸運心願
 
@@ -63434,10 +63527,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-23T22:23:56.457981+00:00 for zh-TW
-at SHA 3a27b402f02
-Pipeline 4127903, job 60909230
-Patch from: 0.437.98-SHA-222a2919-RC1, 0.439.0-SHA-3df493e8-RC2, 0.441.0-SHA-2a64d474-RC1
+TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for zh-TW
+at SHA 970594d1f92
+Pipeline 4135952, job 61032813
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星雨
@@ -76063,6 +76156,9 @@ TEXT: 蘋果大蛇寶可夢
 RESOURCE ID: pokemon_caught_stamp_rally
 TEXT: 在集章趣中捉到
 
+RESOURCE ID: pokemon_champions_2026_event_title
+TEXT: 《Pokémon Champions》聯名活動
+
 RESOURCE ID: pokemon_costume_info_transfer_to_professor_confirmation
 TEXT: 確定要傳送
 這隻特殊的寶可夢嗎？
@@ -80387,6 +80483,9 @@ RESOURCE ID: pokemon_info_mega_evolution_really_confirm
 TEXT: 你真的要讓 {0} 進行超級進化嗎？
 
 RESOURCE ID: pokemon_info_mega_evolution_replace_detail
+TEXT: 一次只能讓一隻寶可夢進行原始回歸或超級進化
+
+RESOURCE ID: pokemon_info_mega_evolution_replace_detail_out
 TEXT: 一次只能有1隻寶可夢進行超級進化。
 
 RESOURCE ID: pokemon_info_mega_evolve_need_resources
@@ -84253,7 +84352,7 @@ RESOURCE ID: pokemon_run_2026_thailand_title
 TEXT: Pokémon RUN 30: 泰國
 
 RESOURCE ID: pokemon_search_did_you_mean
-TEXT: 或許是：
+TEXT: 是不是要找：
 
 RESOURCE ID: pokemon_shiny_info_transfer_to_professor_confirmation
 TEXT: 確定要傳送這隻異色寶可夢嗎？
@@ -85852,7 +85951,7 @@ RESOURCE ID: pups_tutorial_p3_body
 TEXT: 在寶可補給站和道館散步時，可使用裝置拍攝動畫。動畫將被用來製作該地的3D地圖。
 
 RESOURCE ID: purchase_includes
-TEXT: 購入會包含：
+TEXT: 購買內容包含：
 
 RESOURCE ID: purchase_limit_one
 TEXT: 限購1次
@@ -85861,7 +85960,7 @@ RESOURCE ID: purchase_on_web_store_string_key
 TEXT: 到WEB STORE購買
 
 RESOURCE ID: purchase_options_with_number
-TEXT: 選購（{0}）
+TEXT: 選項（{0}）
 
 RESOURCE ID: purchases_remaining_text
 TEXT: 可再買 {0} 個
@@ -87541,6 +87640,9 @@ TEXT: 為迷你龍社群日投下神聖的一票！捕捉 {0} 隻寶可夢！
 
 RESOURCE ID: quest_catch_water_fighting_plural
 TEXT: 捕捉{0}隻水屬性或格鬥屬性的寶可夢
+
+RESOURCE ID: quest_catch_water_or_grass_plural
+TEXT: 捕捉{0}隻草屬性或水屬性的寶可夢
 
 RESOURCE ID: quest_catch_weather_boost_plural
 TEXT: 捕捉 {0} 隻擁有天氣優勢的寶可夢
@@ -119538,6 +119640,9 @@ TEXT: 就好像啃果蟲進化，追求著更高的境界……
 RESOURCE ID: season24_twilight_trails_tr_flapple_1_3
 TEXT: 我們就先從收集酸酸蘋果開始吧！
 
+RESOURCE ID: season25_daydream_destinations
+TEXT: 夢途漫漫
+
 RESOURCE ID: season_gbl_forecast_title_7
 TEXT: Season of GO
 
@@ -119588,6 +119693,9 @@ TEXT: Pokémon GO：嶄新的步伐
 
 RESOURCE ID: season_gbl_forecast_title_24
 TEXT: Pokémon GO：黃昏之旅
+
+RESOURCE ID: season_gbl_forecast_title_25
+TEXT: Pokémon GO：夢途漫漫
 
 RESOURCE ID: season_partner_research_ltd_amazon_gaming
 TEXT: Limited Partner Research - Hidden Gems : Amazon Prime Gaming
@@ -119845,6 +119953,18 @@ TEXT: 如果購買GO Pass豪華版：12月，將能解鎖下列獎勵！
 ・孵蛋次數無上限的「<a href="https://scopelyexplore.helpshift.com/hc/faq/1118-incubators-hatching-pokemon-eggs/">限時孵化器</a>」
 ・其他
 
+RESOURCE ID: season_pass_december2026_event_duration
+TEXT: 12月1日～1月5日
+
+RESOURCE ID: season_pass_december2026_track_upgrade_header_description
+TEXT: 可獲得追加的獎勵，並且在級別升上20級後解鎖<b>限時孵化器</b>！
+
+RESOURCE ID: season_pass_december2026_upgrade_description
+TEXT: 如果購買GO Pass豪華版：12月，將能解鎖下列獎勵！
+・1個超級孵化器
+・孵蛋次數無上限的「<a href="https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2358-incubators-hatching-pokemon-eggs/">限時孵化器</a>」
+・其他
+
 RESOURCE ID: season_pass_details_link
 TEXT: 詳情請至<a href="https://pokemongolive.com/post/go-pass-test-2025">網站</a>確認
 
@@ -119868,6 +119988,9 @@ TEXT: 詳情請至<a href="https://pokemongolive.com/news/global-events-gofest20
 
 RESOURCE ID: season_pass_details_link_december2025
 TEXT: （詳情請至<a href="https://pokemongo.com/go-pass">網站</a>確認）
+
+RESOURCE ID: season_pass_details_link_december2026
+TEXT: 詳情請至<a href="https://pokemongo.com/go-pass">網站</a>確認
 
 RESOURCE ID: season_pass_details_link_february2026
 TEXT: （詳情請至<a href="https://pokemongo.com/news/go-pass-february-2026">網站</a>確認）
@@ -130401,6 +130524,11 @@ TEXT: <b>可獲得的獎勵：</b>
 ・精靈球和樹果
 ・12000XP和3000星星沙子等
 
+RESOURCE ID: text_rewards_key_cd_dec2026
+TEXT: <b>可獲得的獎勵：</b>
+・與在2026年的社群日和經典社群日登場的寶可夢相遇（擁有特別背卡）
+・厲害特殊招式學習器、厲害一般招式學習器、2個孵化器等
+
 RESOURCE ID: text_rewards_key_cd_flabebe25
 TEXT: <b>可獲得的獎勵：</b>
 ・與花蓓蓓（附有特別背卡）相遇
@@ -135427,6 +135555,9 @@ TEXT: 不可思議的存在(1/1)
 RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: 全球解鎖：不可思議的存在(1/1)
 
+RESOURCE ID: tr_s25_holiday_gift_title
+TEXT: Holiday Gift Timed Research
+
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: 假日魔法
 
@@ -136119,6 +136250,9 @@ TEXT: 隊長的決心特級限時調查
 
 RESOURCE ID: triumph_together_event_name
 TEXT: 隊長的決心
+
+RESOURCE ID: tropical_paradise_2026_event_title
+TEXT: 熱帶樂園
 
 RESOURCE ID: troydisk.1_title
 TEXT: 誘餌模組
@@ -138800,7 +138934,7 @@ RESOURCE ID: weather_week_event_name
 TEXT: 氣象週
 
 RESOURCE ID: web_includes
-TEXT: 網站購入：
+TEXT: 在網站購買：
 
 RESOURCE ID: web_store_homepage_url_key
 TEXT: https://store.pokemongo.com/?utm_source=PGO&utm_medium=in-game-shop&utm_campaign=pgo_webstore_linkout&utm_content=webstore_icon
