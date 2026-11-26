@@ -63959,10 +63959,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T21:52:16.338485+00:00 for de-DE
+TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for de-DE
 at SHA 970594d1f92
-Pipeline 4135952, job 61032813
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.437.0-SHA-6174fcca-RC4, 0.439.0-SHA-6e900373-RC3
+Pipeline 4135952, job 61043763
+Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -135655,7 +135655,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: Befristete Forschung: Festtagsgeschenk
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Magie der Festtage
