@@ -2255,6 +2255,9 @@ TEXT: If the rest of the Trainers of this world are like you, then Team GO Rocke
 RESOURCE ID: arlo_victory#5
 TEXT: It was foolish of you to think you could beat me. It’s because of my brilliance that we have Shadow Pokémon!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: क्लोन स्पेशल रेड दविस
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: ऐरॉन पकड़ने पर ऐग्रॉन मेगा एनर्जि मिलने की संभावना होगी
 
@@ -5161,6 +5164,9 @@ TEXT: Pokémon WCS 2025 टोपी
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: Pokémon WCS 2026 चैंपयिन हेडवेयर
 
+RESOURCE ID: avatar_hat_winona
+TEXT: वनिोना-स्टाइल टोपी
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: ज़र्नियस हेडवेयर
 
@@ -7685,6 +7691,9 @@ TEXT: टिंकाटन पोज़
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: Pokémon WCS 2024 युकुलेले पोज़
 
+RESOURCE ID: avatar_pose_winona
+TEXT: वनिोना पोज़
+
 RESOURCE ID: avatar_pose_01
 TEXT: पोज़
 
@@ -7869,6 +7878,9 @@ TEXT: रीजनल चैम्पियन 2026 टी-शर्ट
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: रीजनल चैम्पियन 2027 टी-शर्ट
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: वनिोना-स्टाइल टॉप और दस्ताने
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: वुलू जैकेट
 
@@ -7999,6 +8011,9 @@ TEXT: Pokémon WCS 2024 चैम्पियन बूट
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: Pokémon WCS 2026 चैंपयिन जूते
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: वनिोना-स्टाइल जूते और पैंट
 
 RESOURCE ID: avatar_shop_description
 TEXT: इन आइटम्स पर नज़र डालें!
@@ -21767,7 +21782,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: पार्टनर के साथ एडवेंचर
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can’t eat another Berry right now.
+TEXT: आपका पार्टनर इस समय और बेरी नहीं खा सकता।
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: क्या आपको वाकई अपने पार्टनर को ट्रीट देना बंद करना है?
@@ -27115,7 +27130,7 @@ RESOURCE ID: collection_wcs2024_irl_bonus
 TEXT: चैंपियन का गुलदस्ता कलेक्शन चैलेंज
 
 RESOURCE ID: collections_filter_group_key
-TEXT: Collections
+TEXT: कलेक्शन
 
 RESOURCE ID: color_cup_great_title
 TEXT: Color Cup: Great League Edition
@@ -29482,6 +29497,9 @@ TEXT: अधकि जानकारी की लिए <a href="https://pokem
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: अधकि जानकारी की लिए <a href="happy-birthday-professor-willow-2026">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/clone-special-raid-day-2026">वेबसाइट</a> पर जाएँ।
 
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/community-day-december-2026">वेबसाइट</a> पर जाएँ।
@@ -33655,7 +33673,7 @@ RESOURCE ID: evolution_item_use
 TEXT: अपने पोकेमॉन पर यह आइटम इस्तेमाल करें!
 
 RESOURCE ID: evolutions_filter_group_key
-TEXT: Evolutions
+TEXT: एवोलूशन
 
 RESOURCE ID: evolve_best_buddy_confirmation
 TEXT: क्या आप अपने सबसे अच्छे पार्टनर {0}को विकसित करना चाहते हैं?
@@ -34889,7 +34907,7 @@ RESOURCE ID: filter_key_dough
 TEXT: जायगैंटामैक्स
 
 RESOURCE ID: filter_key_event
-TEXT: event
+TEXT: ईवेंट
 
 RESOURCE ID: filter_key_evolvemega
 TEXT: मेगा एवॉल्व
@@ -35015,10 +35033,10 @@ RESOURCE ID: filter_key_mega_level
 TEXT: Mega
 
 RESOURCE ID: filter_key_more_than
-TEXT: morethan
+TEXT: से अधकि
 
 RESOURCE ID: filter_key_new_pokedex_entry
-TEXT: newpokedexentry
+TEXT: नई पोकेडेक्स एंट्री
 
 RESOURCE ID: filter_key_profile_background
 TEXT: प्रोफ़ाइल बैकग्राउंड
@@ -35135,10 +35153,10 @@ RESOURCE ID: filter_label_max_pokemon
 TEXT: मैक्स पोकेमॉन
 
 RESOURCE ID: filter_label_more_than_one
-TEXT: More Than 1
+TEXT: 1 से अधकि
 
 RESOURCE ID: filter_label_new_pokedex_entry
-TEXT: New Pokédex Entry
+TEXT: नई पोकेडेक्स एंट्री
 
 RESOURCE ID: filter_legwear_socks
 TEXT: जुराबें
@@ -38471,6 +38489,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: आप चाहे कहीं पर भी हों, लोकल टाइम के अनुसार, 17 और 18 जुलाई, 2021 को सुबह 10:00 बजे से लेकर शाम 6:00 बजे तक हो रहे Pokémon GO फ़ेस्टिवल को एक्सेस करने की टिकट। Pokémon GO की पांचवी सालगिरह के मौके पर इस साल के लिए छूट पर उपलब्ध। ज़्यादा जानकारी इन-गेम न्यूज़ में मिलेगी।
 
 स्पेशल इवेंट के सभी बोनस पाने के लिए, आपको तय समय के दौरान ही खेलना होगा।
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: क्लोन स्पेशल रेड दविस टकिट
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: स्टारैप्टर सुपर मेगा रेड दविस टकिट
@@ -50747,6 +50768,48 @@ TEXT: कार फ़्री डे जॉइन करें!
 RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: आयें और हमारे साथ हर रविवार सुबह 6:00 बजे से 9:45 तक, जकार्ता में इंडोनेशिया कार फ़्री डे मनाएँ! और फ़ील्ड रिसर्च या सीमित समय वाली रिसर्च पूरा कर, लोकेशन बैकग्राउंड वाले, लाल पार्टी हैट पहने पिकाचू से मुलाकात भी पाएँ!
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu's Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu’s Indonesia Journey - सेंट्रल पार्क मॉल 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Pikachu’s Indonesia Journey 2026 सीमति समय वाली रसिर्च
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: पोकेमॉन को पकड़ने पर 3× कैंडी
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: फ़ील्ड रसिर्च टास्क पूरे करें और कांतो रीजन में पहली बार खोजे गए पोकेमॉन से मुलाकात के साथ-साथ अन्य रविार्ड भी पाएँ
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: GO स्नैपशॉट में पकिाचू, ईवी या बाटकि प्रिंट शर्ट वाले पकिाचू के साथ अधकितम तीन बार तक सरप्राइज़ मुलाकातें
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Pikachu’s Indonesia Journey 2026 शुरू हो चुकी है! कांतो रीजन में पहली बार खोजे गए पोकेमॉन और बाटकि प्रिंट शर्ट वाले पकिाचू से मुलाकात करें। साथ ही, सीमति समय वाली रसिर्च पूरी करके मेल्टन से भी मुलाकात करें।
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: सेंट्रल पार्क मॉल में उत्सव शुरू हो चुका है! कांतो रीजन में पहली बार खोजे गए पोकेमॉन को आकर्षति करने वाले अट्रैक्ट मॉड्यूल, लोकेशन बैकग्राउंड की संभावना के साथ बाटकि प्रिंट शर्ट वाले पकिाचू वाली रेड, GO स्नैपशॉट में वशिेष सरप्राइज़ मुलाकातें, और सप्लाई बलून का आनंद लें!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Pikachu’s Indonesia Journey 2026 सीमति समय वाली रसिर्च (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Pikachu’s Indonesia Journey 2026 सीमति समय वाली रसिर्च (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Pikachu’s Indonesia Journey 2026 सीमति समय वाली रसिर्च (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Pikachu’s Indonesia Journey 2026 सीमति समय वाली रसिर्च (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Pikachu’s Indonesia Journey 2026 सीमति समय वाली रसिर्च (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: सीमति समय वाली रसिर्च पूरी करें और बाटकि प्रिंट शर्ट वाले पकिाचू, मेल्टन, और कांतो रीजन में पहली बार खोजे गए पोकेमॉन से मुलाकात करें। साथ में आपको XP, स्टार-डस्ट और अन्य रविार्ड भी मलिेंगे!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: पैटर्न ऑफ़ द वाइल्ड
 
@@ -51238,6 +51301,35 @@ TEXT: इंस्टिंक्ट ग्लोबल चैलेंज
 
 RESOURCE ID: instinct_reward
 TEXT: इंस्टिंक्ट ग्लोबल चैलेंज रिवॉर्ड
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल दविस
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल दविस टकिट बोनस
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: जायगैंटामैक्स इंटेलयिन प्रीमयिम सीमति समय वाली रसिर्च
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल दविस टकिट
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल में दखिीई दे रहे हैं
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: स्थानीय समयानुसार, 5 दसिंबर, 2026 को दुपहर 2:00 बजे से शाम 5:00 बजे तक मलिने वाले स्पेशल बोनस को एक्सेस करने की टकिट।
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: यह टकिट अपने आप ऐक्टविेट होकर, आपको 5 दसिंबर के स्पेशल बोनस का ऐक्सेस देगी।
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>शामलि रविॉर्ड -</b>
+• मैक्स बैटल से 2× XP
+• सीमति समय वाली रसिर्च जो 6,400 मैक्स पार्टकिल, 25,000 XP, और एक मैक्स मशरूम देगी
 
 RESOURCE ID: into_depths_event_name
 TEXT: गुफाओं की गहराई में
@@ -52607,6 +52699,9 @@ TEXT: स्थानीय समयानुसार 3 सितंबर 202
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: स्थानीय समयानुसार 4 अप्रैल सुबह 10 बजे से 4 मई 2025 सुबह 10 बजे तक होने वाले स्पेशल बोनस और सीमित समय वाली रिसर्च को एक्सेस करने की टिकट।
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: स्थानीय समयानुसार, शनविार 19 दसिंबर, 2026 को दुपहर 2:00 बजे से लेकर रात 11:59 बजे तक होने वाली स्पेशल रसिर्च को ऐक्सेस करने की टकिट।
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: एग हैचिंग ऐक्सेस – अगस्त की टिकट, जो कि स्थानीय समयानुसार 3 अगस्त सुबह 10:00 से 3 सितंबर, 2025 सुबह 10:00 तक एक्टिव होगी।
 
@@ -52807,6 +52902,9 @@ TEXT: टिकट
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: यह टिकट अपने आप ऐक्टिवेट होकर 4 अप्रैल को मिलने वाले स्पेशल बोनस और सीमित समय वाली रिसर्च का ऐक्सेस आपको देगा।
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: यह टकिट 19 दसिंबर को अपने आप ऐक्टविेट होकर, आपको स्पेशल बोनस का ऐक्सेस देगी।
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: यह टिकट अपने आप ऐक्टिवेट होकर आपको अगस्त के महीने के लिए एग हैचिंग ऐक्सेस देगी।
@@ -60930,10 +61028,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for hi-IN
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for hi-IN
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -62860,6 +62958,9 @@ TEXT: डाइव
 
 RESOURCE ID: move_name_0615
 TEXT: काओटाओ क्लीव
+
+RESOURCE ID: move_name_0616
+TEXT: सोक
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -68283,7 +68384,7 @@ RESOURCE ID: phantump_mastery_sep2026
 TEXT: कैच मास्टरी - फ़ैंटम्प
 
 RESOURCE ID: phenomenaandeffects_filter_group_key
-TEXT: Phenomena and Effects
+TEXT: प्रतक्रियिाएं और प्रभाव
 
 RESOURCE ID: photo_saved
 TEXT: फ़ोटो सेव हो गई
@@ -68946,7 +69047,7 @@ RESOURCE ID: plural_friend_sent_you_gift_notification
 TEXT: {0} और {1} दूसरे दोस्तों ने आपको गिफ़्ट भेजे हैं!
 
 RESOURCE ID: plus_ranks
-TEXT: +{0} RANKS
+TEXT: +{0} रैंक
 
 RESOURCE ID: plus_symbol_number_icons
 TEXT: +{0}
@@ -77969,7 +78070,7 @@ RESOURCE ID: pokemon_inventory_remove_favorites
 TEXT: क्या आप वाकई इस सर्च को अपने पसंदीदा सेक्शन से हटाना चाहते हैं?
 
 RESOURCE ID: pokemon_inventory_see_all
-TEXT: SEE ALL ({0})
+TEXT: सभी ({0}) देखें
 
 RESOURCE ID: pokemon_inventory_select_all
 TEXT: सभी चुनें
@@ -77987,7 +78088,7 @@ RESOURCE ID: pokemon_inventory_special_eggs_title
 TEXT: बोनस स्टोरेज
 
 RESOURCE ID: pokemon_inventory_storage_full_banner_subtitle
-TEXT: Upgrade?
+TEXT: अपग्रेड करें?
 
 RESOURCE ID: pokemon_inventory_too_many_favorites
 TEXT: आपने बहुत ज़्यादा सर्च को पसंद कर रखा है। और जोड़ने के लिए आपको अपने पसंदीदा सेक्शन से एक सर्च हटानी होगी।
@@ -81606,7 +81707,7 @@ RESOURCE ID: pokemon_run_2026_thailand_title
 TEXT: Pokémon RUN 30 - थाईलैंड एडशिन
 
 RESOURCE ID: pokemon_search_did_you_mean
-TEXT: Did you mean...
+TEXT: क्या आप यह खोज रहे थे...
 
 RESOURCE ID: pokemon_shiny_info_transfer_to_professor_confirmation
 TEXT: क्या आप वाकई इस शाइनी पोकेमॉन को ट्रांसफ़र करना चाहते हैं?
@@ -83205,7 +83306,7 @@ RESOURCE ID: pups_tutorial_p3_body
 TEXT: इस सुविधा की मदद से, आप पोकेस्टॉप और जिम की असल दुनिया वाली लोकेशन के आस-पास घूमकर और अपने स्मार्ट डिवाइस की मदद से वीडियो रिकॉर्ड करके, उन्हें स्कैन कर सकते हैं। यह स्कैन उन लोकेशन के 3D मैप बनाने में काम आएंगे।
 
 RESOURCE ID: purchase_includes
-TEXT: Purchase Includes:
+TEXT: खरीद में शामलि -
 
 RESOURCE ID: purchase_limit_one
 TEXT: सिर्फ़ एक बार
@@ -83214,7 +83315,7 @@ RESOURCE ID: purchase_on_web_store_string_key
 TEXT: WEB STORE पर खरीदें
 
 RESOURCE ID: purchase_options_with_number
-TEXT: PURCHASE OPTIONS ({0})
+TEXT: खरीदने के वकिल्प ({0})
 
 RESOURCE ID: purchases_remaining_text
 TEXT: {0} बचे हैं
@@ -119682,7 +119783,7 @@ RESOURCE ID: sizeable_surprises_event_name
 TEXT: साइज़ सरप्राइज़
 
 RESOURCE ID: sizes_filter_group_key
-TEXT: Sizes
+TEXT: साइज़
 
 RESOURCE ID: skiddo_o_clock
 TEXT: स्किडू ही स्किडू
@@ -126279,7 +126380,7 @@ RESOURCE ID: team_yellow_intro|5
 TEXT: अपने दिल पर भरोसा करने पर आप कभी नहीं हारोगे!
 
 RESOURCE ID: teamgorocket_filter_group_key
-TEXT: Team GO Rocket
+TEXT: टीम GO रॉकेट
 
 RESOURCE ID: teammedallion_title
 TEXT: टीम मेडालियन
@@ -126369,6 +126470,13 @@ TEXT: <b>शामिल रिवॉर्ड :</b>
 • डकलेट के साथ 5 मुलाक़ात
 • 2 इंसेंस, 4 रेयर कैंडी, 4 लकी एग
 • 20 डकलेट कैंडी
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>शामलि बोनस -</b>
+• जमि के फ़ोटो डस्कि स्पनि करने से आठ अतरिक्ति रेड पास
+• रेड से रेयर कैंडी XL प्राप्त करने की अधकि संभावना
+• सफल रेड से 2× स्टार-डस्ट
+• सफल रेड से 50% अतरिक्ति XP
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: विभिन्न फ़ील्ड रिसर्च टास्क को पूरा करने की चुनौती देती इस सीमित समय वाली रिसर्च में आपको अपने पसंद के फ़ीचर्ड पोकेमॉन, हॉर्सी, ट्रैपिंच, स्वाब्लू या स्क्रल्प के साथ मुलाकात का मौका मिलेगा।
@@ -132383,7 +132491,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: छूटयिों का गफ़्टि सीमति समय वाली रसिर्च
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: हॉलिडे मौजिक
@@ -135756,7 +135864,7 @@ RESOURCE ID: weather_week_event_name
 TEXT: वेदर वीक
 
 RESOURCE ID: web_includes
-TEXT: WEB INCLUDES:
+TEXT: वेब में शामलि -
 
 RESOURCE ID: web_store_homepage_url_key
 TEXT: https://store.pokemongo.com/?utm_source=PGO&utm_medium=in-game-shop&utm_campaign=pgo_webstore_linkout&utm_content=webstore_icon

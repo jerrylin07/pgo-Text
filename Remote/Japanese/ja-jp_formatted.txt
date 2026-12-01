@@ -2266,6 +2266,9 @@ TEXT: 一般トレーナーのレベルなんて　知れてるだろ。GOロケ
 RESOURCE ID: arlo_victory#5
 TEXT: ボクに勝とうなんて、なぜ思ったのですか？　頭脳明晰な　ボクのようなリーダーがいなければ、シャドウポケモンもつくれなかったでしょう！
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: コピースペシャルレイドデイ
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: ココドラを捕まえるとボスゴドラのメガエナジーが手に入ることがある
 
@@ -5238,6 +5241,9 @@ TEXT: ポケモンWCS　2025　サンバイザー
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: ポケモンWCS　2026　チャンピオンヘッドウェア
 
+RESOURCE ID: avatar_hat_winona
+TEXT: ナギ　帽子
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: ゼルネアス　ヘッドウェア
 
@@ -7826,6 +7832,9 @@ TEXT: デカヌチャン　ポーズ
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: ポケモンWCS　2024　ウクレレポーズ
 
+RESOURCE ID: avatar_pose_winona
+TEXT: ナギ　ポーズ
+
 RESOURCE ID: avatar_pose_01
 TEXT: ポーズ
 
@@ -8010,6 +8019,9 @@ TEXT: ポケモンWCS　リージョナルチャンピオン　Tシャツ 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: ポケモンWCS　リージョナルチャンピオン　Tシャツ 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: ナギ　トップスセット
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: ウールー　ジャケット
 
@@ -8140,6 +8152,9 @@ TEXT: ポケモンWCS　2024　チャンピオンブーツ
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: ポケモンWCS　2026　チャンピオンシューズ
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: ナギ　ボトムスセット
 
 RESOURCE ID: avatar_shop_description
 TEXT: Check out these items!
@@ -32033,6 +32048,9 @@ TEXT: 詳細は<a href="https://pokemongo.com/news/10th-anniversary-party">ウ�
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: 詳細は<a href="happy-birthday-professor-willow-2026">ウェブサイト</a>でご確認ください
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: 詳細は<a href="https://pokemongo.com/news/clone-special-raid-day-2026">ウェブサイト</a>でご確認ください
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: 詳細は<a href="https://pokemongo.com/news/community-day-december-2026">ウェブサイト</a>でご確認ください
 
@@ -41104,6 +41122,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: 世界中のどこにいても、現地時間2021年7月17日・18日10:00AM～6:00PMに、Pokémon GO Fest に参加できるチケット。詳細は、ゲーム内ニュースで確認できます。
 
 イベントを最大限にお楽しみいただくには、記載の開催時間内に遊び終える必要があります。
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: コピースペシャルレイドデイチケット
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: ムクホークスーパーメガレイドデイチケット
@@ -53364,6 +53385,53 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: 毎週日曜日ジャカルタで6:00AM～9:45AMにカーフリーデー開催
 フィールドリサーチ・タイムチャレンジ完了でロケーション背景つき赤いパーティーハットをかぶったピカチュウに出会えます
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu’s Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu’s Indonesia Journey：セントラルパークモール2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Pikachu’s Indonesia Journey2026タイムチャレンジ
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3×　ピカチュウ・イーブイを捕まえてもらえるアメ
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: フィールドリサーチタスク完了でカントー地方で最初に発見されたポケモンに出会えます！
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: GOスナップショットでピカチュウ・イーブイ・バティックを身にまとったピカチュウのサプライズ3回（1日の上限）
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Pikachu’s Indonesia Journey 2026開催中！カントー地方で最初に発見されたポケモン、バティックを身にまとったピカチュウなどに出会えます。タイムチャレンジ完了でメルタンとも出会えます。
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: セントラルパークモールでイベント開催中。ルアーにカントー地方で最初に発見されたポケモンが反応、バティックを身にまとったピカチュウがレイドに出現（ロケーション背景の可能性あり）、GOスナップショットでのサプライズ、補給気球など盛りだくさん！
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Pikachu’s Indonesia Journey
+2026タイムチャレンジ(1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Pikachu’s Indonesia Journey
+2026タイムチャレンジ(2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Pikachu’s Indonesia Journey
+2026タイムチャレンジ(3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Pikachu’s Indonesia Journey
+2026タイムチャレンジ(4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Pikachu’s Indonesia Journey
+2026タイムチャレンジ(5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: タイムチャレンジ完了でバティックを身にまとったピカチュウ、メルタン、カントー地方で最初に発見されたポケモンに出会え、XP、ほしのすななどがもらえます！
+
 RESOURCE ID: id_potw_2026_title
 TEXT: ワイルドパターン
 
@@ -53859,6 +53927,35 @@ TEXT: インスティンクトグローバルチャレンジ
 
 RESOURCE ID: instinct_reward
 TEXT: インスティンクトグローバルチャレンジリワード
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: インテレオン（キョダイマックス）マックスバトルデイ
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: インテレオン（キョダイマックス）マックスバトルデイチケットボーナス
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: キョダイマックスインテレオンプレミアムタイムチャレンジ
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: インテレオン（キョダイマックス）マックスバトルデイチケット
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: 詳細は<a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">ウェブサイト</a>でご確認ください
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: キョダイマックスしたインテレオンがマックスバトルに出現
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: 現地時間2026年12月5日2:00PM～5:00PMにボーナスを受け取るためのチケット。
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: このチケットは自動的に発動し12月5日にボーナスが受け取れるようになります。
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>もらえるもの：</b>
+・マックスバトルでもらえるXP2倍
+・6400マックス粒子、25000XP、ダイキノコ1個がもらえるタイムチャレンジ、など
 
 RESOURCE ID: into_depths_event_name
 TEXT: 洞窟の奥
@@ -55232,6 +55329,9 @@ TEXT: 現地時間2024年9月3日10:00AMまで「みんなで成長」プレミ�
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: 現地時間2025年4月4日10:00AM～5月4日10:00AMにボーナスを受け取りタイムチャレンジを行うためのチケット。
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: 現地時間2026年12月19日12:00AM～11:59PMにボーナスを受け取るためのチケット。
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: 現地時間2025年8月3日10:00AM～9月3日10:00AMが開催期間の「ふかアクセス：8月」チケット。
 
@@ -55432,6 +55532,9 @@ TEXT: チケット
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: このチケットは自動的に発動し4月4日にボーナスとタイムチャレンジが受け取れるようになります。
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: このチケットは自動的に発動し12月19日にボーナスが受け取れるようになります。
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: このチケットは自動的に発動し8月のふかアクセスが受け取れるようになります。
@@ -63606,10 +63709,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for ja-JP
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for ja-JP
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星群
@@ -65537,6 +65640,9 @@ TEXT: ダイビング
 
 RESOURCE ID: move_name_0615
 TEXT: ドゲザン
+
+RESOURCE ID: move_name_0616
+TEXT: みずびたし
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -85238,7 +85344,7 @@ TEXT: フレンドにプレゼントできるアイテムが増えました
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: ショップで購入できるフレンドへのプレゼントの種類が増えました！
 
-設定をオンにしますか？設定は後からいつでも変更できます。
+フレンドからのプレゼントを受け取る設定をオンにしますか？設定は後からいつでも変更できます。
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: GOパス
@@ -129417,6 +129523,13 @@ TEXT: <b>もらえるもの：</b>
 ・コアルヒーとの出会い5回
 ・おこう2個、ふしぎなアメ4個、しあわせタマゴ4個
 •・コアルヒーのアメ20個など
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>適用ボーナス：</b>
+・ジムのフォトディスクを回してもらえるレイドパス8枚追加
+・レイドでもらえるふしぎなアメXLの可能性増
+・レイド勝利でもらえるほしのすな2倍
+・レイド勝利でもらえる50%XP追加、など
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: 現地時間2024年12月7日2:00PM～5:00PMに、フィールドリサーチタスクをこなしていくことによりタッツー、ナックラー、チルット、クズモーから選んで出会えるタイムチャレンジです。

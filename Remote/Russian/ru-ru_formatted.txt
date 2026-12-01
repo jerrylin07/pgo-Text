@@ -2256,6 +2256,9 @@ TEXT: Если остальные Тренеры этого мира похож�
 RESOURCE ID: arlo_victory#5
 TEXT: Было глупо с твоей стороны думать, что сможешь победить меня. Благодаря моим талантам у нас есть Теневые Покемоны!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Особый Рейдовый День Клон
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Шанс получить Мегаэнергию Аггрона при поимке Арона
 
@@ -5231,6 +5234,9 @@ TEXT: Козырёк ЧМ 2025
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: Головной Убор Чемпиона ЧМ 2026
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Головной Убор в Стиле Вайноны
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Головной Убор Зирнис
 
@@ -7824,6 +7830,9 @@ TEXT: Поза Тинкатон
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: Поза с укулеле ЧМ 2024
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Поза Вайноны
+
 RESOURCE ID: avatar_pose_01
 TEXT: Поза
 
@@ -8008,6 +8017,9 @@ TEXT: Футболка Регионального Чемпиона 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: Футболка Регионального Чемпиона 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Куртка и Перчатки в Стиле Вайноны
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Куртка Вулу
 
@@ -8138,6 +8150,9 @@ TEXT: Ботинки чемпиона ЧМ 2024
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: Ботинки Чемпиона ЧМ 2026
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Обувь и Штаны в Стиле Вайноны
 
 RESOURCE ID: avatar_shop_description
 TEXT: Посмотри эти предметы!
@@ -31821,6 +31836,9 @@ TEXT: Чтобы узнать больше, посети <a href="https://pokemo
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Чтобы узнать больше, посети <a href="happy-birthday-professor-willow-2026">этот сайт</a>.
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/clone-special-raid-day-2026">этот сайт</a>.
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/community-day-december-2026">этот сайт</a>.
 
@@ -40951,6 +40969,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: Билет на Фестиваль Pokémon GO 17 и 18 июля 2021 г. с 10:00 до 18:00 по местному времени, вне зависимости от твоего местонахождения. В этом году специальная цена на билет в честь празднования пятилетнего юбилея Pokémon GO. Подробности можно найти во внутриигровых новостях.
 
 ЧТОБЫ ПОЛУЧИТЬ ВСЕ СПЕЦИАЛЬНЫЕ БОНУСЫ СОБЫТИЯ, НЕОБХОДИМО ИГРАТЬ В УКАЗАННОЕ ВРЕМЯ.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Билет: Особый Рейдовый День Клон
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Билет: День Супер-Мегарейдов Стараптор
@@ -53239,6 +53260,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Присоединяйся, чтобы отпраздновать День без Машин – Индонезия в Джакарте каждое воскресенье с 6:00 до 9:45.
 Выполни Полевой Квест или Квест на Время, чтобы встретить Пикачу в красном праздничном колпаке с Фоном Места.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Путешествие Пикачу в Индонезии 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Путешествие Пикачу в Индонезии в Central Park Mall: 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Квест на Время Путешествие Пикачу в Индонезии 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3× Конфет за поимку Пикачу и Иви
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: Заверши задания Полевых Квестов, чтобы встретить Покемонов, впервые обнаруженных в регионе Канто, и получить другие награды
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: До 3 неожиданных встреч с Пикачу, Иви или Пикачу в рубашке из батика в Стоп-Кадре GO в день
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Начинается Путешествие Пикачу в Индонезии 2026! Повстречай Покемонов, впервые обнаруженных в регионе Канто, и Пикачу в рубашке из батика, а также заверши Квест на Время, чтобы встретить Мелтана.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: Начинается празднование в Central Park Mall! Наслаждайся Приманками, которые привлекают Покемонов, впервые обнаруженных в регионе Канто, рейдами с участием Пикачу в рубашке из батика, у которого может быть Фон Места, а также особыми неожиданными встречами в Стоп-Кадре GO и Воздушными Шарами Снабжения!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Квест на Время Путешествие Пикачу в Индонезии 2026 (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Квест на Время Путешествие Пикачу в Индонезии 2026 (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Квест на Время Путешествие Пикачу в Индонезии 2026 (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Квест на Время Путешествие Пикачу в Индонезии 2026 (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Квест на Время Путешествие Пикачу в Индонезии 2026 (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Заверши Квест на Время, чтобы встретить Пикачу в рубашке из батика, Мелтана и Покемонов, впервые обнаруженных в регионе Канто. А также получить XP, Звёздную Пыль и другие награды!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Узоры Природы
 
@@ -53731,6 +53794,35 @@ TEXT: Глобальное испытание Инстинкт
 
 RESOURCE ID: instinct_reward
 TEXT: Награды за глобальное испытание Инстинкт
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: День Битв Макс: Гигантамакс-Интелеон
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Бонусы Билета День Битв Макс: Гигантамакс-Интелеон
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Премиум-Квест на Время Гигантамакс-Интелеон
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Билет: День Битв Макс: Гигантамакс-Интелеон
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">этот сайт</a>.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Гигантамакс-Интелеон появляется в Битвах Макс
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: Билет, дающий доступ к специальным бонусам 5 декабря 2026 с 14:00 до 17:00 по местному времени, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам 5 декабря, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Включает:</b>
+• 2× XP в Битвах Макс
+• Квест на Время с такими наградами, как 6400 Частиц Макс, 25 000 XP и Гриб Макс
 
 RESOURCE ID: into_depths_event_name
 TEXT: В Глубины
@@ -55104,6 +55196,9 @@ TEXT: Билет, дающий доступ к премиум-квесту на
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: Билет, дающий доступ к специальным бонусам и квесту на время с 10:00 4 апреля до 10:00 4 мая 2025 по местному времени, вне зависимости от твоего местонахождения.
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: Билет, дающий доступ к специальным бонусам в субботу, 19 декабря 2026 с 00:00 до 23:59 по местному времени, вне зависимости от твоего местонахождения.
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: Билет на Участие в Яичной Экспедиции: Август, который будет действовать с 10:00 3 августа до 10:00 3 сентября 2025 по местному времени, вне зависимости от твоего местонахождения.
 
@@ -55304,6 +55399,9 @@ TEXT: Билет
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам и квесту на время с 4 апреля, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: Этот билет активируется автоматически 19 декабря, чтобы дать тебе доступ к специальным бонусам, вне зависимости от твоего местонахождения.
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к Участию в Яичной Экспедиции в августе, вне зависимости от твоего местонахождения.
@@ -63466,10 +63564,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for ru-RU
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for ru-RU
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -65397,6 +65495,9 @@ TEXT: Нырок
 
 RESOURCE ID: move_name_0615
 TEXT: Предательский Удар
+
+RESOURCE ID: move_name_0616
+TEXT: Замачивание
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -129106,6 +129207,13 @@ TEXT: <b>Включает следующие награды:</b>
 • 5 встреч с Даклеттом
 • 2 ладана, 4 редкие конфеты, 4 удачливых яйца
 • 20 Даклетт-конфет
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Включает следующие бонусы:</b>
+• 8 дополнительных Пропусков на Рейды за прокрутку Фотодисков в Гимах
+• Больше шансов получить Редкие Конфеты XL в рейдах
+• 2× Звёздной Пыли за успешное завершение рейдов
+• Дополнительные 50% XP за успешное прохождение рейдов
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: В течение этого квеста на время тебе предстоит выполнить задания полевых квестов, чтобы повстречать выбранных тобой Покемонов: Хорси, Трапинча, Сваблу или Скрелпа!

@@ -2258,6 +2258,9 @@ TEXT: Si les autres Dresseurs de ce monde te ressemblent, le succès de la Team 
 RESOURCE ID: arlo_victory#5
 TEXT: C’était idiot de penser que tu pouvais me battre. C’est grâce à mon génie que nous avons les Pokémon Obscurs !
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Journée de Raids spéciale clones
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Possibilité d'obtenir de la Méga-Énergie Galeking en attrapant des Galekid
 
@@ -5300,6 +5303,9 @@ TEXT: Visière Mondiaux 2025
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: Casquette victoire Mondiaux 2026
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Bonnet à rabat style Alizée
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Chapeau Xerneas
 
@@ -7961,6 +7967,9 @@ TEXT: Pose Forgelina
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: Pose ukulélé Mondiaux 2024
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Pose Alizée
+
 RESOURCE ID: avatar_pose_01
 TEXT: Pose
 
@@ -8145,6 +8154,9 @@ TEXT: T-shirt Championnats Régionaux 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: T-shirt Championnats Régionaux 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Haut et gants style Alizée
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Veste Moumouton
 
@@ -8275,6 +8287,9 @@ TEXT: Bottes victoire Mondiaux 2024
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: Bottes victoire Mondiaux 2026
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Chaussures et pantalon style Alizée
 
 RESOURCE ID: avatar_shop_description
 TEXT: Découvre ces objets !
@@ -31972,6 +31987,9 @@ TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/10th-ann
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Pour plus d’informations, rends-toi sur le <a href="happy-birthday-professor-willow-2026">site Web</a>.
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/clone-special-raid-day-2026">site Web</a>.
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: Pour plus d’informations, rends-toi sur le <a href="https://pokemongo.com/news/community-day-december-2026">site Web</a>.
 
@@ -41097,6 +41115,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: Un ticket pour accéder au Festival Pokémon GO les 17 et 18 juillet 2021, de 10h à 18h (heures locales), où que tu sois. Remise spéciale pour fêter les 5 ans de Pokémon GO. Consulte les Actualités en jeu pour plus d’infos.
 
 Tu dois jouer aux heures indiquées pour recevoir les bonus des évènements spéciaux.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Ticket pour la Journée de Raids spéciale clones
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Ticket pour la Journée de Super Méga-Raids Étouraptor
@@ -53376,6 +53397,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Célèbre la Journée sans voiture à Djakarta, en Indonésie, chaque dimanche de 6h à 9h45.
 Termine des Études de terrain ou une Étude ponctuelle pour rencontrer Pikachu coiffé d’un chapeau de fête rouge avec un Fond de lieu.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Voyage de Pikachu en Indonésie 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Voyage de Pikachu en Indonésie au centre commercial de Central Park : 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Étude ponctuelle Voyage de Pikachu en Indonésie 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3 fois plus de Bonbons pour chaque Pikachu et chaque Évoli attrapé
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: Termine les tâches d’Études de terrain pour rencontrer des Pokémon découverts dans la région de Kanto et obtenir d’autres récompenses
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: Pikachu, Évoli ou Pikachu portant une chemise en batik s’introduisent jusqu’à 3 fois par jour dans tes Clichés GO
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Le Voyage de Pikachu en Indonésie 2026 est en cours ! Rencontre des Pokémon découverts dans la région de Kanto et Pikachu portant une chemise en batik, et termine l’Étude ponctuelle pour rencontrer Meltan.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: La célébration au centre commercial de Central Park bat son plein ! Profite de Modules Leurre pour attirer des Pokémon découverts dans la région de Kanto, de Raids avec Pikachu portant une chemise en batik en vedette avec une chance d’avoir un Fond de lieu, de Pokémon s’introduisant dans tes Clichés GO et de Ballons de ravitaillement !
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Étude ponctuelle Voyage de Pikachu en Indonésie 2026 (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Étude ponctuelle Voyage de Pikachu en Indonésie 2026 (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Étude ponctuelle Voyage de Pikachu en Indonésie 2026 (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Étude ponctuelle Voyage de Pikachu en Indonésie 2026 (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Étude ponctuelle Voyage de Pikachu en Indonésie 2026 (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Termine l’Étude ponctuelle pour rencontrer Pikachu portant une chemise en batik, Meltan et des Pokémon découverts dans la région de Kanto. Elle offrira également en récompense des PX, des Poussières Étoiles et bien d’autres !
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Motifs naturels
 
@@ -53871,6 +53934,35 @@ TEXT: Défi global Intuition
 
 RESOURCE ID: instinct_reward
 TEXT: Récompenses du Défi global Intuition
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: Journée Combat Dynamax Lézargus Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Bonus du ticket pour la Journée Combat Dynamax Lézargus Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Étude ponctuelle premium Lézargus Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Ticket pour la Journée Combat Dynamax Lézargus Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: Pour plus d’informations, rends-toi sur le <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">site Web</a>.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Lézargus Gigamax apparaît dans les Combats Dynamax
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: Un ticket pour accéder à des bonus spéciaux le 5 décembre 2026 de 14h à 17h, heures locales, où que tu sois.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: Ce ticket s’activera automatiquement pour te donner accès à des bonus spéciaux le 5 décembre, où que tu sois.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Donne accès aux bonus suivants :</b>
+• 2 fois plus de PX pour chaque Combat Dynamax remporté
+• Une Étude ponctuelle qui offre en récompense 6 400 Particules Max, 25 000 PX et un Maxi Champi
 
 RESOURCE ID: into_depths_event_name
 TEXT: Dans les profondeurs
@@ -55244,6 +55336,9 @@ TEXT: Un ticket pour accéder à l’Étude ponctuelle premium Grandir ensemble 
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: Un ticket pour accéder à des bonus spéciaux et à une Étude ponctuelle du 4 avril à 10h au 4 mai 2025 à 10h (heures locales), où que tu sois.
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: Un ticket pour accéder à des bonus spéciaux le samedi 19 décembre 2026 de 0h à 23h59, heures locales, où que tu sois.
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: Un ticket pour l’évènement Marche Œuf-phorique : août, qui sera activé du 3 août à 10h au 3 septembre 2025 à 10h, heures locales, où que tu sois.
 
@@ -55444,6 +55539,9 @@ TEXT: Ticket
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: Ce ticket s’activera automatiquement le 4 avril pour te donner accès à des bonus spéciaux et à une Étude ponctuelle, où que tu sois.
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: Ce ticket s’activera automatiquement le 19 décembre pour te donner accès à des bonus spéciaux, où que tu sois.
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: Ce ticket s’activera automatiquement pour te donner accès à Marche Œuf-phorique pendant le mois d’août, où que tu sois.
@@ -63610,10 +63708,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for fr-FR
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for fr-FR
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: PLUIE DE MÉTÉORES
@@ -65541,6 +65639,9 @@ TEXT: Plongée
 
 RESOURCE ID: move_name_0615
 TEXT: Génusection
+
+RESOURCE ID: move_name_0616
+TEXT: Détrempage
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>> +
@@ -129272,6 +129373,13 @@ TEXT: <b>Donne accès à :</b>
 • 5 rencontres avec Couaneton
 • 2 Encens, 4 Super Bonbons, et 4 Œufs Chance
 • 20 Bonbons Couaneton
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Donne accès aux bonus suivants :</b>
+• 8 passes de Raid supplémentaires en faisant tourner les PhotoDisques des Arènes
+• Davantage de chances de recevoir un Super Bonbon L des Raids
+• 2 fois plus de Poussières Étoiles pour chaque Raid remporté
+• 50 % de PX supplémentaires pour chaque Raid terminé
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: Cette Étude ponctuelle, qui t’encourage à terminer des tâches d’Études de terrain, te donnera accès à des rencontres avec les Pokémon en vedette de ton choix : Hypotrempe, Kraknoix, Tylton ou Venalgue.

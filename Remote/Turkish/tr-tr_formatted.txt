@@ -2258,6 +2258,9 @@ TEXT: Dünyadaki diğer Eğitmenler de senin gibiyse GO Roket Takımı'nın zafe
 RESOURCE ID: arlo_victory#5
 TEXT: Beni yenebileceğini düşünmen aptallıktı. Benim zekâm sayesinde Gölge Pokémon’lara sahibiz!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Klon Özel Akın Günü
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Aron yakalayınca Aggron mega enerjisi kazanabilirsiniz
 
@@ -5235,6 +5238,9 @@ TEXT: 2025 Dünya Şampiyonası Siperliği
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: 2026 Dünya Şampiyonu Başlığı
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Winona Tarzı Başlık
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Xerneas Başlığı
 
@@ -7829,6 +7835,9 @@ TEXT: Tinkaton Pozu
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: 2024 Dünya Şampiyonası Ukulele Pozu
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Winona Pozu
+
 RESOURCE ID: avatar_pose_01
 TEXT: Poz
 
@@ -8013,6 +8022,9 @@ TEXT: Bölgesel Şampiyon 2026 Tişörtü
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: Bölgesel Şampiyon 2027 Tişörtü
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Winona Tarzı Üst ve Eldiven
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Wooloo Montu
 
@@ -8143,6 +8155,9 @@ TEXT: 2024 Dünya Şampiyonu Çizmesi
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: 2026 Dünya Şampiyonu Ayakkabısı
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Winona Tarzı Ayakkabı ve Pantolon
 
 RESOURCE ID: avatar_shop_description
 TEXT: Bu eşyalara bir göz atın!
@@ -21914,7 +21929,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Dost Macerası
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can’t eat another Berry right now.
+TEXT: Dostunuz şu anda daha fazla meyve yiyemez.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Dostunuza atıştırmalık vermeyi bırakmak istediğinizden emin misiniz?
@@ -29634,6 +29649,9 @@ TEXT: Ayrıntıları <a href="https://pokemongo.com/news/10th-anniversary-party"
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Ayrıntıları <a href="happy-birthday-professor-willow-2026">internet sitemizden</a> öğrenebilirsiniz.
+
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: Ayrıntıları <a href="https://pokemongo.com/news/clone-special-raid-day-2026">internet sitemizden</a> öğrenebilirsiniz.
 
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: Ayrıntıları <a href="https://pokemongo.com/news/community-day-december-2026">internet sitemizden</a> öğrenebilirsiniz.
@@ -38662,6 +38680,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: Bu bilet 17-18 Temmuz 2021 tarihinde yerel saatle 10:00 - 18:00 arasında Pokémon GO Festivali'ne katılmanıza olanak tanır. Pokémon GO'nun beşinci yıl dönümünü kutlamak için bu yıl indirimli satılıyor. Detaylar, oyun içi Haberler'de bulunabilir.
 
 TÜM ÖZEL ETKİNLİK BONUSLARINI ALMAK İÇİN BELİRTİLEN SÜRE BOYUNCA OYUNDA OLMALISINIZ.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Klon Özel Akın Günü Bileti
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Staraptor Süper Mega Akın Günü Bileti
@@ -50946,6 +50967,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Her pazar 06.00-09.45 saatleri arasında Endonezya’nın Cakarta kentinde gerçekleşecek olan Otomobilsiz Kent Gününü gelin hep birlikte kutlayalım!
 Alan araştırmasını veya süreli araştırmayı tamamlayarak konum arka planına sahip kırmızı parti şapkalı Pikachu ile karşılaşabilirsiniz.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu’nun Endonezya Macerası 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu’nun Endonezya Macerası, Central Park Mall: 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Pikachu’nun Endonezya Macerası 2026 Süreli Araştırması
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: Pikachu ve Eevee yakalama için 3× şeker
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: İlk olarak Kanto bölgesinde keşfedilmiş Pokémon’larla karşılaşmalar ve diğer ödüller için alan araştırmasını tamamlayın
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: GO Fotoğrafta Pikachu, Eevee veya batik gömlekli Pikachu ile günde 3 adede kadar sürpriz karşılaşma
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Pikachu’nun Endonezya Macerası 2026 başladı! İlk olarak Kanto bölgesinde keşfedilmiş Pokémon’larla ve batik gömlekli Pikachu ile karşılaşın. Ayrıca Meltan ile karşılaşmak için süreli araştırmayı tamamlayın.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: Central Park Mall’da kutlama başladı! İlk olarak Kanto bölgesinde keşfedilmiş Pokémon’ları çeken Yem Modüllerinin, konum arka planına sahip olabilecek batik gömlekli Pikachu’nun öne çıktığı akınların, GO Fotoğrafta sürpriz karşılaşmaların ve Tedarik Balonlarının keyfini çıkarın!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Pikachu’nun Endonezya Macerası 2026 Süreli Araştırması (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Pikachu’nun Endonezya Macerası 2026 Süreli Araştırması (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Pikachu’nun Endonezya Macerası 2026 Süreli Araştırması (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Pikachu’nun Endonezya Macerası 2026 Süreli Araştırması (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Pikachu’nun Endonezya Macerası 2026 Süreli Araştırması (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Batik gömlekli Pikachu, Meltan ve ilk olarak Kanto bölgesinde keşfedilmiş Pokémon’larla karşılaşmak için süreli araştırmayı tamamlayın. Bu süreli araştırma ile ayrıca TP, yıldız tozu ve daha fazlasını kazanabilirsiniz!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Doğanın Desenleri
 
@@ -51437,6 +51500,35 @@ TEXT: İçgüdü Küresel Görevi
 
 RESOURCE ID: instinct_reward
 TEXT: İçgüdü Küresel Görevi Ödülleri
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: Gigantamaks Inteleon Maksi Maç Günü
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Gigantamaks Inteleon Maksi Maç Günü Bileti Bonusları
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Gigantamaks Inteleon Premium Süreli Araştırması
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Gigantamaks Inteleon Maksi Maç Günü Bileti
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: Ayrıntıları <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">internet sitemizden</a> öğrenebilirsiniz.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Gigantamaks Inteleon Maksi Maçlarda ortaya çıkıyor
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: 5 Aralık 2026’da, yerel saatle 14.00-17.00 arasında geçerli olacak özel bonuslara dilediğiniz yerden hak kazanmanıza olanak tanıyan bir bilet.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: Bu bilet 5 Aralık’ta geçerli olacak özel bonuslara dilediğiniz yerden hak kazanabilmeniz için otomatik olarak etkinleştirilecek.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Şu bonusları içerir:</b>
+• Maksi Maçlardan 2× TP
+• 6400 Maksi Parçacık, 25.000 TP ve bir Maksi Mantar kazandıran süreli araştırma
 
 RESOURCE ID: into_depths_event_name
 TEXT: Derinliklere Doğru
@@ -52810,6 +52902,9 @@ TEXT: 3 Eylül 2024, yerel saatle 10.00’a kadar sürecek Birlikte Büyüyelim 
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: 4 Nisan 2025, yerel saatle 10.00 - 4 Mayıs 2025, yerel saatle 10.00 arasında gerçekleşecek süreli araştırmaya ve geçerli olacak özel bonuslara dilediğiniz yerden hak kazanmanıza olanak tanıyan bir bilet.
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: 19 Aralık 2026 Cumartesi, yerel saatle 00.00-23.59 arasında geçerli olacak özel bonuslara dilediğiniz yerden hak kazanmanıza olanak tanıyan bir bilet.
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: 3 Ağustos 2025, yerel saatle 10.00 ile 3 Eylül 2025, yerel saatle 10.00 arasında dilediğiniz yerde geçerli olacak Kuluçkalı Keşif Bileti: Ağustos.
 
@@ -53010,6 +53105,9 @@ TEXT: Bilet
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: Bu bilet özel bonuslara ve süreli araştırmaya dilediğiniz yerden hak kazanabilmeniz için 4 Nisan’da otomatik olarak etkinleştirilecek.
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: Bu bilet özel bonuslara dilediğiniz yerden hak kazanabilmeniz için 19 Aralık’ta otomatik olarak etkinleştirilecek.
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: Bu bilet ağustos ayı boyunca dilediğiniz yerde geçerli olacak Kuluçkalı Keşif Bileti erişimi için otomatik olarak etkinleştirilecek.
@@ -61153,10 +61251,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for tr-TR
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for tr-TR
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -63083,6 +63181,9 @@ TEXT: Dalış
 
 RESOURCE ID: move_name_0615
 TEXT: İtaat Kesişi
+
+RESOURCE ID: move_name_0616
+TEXT: Islat
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -126586,6 +126687,13 @@ TEXT: <b>Şu ödülleri içerir:</b>
 • Ducklett ile 5 karşılaşma
 • 2 Tütsü, 4 Nadir Şeker, 4 Şans Yumurtası
 • 20 Ducklett şekeri
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Şu bonusları içerir:</b>
+• Spor salonu fotoğraf disklerini döndürerek ilave 8 Akın Bileti
+• Akınlardan daha yüksek Nadir Büyük Şeker alma şansı
+• Başarıyla tamamlanan süper mega akınlardan 2× yıldız tozu
+• Başarıyla tamamlanan akınlardan ilave %50 TP
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: Alan araştırması görevlerini tamamlamanızı gerektiren bu süreli araştırma seçtiğiniz etkinlik Pokémon’ları Horsea, Trapinch, Swablu veya Skrelp ile karşılaşmalar kazandırıyor!

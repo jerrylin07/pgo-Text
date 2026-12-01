@@ -2257,6 +2257,9 @@ TEXT: Se o resto dos Treinadores do mundo forem como você, o sucesso da Equipe 
 RESOURCE ID: arlo_victory#5
 TEXT: Foi tolice sua acreditar que poderia me derrotar. Graças ao meu brilhantismo, temos os Pokémon Sombrosos.
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Dia de Reides Especial: Clones
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Pegar Aron pode conceder Megaenergia de Aggron.
 
@@ -5336,6 +5339,9 @@ TEXT: Viseira do Mundial 2025
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: Coroa de Campeão do Mundial 2026
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Chapéu estilo da Winona
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Tiara de Xerneas
 
@@ -8037,6 +8043,9 @@ TEXT: Pose de Tinkaton
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: Pose com ukulele do Mundial 2024
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Pose da Winona
+
 RESOURCE ID: avatar_pose_01
 TEXT: Pose
 
@@ -8221,6 +8230,9 @@ TEXT: Camiseta de Campeão Regional 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: Camiseta de Campeão Regional 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Blusa e luvas estilo da Winona
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Agasalho de Wooloo
 
@@ -8351,6 +8363,9 @@ TEXT: Botas de Campeão do Mundial 2024
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: Botas de Campeão do Mundial 2026
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Sapatos e calça estilo da Winona
 
 RESOURCE ID: avatar_shop_description
 TEXT: Confiram estes itens!
@@ -32016,6 +32031,9 @@ TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/10th
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Para mais informações, visite o <a href="happy-birthday-professor-willow-2026">site</a>.
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/clone-special-raid-day-2026">site</a>.
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/community-day-december-2026">site</a>.
 
@@ -41142,6 +41160,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: Um ingresso para participar do Festival de Pokémon GO nos dias 17 e 18 de julho de 2021, das 10h às 18h, horário local, de onde você estiver. Evento em promoção apenas este ano para celebrar o 5º aniversário do Pokémon GO. Mais detalhes podem ser encontrados na seção de novidades do jogo.
 
 VOCÊ DEVE JOGAR DURANTE O HORÁRIO ESPECIFICADO PARA RECEBER TODOS OS BÔNUS ESPECIAIS DO EVENTO.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Ingresso para o Dia de Reides Especial: Clones
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Ingresso para o Dia de Super Megarreides: Staraptor
@@ -53428,6 +53449,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Venha enaltecer o Dia Sem Carro da Indonésia, em Jacarta, todo domingo, das 6h às 9h45.
 Complete a Pesquisa de Campo ou a Pesquisa Temporária para encontrar Pikachu com um chapéu de festa vermelho com um Fundo de Localidade.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Jornada de Pikachu na Indonésia 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Jornada de Pikachu na Indonésia 2026: Central Park Mall
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Pesquisa Temporária de Jornada de Pikachu na Indonésia 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3× Doces ao pegar Pikachu e Eevee
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: Complete tarefas da Pesquisa de Campo para encontrar Pokémon descobertos originalmente na região de Kanto e ganhar outras recompensas
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: Até 3 encontros surpresa com Pikachu, Eevee ou Pikachu com camisa de batik no Retrato GO por dia
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: A Jornada de Pikachu na Indonésia 2026 já começou! Encontre Pokémon descobertos originalmente na região de Kanto e Pikachu com camisa de batik. Além disso, complete a Pesquisa Temporária para encontrar Meltan.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: A celebração no Central Park Mall já começou! Aproveite os Módulos Atrair, que atrairão Pokémon descobertos originalmente na região de Kanto, Reides com Pikachu com camisa de batik com chance de conseguir um com Fundo de Localidade, encontros surpresa especiais no Retrato GO e Balões de Suprimentos!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Pesquisa Temporária de Jornada de Pikachu na Indonésia 2026 (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Pesquisa Temporária de Jornada de Pikachu na Indonésia 2026 (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Pesquisa Temporária de Jornada de Pikachu na Indonésia 2026 (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Pesquisa Temporária de Jornada de Pikachu na Indonésia 2026 (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Pesquisa Temporária de Jornada de Pikachu na Indonésia 2026 (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Complete a Pesquisa Temporária para encontrar Pikachu com camisa de batik, Meltan e Pokémon descobertos originalmente na região de Kanto. Você também ganhará PE, Poeira Estelar e outras recompensas!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Traços da Natureza
 
@@ -53922,6 +53985,35 @@ TEXT: Desafio Global: Instinto
 
 RESOURCE ID: instinct_reward
 TEXT: Recompensas do Desafio Global: Instinto
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: Dia de Batalhas Max: Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Bônus do Ingresso do Dia de Batalhas Max: Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Pesquisa Temporária Premium de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Ingresso para o Dia de Batalhas Max: Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">site</a>.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Inteleon Gigamax está aparecendo em Batalhas Max
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: Um ingresso para acessar bônus especiais em 5 de dezembro de 2026, das 14h às 17h do seu horário local, de onde você estiver.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: Este ingresso será ativado automaticamente para lhe garantir acesso a bônus especiais em 5 de dezembro, de onde você estiver.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Inclui:</b>
+• 2× PE de Batalhas Max
+• Pesquisa Temporária que concede 6.400 Partículas Max, 25.000 PE e 1 Cogumelo Max
 
 RESOURCE ID: into_depths_event_name
 TEXT: Nas Profundezas
@@ -55295,6 +55387,9 @@ TEXT: Um ingresso para acessar a Pesquisa Temporária Premium de Unidos Crescere
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: Um ingresso para acessar bônus especiais e Pesquisa Temporária de 4 de abril, às 10h, até 4 de maio de 2025, às 10h do seu horário local, de onde você estiver.
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: Um ingresso para acessar bônus especiais no sábado, 19 de dezembro de 2026, da 0h às 23h59 do seu horário local, de onde você estiver.
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: Um ingresso para Acesso Chocante: agosto, que estará ativo de 3 de agosto de 2025, às 10h, até 3 de setembro de 2025, às 10h do seu horário local, de onde você estiver.
 
@@ -55495,6 +55590,9 @@ TEXT: Ingresso
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: Este ingresso será ativado automaticamente no dia 4 de abril para lhe garantir acesso a bônus especiais e Pesquisa Temporária, de onde você estiver.
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: Este ingresso será ativado automaticamente no dia 19 de dezembro para lhe garantir acesso a bônus especiais, de onde você estiver.
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: Este ingresso será ativado automaticamente para garantir o seu Acesso Chocante: agosto, de onde você estiver.
@@ -63665,10 +63763,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for pt-BR
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for pt-BR
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: CHUVA DE METEOROS
@@ -65595,6 +65693,9 @@ TEXT: Mergulho
 
 RESOURCE ID: move_name_0615
 TEXT: Humilhação Dividida
+
+RESOURCE ID: move_name_0616
+TEXT: Ensopar
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -129330,6 +129431,13 @@ TEXT: <b>As recompensas incluem:</b>
 • 5 encontros com Ducklett
 • 2 Incensos, 4 Doces Raros, 4 Ovos da Sorte
 • 20 doces de Ducklett
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Os bônus incluem:</b>
+• 8 Passes de Reide adicionais ao girar Fotodiscos de Ginásios
+• Maior chance de receber Doce Raro GG de Reides
+• 2× Poeira Estelar por completar Reides com sucesso
+• 50% a mais de PE por completar Reides com sucesso
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: Esta Pesquisa Temporária, que desafia você a completar tarefas de Pesquisa de Campo, leva a encontros com o Pokémon em destaque da sua escolha: Horsea, Trapinch, Swablu ou Skrelp!

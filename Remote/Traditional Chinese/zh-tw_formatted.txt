@@ -2256,6 +2256,9 @@ TEXT: 看來你實力不怎麼樣嘛，而且我還越來越強呢……
 RESOURCE ID: arlo_victory#5
 TEXT: 看來你實力不怎麼樣嘛，而且我還越來越強呢……
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: 複製特別團體戰日
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: 若捕捉到可可多拉，將有機會獲得波士可多拉超級能量
 
@@ -5213,6 +5216,9 @@ TEXT: WCS 2025 遮陽帽
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: WCS 2026冠軍頭飾
 
+RESOURCE ID: avatar_hat_winona
+TEXT: 娜琪帽子
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: 哲爾尼亞斯頭套
 
@@ -7787,6 +7793,9 @@ TEXT: 巨鍛匠姿勢
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: WCS 2024烏克麗麗姿勢
 
+RESOURCE ID: avatar_pose_winona
+TEXT: 娜琪姿勢
+
 RESOURCE ID: avatar_pose_01
 TEXT: 姿勢
 
@@ -7971,6 +7980,9 @@ TEXT: WCS區域冠軍T恤2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: WCS區域冠軍T恤2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: 娜琪上半身套裝
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: 毛辮羊外套
 
@@ -8101,6 +8113,9 @@ TEXT: WCS 2024冠軍長靴
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: WCS 2026冠軍鞋子
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: 娜琪下半身套裝
 
 RESOURCE ID: avatar_shop_description
 TEXT: 確認換裝道具！
@@ -31940,6 +31955,9 @@ TEXT: 詳情請至<a href="https://pokemongo.com/news/10th-anniversary-party">�
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: 詳情請至<a href="happy-birthday-professor-willow-2026">網站</a>確認
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: 詳情請至<a href="https://pokemongo.com/news/clone-special-raid-day-2026">網站</a>確認
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: 詳情請至<a href="https://pokemongo.com/news/community-day-december-2026">網站</a>確認
 
@@ -41003,6 +41021,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: 不論你身處世界的何處，你都可以使用這張入場券在當地時間2021年7月17日、18日的10:00～18:00參加遊戲裡的Pokémon GO Fest。詳情請至遊戲內快訊確認。
 
 請務必在上述活動時間內完成活動指定的課題，以取得活動獎勵。
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: 複製特別團體戰日入場券
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: 姆克鷹極致超級團體戰日入場券
@@ -53289,6 +53310,53 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: 在雅加達，每週日6:00～9:45會舉辦無車日
 完成田野調查或限時調查後，就能遇見帶著紀念背卡、戴著紅色派對帽的皮卡丘
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu’s Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu’s Indonesia Journey：中央公園購物中心2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Pikachu’s Indonesia Journey 2026限時調查
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 捉到皮卡丘和伊布時可獲得的糖果增為3倍
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: 完成田野調查課題可以遇見在關都地區首次被發現的寶可夢！
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: 皮卡丘、伊布和換上蠟染服飾的皮卡丘將在GO Snapshot中驚喜現身3次（單日上限）
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Pikachu’s Indonesia Journey 2026現正舉辦中！可以遇見在關都地區首次被發現的寶可夢和換上蠟染服飾的皮卡丘等寶可夢。完成限時調查後還能遇見美錄坦。
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: 在中央公園購物中心活動現正舉辦中。活動內容豐富！包含誘餌模組將吸引在關都地區首次被發現的寶可夢，換上蠟染服飾的皮卡丘將在團體戰登場（可能會帶有紀念背卡），寶可夢將在GO Snapshot中驚喜現身，以及出現補給氣球等。
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Pikachu’s Indonesia Journey 2026
+限時調查(1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Pikachu’s Indonesia Journey 2026
+限時調查(2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Pikachu’s Indonesia Journey 2026
+限時調查(3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Pikachu’s Indonesia Journey 2026
+限時調查(4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Pikachu’s Indonesia Journey 2026
+限時調查(5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: 完成限時調查後，就能遇見換上蠟染服飾的皮卡丘、美錄坦和在關都地區首次被發現的寶可夢，以及獲得XP和星星沙子等其他獎勵！
+
 RESOURCE ID: id_potw_2026_title
 TEXT: 曠野花紋
 
@@ -53783,6 +53851,35 @@ TEXT: 靈犀全球大挑戰
 
 RESOURCE ID: instinct_reward
 TEXT: 靈犀全球大挑戰獎勵
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: 千面避役（超極巨化）極巨對戰日
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: 千面避役（超極巨化）極巨對戰日入場券獎勵
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: 超極巨化千面避役特級限時調查
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: 千面避役（超極巨化）極巨對戰日入場券
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: 詳情請至<a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">網站</a>確認
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: 超極巨化的千面避役在極巨對戰中出現了
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時間2026年12月5日14:00～17:00領取特別的獎勵。
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: 入場券將會自動啟動。不論你身在何處，都可以在當地時間12月5日領取特別的獎勵。
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>可獲得的獎勵</b>
+・在極巨對戰獲勝時XP變成2倍
+・完成後即可獲得6400極巨粒子、25000XP及1個極巨菇菇的限時調查課題
 
 RESOURCE ID: into_depths_event_name
 TEXT: 洞窟深處
@@ -55156,6 +55253,9 @@ TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時�
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時間2025年4月4日10:00～5月4日10:00領取獎勵並參與限時調查。
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: 只要擁有這張入場券，不論你在何處，都能在當地時間2026年12月19日00:00～23:59領取特別的獎勵。
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時間2025年8月3日10:00～9月3日10:00領取「孵蛋證：8月」。
 
@@ -55356,6 +55456,9 @@ TEXT: 入場券
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: 入場券將會自動啟用，不論你身在何處，都能在當地時間4月4日領取特別的獎勵與限時調查。
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: 入場券將會自動啟用，不論你身在何處，都能在當地時間12月19日領取特別的獎勵。
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: 入場券將會自動啟用。不論你身在何處，都可以領取8月的孵蛋證。
@@ -63527,10 +63630,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for zh-TW
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for zh-TW
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星雨
@@ -65457,6 +65560,9 @@ TEXT: 潛水
 
 RESOURCE ID: move_name_0615
 TEXT: 仆斬
+
+RESOURCE ID: move_name_0616
+TEXT: 浸水
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -129376,6 +129482,13 @@ TEXT: <b>可獲得的獎勵：</b>
 ・遇見鴨寶寶5次
 ・2個薰香、4顆神奇糖果、4個幸運蛋
 ・20顆鴨寶寶的糖果等
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>可獲得的獎勵：</b>
+・旋轉道館轉盤時可獲得8張額外團體戰入場券
+・在團體戰獲得神奇糖果XL的機率提高
+・在團體戰中獲勝時可獲得2倍星星沙子
+・在團體戰中獲勝時可獲得額外的50%XP等
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: 在本限時調查中，只要在當地時間2024年12月7日14:00～17:00完成田野調查課題，就可以從墨海馬、大顎蟻、青綿鳥或垃垃藻中選擇想遇見的寶可夢。

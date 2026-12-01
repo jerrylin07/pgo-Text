@@ -2314,6 +2314,9 @@ TEXT: หากเทรนเนอร์ที่เหลือทั้ง�
 RESOURCE ID: arlo_victory#5
 TEXT: แกมันโง่ที่คิดว่าจะเอาชนะฉันได้ มันเกิดจากความชาญฉลาดของฉันที่ทำให้เรามีโปเกมอนชาโดว์พวกนี้!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: วันตีบอสพิเศษโคลนนิง
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: เมื่อจับโคโคโดรา อาจได้รับพลังงานเมก้าของบอสโกโดรา
 
@@ -5318,6 +5321,9 @@ TEXT: หมวกกันแดด WCS 2025
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: หมวกแชมเปี้ยน WCS 2026
 
+RESOURCE ID: avatar_hat_winona
+TEXT: หมวกสไตล์นางิ
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: หมวกเซอเนียส
 
@@ -7933,6 +7939,9 @@ TEXT: ท่าโพสเดคานุจัง
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: ท่าโพสอูคูเลเล WCS 2024
 
+RESOURCE ID: avatar_pose_winona
+TEXT: ท่าโพสนางิ
+
 RESOURCE ID: avatar_pose_01
 TEXT: การโพสท่า
 
@@ -8117,6 +8126,9 @@ TEXT: เสื้อยืดแชมป์ภูมิภาค WCS 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: เสื้อยืดแชมป์ภูมิภาค WCS 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: เซ็ตท่อนบนสไตล์นางิ
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: เสื้อแจ็กเก็ตวูลู
 
@@ -8249,6 +8261,9 @@ RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: รองเท้าบู๊ต
 แชมเปี้ยน
 WCS 2026
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: เซ็ตท่อนล่างสไตล์นางิ
 
 RESOURCE ID: avatar_shop_description
 TEXT: ไปส่องไอเท็มเหล่านี้!
@@ -22283,7 +22298,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: การผจญภัยกับคู่หู
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can’t eat another Berry right now.
+TEXT: ไม่สามารถกินผลไม้ได้เพราะอิ่มแล้ว
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: คุณแน่ใจหรือไม่ว่าจะหยุดให้ของว่างกับคู่หู?
@@ -32284,6 +32299,9 @@ TEXT: ตรวจสอบรายละเอียดได้ที่<a hr
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="happy-birthday-professor-willow-2026">เว็บไซต์</a>นี้
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/clone-special-raid-day-2026">เว็บไซต์</a>นี้
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/community-day-december-2026">เว็บไซต์</a>นี้
 
@@ -39322,58 +39340,58 @@ RESOURCE ID: form_shock_drive
 TEXT: ตลับฟ้าแลบ
 
 RESOURCE ID: form_silvally_bug
-TEXT: ประเภท: แมลง
+TEXT: ไทป์ : แมลง
 
 RESOURCE ID: form_silvally_dark
-TEXT: ประเภท: ความมืด
+TEXT: ไทป์ : ความมืด
 
 RESOURCE ID: form_silvally_dragon
-TEXT: ประเภท: มังกร
+TEXT: ไทป์ : มังกร
 
 RESOURCE ID: form_silvally_electric
-TEXT: ประเภท: ไฟฟ้า
+TEXT: ไทป์ : ไฟฟ้า
 
 RESOURCE ID: form_silvally_fairy
-TEXT: ประเภท: แฟรี่
+TEXT: ไทป์ : แฟรี่
 
 RESOURCE ID: form_silvally_fighting
-TEXT: ประเภท: ต่อสู้
+TEXT: ไทป์ : ต่อสู้
 
 RESOURCE ID: form_silvally_fire
-TEXT: ประเภท: ไฟ
+TEXT: ไทป์ : ไฟ
 
 RESOURCE ID: form_silvally_flying
-TEXT: ประเภท: บิน
+TEXT: ไทป์ : บิน
 
 RESOURCE ID: form_silvally_ghost
-TEXT: ประเภท: ผี
+TEXT: ไทป์ : ผี
 
 RESOURCE ID: form_silvally_grass
-TEXT: ประเภท: หญ้า
+TEXT: ไทป์ : หญ้า
 
 RESOURCE ID: form_silvally_ground
-TEXT: ประเภท: ดิน
+TEXT: ไทป์ : ดิน
 
 RESOURCE ID: form_silvally_ice
-TEXT: ประเภท: น้ำแข็ง
+TEXT: ไทป์ : น้ำแข็ง
 
 RESOURCE ID: form_silvally_normal
-TEXT: ประเภท: ปกติ
+TEXT: ไทป์ : ปกติ
 
 RESOURCE ID: form_silvally_poison
-TEXT: ประเภท: พิษ
+TEXT: ไทป์ : พิษ
 
 RESOURCE ID: form_silvally_psychic
-TEXT: ประเภท: พลังจิต
+TEXT: ไทป์ : พลังจิต
 
 RESOURCE ID: form_silvally_rock
-TEXT: ประเภท: หิน
+TEXT: ไทป์ : หิน
 
 RESOURCE ID: form_silvally_steel
-TEXT: ประเภท: โลหะ
+TEXT: ไทป์ : โลหะ
 
 RESOURCE ID: form_silvally_water
-TEXT: ประเภท: น้ำ
+TEXT: ไทป์ : น้ำ
 
 RESOURCE ID: form_single_strike
 TEXT: รูปแบบจู่โจมครั้งเดียว
@@ -41857,6 +41875,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: ตั๋วสำหรับเข้าร่วม Pokémon GO Fest ในวันที่ 17 และ 18 กรกฎาคม 2021 ตั้งแต่เวลา 10:00 น. ถึง 18:00 น. ตามเวลาท้องถิ่นไม่ว่าคุณจะอยู่ที่ใด ซึ่งจำหน่ายในราคาพิเศษเนื่องในโอกาสครบรอบ 5 ปีของ Pokémon GO สามารถดูรายละเอียดได้ที่ข่าวสารในเกม
 
 คุณต้องเล่นเกมในช่วงเวลาที่กำหนดเพื่อรับโบนัสทั้งหมดจากอีเวนต์พิเศษ
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: ตั๋ววันตีบอสพิเศษโคลนนิง
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: ตั๋ววันตีบอสซูเปอร์เมก้ามุคูฮอว์ก
@@ -56292,6 +56313,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: พบกับวันปลอดรถในจาการ์ตาทุกวันอาทิตย์ เวลา 6:00 น. ถึง 9:45 น.
 ทำภารกิจงานวิจัยภาคสนามหรืองานวิจัยแบบจำกัดเวลาให้เสร็จสิ้น เพื่อเผชิญหน้ากับพิคาชูสวมหมวกปาร์ตี้สีแดงที่มีพื้นหลังสถานที่
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu’s Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu’s Indonesia Journey: Central Park Mall 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: งานวิจัยแบบจำกัดเวลา Pikachu’s Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3× ลูกอมจากการจับพิคาชูและอีวุย
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: ทำภารกิจงานวิจัยภาคสนามให้เสร็จสิ้นเพื่อเผชิญหน้ากับโปเกมอนที่ถูกค้นพบครั้งแรกในภูมิภาคคันโต!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: พิคาชู, อีวุย หรือพิคาชูสวมเสื้อบาติกแย่งซีนถ่ายรูปในโกสแนปช็อต 3 ครั้ง (จำนวนครั้งสูงสุดต่อ 1 วัน)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: กำลังจัด Pikachu’s Indonesia Journey 2026! เผชิญหน้ากับโปเกมอนที่ถูกค้นพบครั้งแรกในภูมิภาคคันโต พิคาชูสวมเสื้อบาติก และอื่น ๆ เมื่อทำงานวิจัยแบบจำกัดเวลาสำเร็จก็จะได้เผชิญหน้ากับเมลตันด้วย
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: กำลังจัดอีเวนต์ที่ Central Park Mall โปเกมอนที่ถูกค้นพบครั้งแรกในภูมิภาคคันโตถูกดึงดูดด้วยอุปกรณ์ปล่อยลัวร์ พิคาชูสวมเสื้อบาติกปรากฏตัวในตีบอส (อาจมีพื้นหลังสถานที่) การแย่งซีนถ่ายรูปพิเศษในโกสแนปช็อต บอลลูนเสบียง และอื่น ๆ อีกมากมาย!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: งานวิจัยแบบจำกัดเวลา Pikachu’s Indonesia Journey 2026 (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: งานวิจัยแบบจำกัดเวลา Pikachu’s Indonesia Journey 2026 (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: งานวิจัยแบบจำกัดเวลา Pikachu’s Indonesia Journey 2026 (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: งานวิจัยแบบจำกัดเวลา Pikachu’s Indonesia Journey 2026 (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: งานวิจัยแบบจำกัดเวลา Pikachu’s Indonesia Journey 2026 (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: ทำงานวิจัยแบบจำกัดเวลาให้เสร็จสิ้นเพื่อเผชิญหน้ากับพิคาชูสวมเสื้อบาติก, เมลตัน และโปเกมอนที่ถูกค้นพบครั้งแรกในภูมิภาคคันโต และรับ XP, สตาร์ดัสต์ และอื่น ๆ!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: ลวดลายสไตล์ไวลด์
 
@@ -56799,6 +56862,40 @@ TEXT: คำท้าสำหรับทั่วโลกอินสติ�
 
 RESOURCE ID: instinct_reward
 TEXT: รางวัลคำท้าสำหรับทั่วโลกอินสติงต์
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: วันแบตเทิลแมกซ์อินเทเลียนกิกะแมกซ์
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: โบนัสตั๋ว "วันแบตเทิลแมกซ์อินเทเลียนกิกะแมกซ์"
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: งานวิจัยแบบจำกัดเวลาพรีเมียม: อินเทเลียนกิกะแมกซ์
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: ตั๋ว "วันแบตเทิลแมกซ์อินเทเลียนกิกะแมกซ์"
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">เว็บไซต์</a>นี้
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: อินเทเลียนกิกะแมกซ์ปรากฏตัวในแบตเทิลแมกซ์
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษในวันที่
+5 ธันวาคม 2026 เวลา 14:00-17:00 น.
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
+ในวันที่ 5 ธันวาคม
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>สิ่งที่จะได้รับ:</b>
+- 2× XP เมื่อแบตเทิลแมกซ์เสร็จสิ้น
+- งานวิจัยแบบจำกัดเวลาที่มีรางวัลเป็น 6,400 อนุภาคแมกซ์, 25,000 XP และไดมัชรูม
 
 RESOURCE ID: into_depths_event_name
 TEXT: ลึกไปในถ้ำ
@@ -58585,6 +58682,11 @@ TEXT: ตั๋วสำหรับเข้าร่วมงานวิจ�
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: ตั๋วสำหรับรับโบนัสพิเศษและเข้าร่วมงานวิจัยแบบจำกัดเวลา ตั้งแต่วันที่ 4 เมษายน เวลา 10:00 น. ถึงวันที่ 4 พฤษภาคม 2025 เวลา 10:00 น. ตามเวลาท้องถิ่นไม่ว่าคุณจะอยู่ที่ใด
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษในวันที่
+19 ธันวาคม 2026 เวลา 00:00-23:59 น.
+ตามเวลาท้องถิ่นทั่วโลก
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: ตั๋วสำหรับรับ "สิทธิ์เข้าถึงการฟักไข่: สิงหาคม"
 ตั้งแต่วันที่ 3 สิงหาคม 2025 เวลา 10:00 น. ถึงวันที่ 3 กันยายน 2025 เวลา 10:00 น. ตามเวลาท้องถิ่นทั่วโลก
@@ -58884,6 +58986,12 @@ RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: ตั๋วสำหรับรับโบนัสพิเศษและ
 เข้าร่วมงานวิจัยแบบจำกัดเวลา
 ในวันที่ 4 เมษายน
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
+ในวันที่ 19 ธันวาคม
 คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
 ตามเวลาท้องถิ่นทั่วโลก
 
@@ -68327,10 +68435,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for th-TH
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for th-TH
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -70288,6 +70396,9 @@ TEXT: ดำน้ำ
 
 RESOURCE ID: move_name_0615
 TEXT: ขอขมาฟาดฟัน
+
+RESOURCE ID: move_name_0616
+TEXT: แช่น้ำ
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -141526,6 +141637,14 @@ TEXT: <b>รางวัลที่จะได้รับ:</b>
 - เครื่องหอม 2 ชิ้น, ลูกอมประหลาด 4 เม็ด, ไข่แห่งความสุข 4 ชิ้น
 - ลูกอมโคอารูฮี 20 เม็ด
 
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>โบนัสที่จะได้รับ:</b>
+- บัตรตีบอสเพิ่ม 8 ใบจากการหมุน
+แผ่นภาพที่ยิม
+- เพิ่มโอกาสได้รับลูกอมประหลาด XL จากตีบอส
+- 2× สตาร์ดัสต์ เมื่อตีบอสเสร็จสิ้น
+- +50% XP เมื่อตีบอสเสร็จสิ้น
+
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: งานวิจัยแบบจำกัดเวลานี้จะท้าทายให้คุณทำภารกิจงานวิจัยภาคสนามซึ่งจะนำไปสู่การเผชิญหน้ากับโปเกมอนเด่นตามที่เลือกต่อไปนี้: ทัททู, นัคครา, ทิลท์โท หรือคูซูโม
 
@@ -148212,7 +148331,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: งานวิจัยแบบจำกัดเวลาคริสต์มาส
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: ฮอลิเดย์เมจิก
