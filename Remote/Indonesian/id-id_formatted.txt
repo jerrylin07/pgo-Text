@@ -2255,6 +2255,9 @@ TEXT: Jika Pelatih lain di dunia ini seperti dirimu, maka Tim Roket GO pasti aka
 RESOURCE ID: arlo_victory#5
 TEXT: Bodohnya kau berpikir bisa mengalahkanku. Karena kecerdasanku, kini kami memiliki Pokémon Bayangan!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Hari Raid Spesial Kloning
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Menangkap Aron bisa menghadiahkan Energi Mega Aggron
 
@@ -5173,6 +5176,9 @@ TEXT: Topi Visor WCS 2025
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: Mahkota Juara WCS 2026
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Topi Bergaya Winona
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Aksesori Kepala Xerneas
 
@@ -7708,6 +7714,9 @@ TEXT: Pose Tinkaton
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: Pose Ukulele WCS 2024
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Pose Winona
+
 RESOURCE ID: avatar_pose_01
 TEXT: Pose
 
@@ -7892,6 +7901,9 @@ TEXT: Kaus Regional Champ 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: Kaus Regional Champ 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Atasan & Sarung Tangan Bergaya Winona
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Jaket Wooloo
 
@@ -8022,6 +8034,9 @@ TEXT: Sepatu Bot Juara WCS 2024
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: Sepatu Bot Juara WCS 2026
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Sepatu & Celana Bergaya Winona
 
 RESOURCE ID: avatar_shop_description
 TEXT: Cek item berikut!
@@ -21792,7 +21807,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Partner Petualangan
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can’t eat another Berry right now.
+TEXT: Partnermu tidak bisa makan Beri lagi saat ini.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: Yakin ingin berhenti memberi camilan kepada partner?
@@ -29509,6 +29524,9 @@ TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/10
 
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="happy-birthday-professor-willow-2026">situs web</a>.
+
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/clone-special-raid-day-2026">situs web</a>.
 
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/community-day-december-2026">situs web</a>.
@@ -38525,6 +38543,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: Tiket untuk mengakses Pokémon GO Fest tanggal 17 dan 18 Juli 2021, pukul 10.00 hingga 18.00 waktu setempat setiap hari, di mana pun kamu berada. Didiskon tahun ini dalam rangka merayakan ulang tahun kelima Pokémon GO. Rinciannya bisa dibaca di Berita dalam game.
 
 KAMU HARUS BERMAIN SELAMA WAKTU TERTENTU UNTUK MENDAPATKAN SEMUA BONUS EVENT SPESIAL.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Tiket Hari Raid Spesial Kloning
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Tiket Hari Raid Mega Super Staraptor
@@ -50813,6 +50834,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Mari rayakan Car Free Day Indonesia di Jakarta setiap hari Minggu mulai pukul 06.00 hingga 09.45.
 Selesaikan Penelitian Lapangan atau Penelitian Berwaktu untuk bertemu Pikachu bertopi pesta merah dengan Latar Belakang Lokasi.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu’s Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu’s Indonesia Journey in Central Park Mall: 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Penelitian Berwaktu Pikachu’s Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: Permen ×3 dari menangkap Pikachu dan Eevee
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: Selesaikan tugas Penelitian Lapangan untuk bertemu Pokémon yang pertama kali ditemukan di Daerah Kanto dan berbagai hadiah lainnya!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: Hingga 3 pertemuan kejutan dengan Pikachu, Eevee, atau Pikachu berkemeja Batik di Foto GO setiap harinya
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Pikachu’s Indonesia Journey 2026 sedang diselenggarakan! Temui Pokémon yang pertama kali ditemukan di Daerah Kanto serta Pikachu berkemeja Batik, dan selesaikan Penelitian Berwaktu untuk bertemu Meltan.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: Selebrasi di Central Park Mall sedang diselenggarakan! Nikmati Modul Umpan yang memikat Pokémon yang pertama kali ditemukan di Daerah Kanto, Raid yang menampilkan Pikachu berkemeja Batik yang berpeluang memiliki Latar Belakang Lokasi, kejutan spesial dari Foto GO, dan Balon Suplai!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Penelitian Berwaktu Pikachu’s Indonesia Journey 2026 (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Penelitian Berwaktu Pikachu’s Indonesia Journey 2026 (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Penelitian Berwaktu Pikachu’s Indonesia Journey 2026 (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Penelitian Berwaktu Pikachu’s Indonesia Journey 2026 (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Penelitian Berwaktu Pikachu’s Indonesia Journey 2026 (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Selesaikan Penelitian Berwaktu untuk bertemu Pikachu berkemeja Batik, Meltan, dan Pokémon yang pertama kali ditemukan di Daerah Kanto. Kamu juga akan mendapatkan XP, Debu Bintang, dan berbagai hadiah lainnya!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Pola-Pola Alam Bebas
 
@@ -51304,6 +51367,35 @@ TEXT: Tantangan Global Instinct
 
 RESOURCE ID: instinct_reward
 TEXT: Hadiah Tantangan Global Instinct
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: Hari Pertarungan Max Inteleon Gigantamax
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Bonus Tiket Hari Pertarungan Max Inteleon Gigantamax
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Penelitian Berwaktu Premium Inteleon Gigantamax
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Tiket Hari Pertarungan Max Inteleon Gigantamax
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">situs web</a>.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Inteleon Gigantamax muncul di Pertarungan Max
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: Tiket untuk mengakses bonus spesial pada 5 Desember 2026, mulai pukul 14.00 hingga 17.00 waktu setempat, di mana pun kamu berada.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke bonus spesial pada tanggal 5 Desember, di mana pun kamu berada.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Termasuk:</b>
+• XP ×2 dari Pertarungan Max
+• Penelitian Berwaktu yang berhadiah 6.400 Partikel Max, 25.000 XP, dan 1 Jamur Max
 
 RESOURCE ID: into_depths_event_name
 TEXT: Menuju Kedalaman
@@ -52676,6 +52768,9 @@ TEXT: Tiket untuk mengakses Penelitian Berwaktu Tumbuh Bersama hingga 3 Septembe
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: Tiket untuk mengakses bonus spesial dan Penelitian Berwaktu dari 4 April, pukul 10.00 hingga 4 Mei 2025, pukul 10.00 waktu setempat, di mana pun kamu berada.
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: Tiket untuk mengakses bonus spesial pada Sabtu, 19 Desember 2026, mulai pukul 00.00 hingga 23.59 waktu setempat, di mana pun kamu berada.
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: Tiket untuk Akses Penelur-suran: Agustus yang akan aktif mulai 3 Agustus, pukul 10.00 hingga 3 September 2025, pukul 10.00 waktu setempat, di mana pun kamu berada.
 
@@ -52876,6 +52971,9 @@ TEXT: Tiket
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: Tiket ini akan aktif secara otomatis pada tanggal 4 April dan memberimu akses ke bonus spesial dan Penelitian Berwaktu, di mana pun kamu berada.
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: Tiket ini akan aktif secara otomatis pada 19 Desember dan memberimu akses ke bonus spesial, di mana pun kamu berada.
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: Tiket akan aktif secara otomatis dan memberimu akses ke Akses Penelur-suran untuk bulan Agustus, di mana pun kamu berada.
@@ -61001,10 +61099,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for id-ID
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for id-ID
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR
@@ -62931,6 +63029,9 @@ TEXT: Menyelam
 
 RESOURCE ID: move_name_0615
 TEXT: Tebasan Bersujud
+
+RESOURCE ID: move_name_0616
+TEXT: Rendam
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -126495,6 +126596,13 @@ TEXT: <b>Termasuk Hadiah:</b>• 5 pertemuan dengan Ducklett
 • 2 Pewangi, 4 Permen Langka, 4 Telur Kebahagiaan
 • 20 Permen Ducklett
 
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Termasuk Bonus:</b>
+• 8 Tiket Raid ekstra dari memutar Disk Foto di Gym
+• Peningkatan peluang perolehan Permen Langka XL dari Raid
+• Debu Bintang ×2 dari memenangkan Raid
+• Tambahan hadiah 50% XP setelah memenangkan Raid
+
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: Penelitian Berwaktu ini akan memberikan tantangan untuk menyelesaikan tugas Penelitian Lapangan yang mengarahkanmu ke pertemuan dengan Pokémon Pilihan: Horsea, Trapinch, Swablu, atau Skrelp!
 
@@ -132495,7 +132603,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: Penelitian Berwaktu Hadiah Liburan
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Tangkap Keajaiban Liburan

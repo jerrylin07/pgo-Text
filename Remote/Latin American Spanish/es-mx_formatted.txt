@@ -2256,6 +2256,9 @@ TEXT: Si el resto de los Entrenadores de este mundo son como tú, el éxito del 
 RESOURCE ID: arlo_victory#5
 TEXT: Fue una tontería por tu parte pensar que podrías vencerme. ¡Es gracias a mi destreza que tenemos Pokémon oscuros!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Día de Incursiones Especial de Clones
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Puedes recibir Megaenergía Aggron al atrapar Aron
 
@@ -5353,6 +5356,9 @@ TEXT: Visera del Mundial 2025
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: Gorro de Campeones del Mundial 2026
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Gorro estilo Winona
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Accesorio de Xerneas
 
@@ -8071,6 +8077,9 @@ TEXT: Pose de Tinkaton
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: Pose con Ukelele del Mundial 2024
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Pose de Winona
+
 RESOURCE ID: avatar_pose_01
 TEXT: Pose
 
@@ -8255,6 +8264,9 @@ TEXT: Camiseta de Campeones Regionales 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: Camiseta de Campeones Regionales 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Traje y guantes estilo Winona
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Chamarra de Wooloo
 
@@ -8385,6 +8397,9 @@ TEXT: Botas de Campeones del Mundial 2024
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: Botas de Campeones del Mundial 2026
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Pantalones y zapatos estilo Winona
 
 RESOURCE ID: avatar_shop_description
 TEXT: ¡Dale un vistazo a estos artículos!
@@ -29727,6 +29742,9 @@ TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/n
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Para obtener más información, visita el <a href="happy-birthday-professor-willow-2026">sitio web</a>.
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/clone-special-raid-day-2026">sitio web</a>.
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/community-day-december-2026">sitio web</a>.
 
@@ -38737,6 +38755,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: Una entrada para acceder al Festival de Pokémon GO el 17 y el 18 de julio de 2021 de 10 a. m. a 6 p. m. cada día en tu hora local, estés donde estés. Con descuento sólo este año para celebrar el quinto aniversario de Pokémon GO. Puedes encontrar más información en las Noticias dentro de la aplicación.
 
 DEBES JUGAR DURANTE LAS HORAS ESPECIFICADAS PARA RECIBIR LAS BONIFICACIONES ESPECIALES DEL EVENTO.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Entrada: Día de Incursiones Especial de Clones
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Entrada: Día de Supermegaincursiones de Staraptor
@@ -51003,6 +51024,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Celebra el Día sin Automóvil de Indonesia en Yakarta todos los domingos de 6:00 a. m. a 9:45 a. m.
 Completa las Investigaciones de Campo o la Investigación Temporal para encontrarte con Pikachu con gorro de fiesta rojo y con fondo de la ubicación.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu de viaje por Indonesia 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu de viaje por Indonesia en el centro comercial Central Park: 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Investigación Temporal de Pikachu de viaje por Indonesia 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3× Caramelos por atrapar a Pikachu e Eevee
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: Completa las tareas de Investigación de Campo para encontrarte con Pokémon descubiertos originalmente en la región de Kanto y otras recompensas
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: Hasta 3 encuentros sorpresa al día con Pikachu, Eevee o Pikachu con camisa batik al usar Foto GO
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: ¡Pikachu de viaje por Indonesia 2026 ya está en marcha! Encuéntrate con Pokémon descubiertos originalmente en la región de Kanto y a Pikachu con camisa batik, y completa la Investigación Temporal para encontrarte con Meltan.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: ¡La celebración en el centro comercial Central Park ya está en marcha! Disfruta de Módulos Señuelo que atraen a Pokémon descubiertos originalmente en la región de Kanto, incursiones de Pikachu con camisa batik con la posibilidad de tener un fondo de la ubicación, encuentros sorpresa especiales al usar Foto GO y globos con provisiones.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Investigación Temporal de Pikachu de viaje por Indonesia 2026 (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Investigación Temporal de Pikachu de viaje por Indonesia 2026 (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Investigación Temporal de Pikachu de viaje por Indonesia 2026 (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Investigación Temporal de Pikachu de viaje por Indonesia 2026 (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Investigación Temporal de Pikachu de viaje por Indonesia 2026 (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Completa la Investigación Temporal para encontrarte con Pikachu con camisa batik, Meltan y Pokémon descubiertos originalmente en la región de Kanto. ¡Consigue además EXP, Polvo Estrella y otras recompensas!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Motivos naturales
 
@@ -51494,6 +51557,35 @@ TEXT: Desafío Global de Instinto
 
 RESOURCE ID: instinct_reward
 TEXT: Recompensas del Desafío Global de Instinto
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: Día de Combates Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Bonificaciones de la entrada del Día de Combates Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Investigación Temporal Prémium de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Entrada: Día de Combates Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">sitio web</a>.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Inteleon Gigamax está apareciendo en los combates Max
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: Una entrada para acceder a bonificaciones especiales el 5 de diciembre de 2026 de 2:00 p. m. a 5:00 p. m. en tu hora local, estés donde estés.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: Esta entrada se activará automáticamente para darte acceso a las bonificaciones especiales el 5 de diciembre, estés donde estés.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Incluye:</b>
+• 2× EXP en los combates Max
+• Una Investigación Temporal que tiene como recompensas 6,400 Partículas Max, 25,000 EXP y un Maxihongo
 
 RESOURCE ID: into_depths_event_name
 TEXT: Hacia las profundidades
@@ -52849,6 +52941,9 @@ TEXT: Una entrada para acceder a la Investigación Temporal Prémium "Creciendo 
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: Una entrada para acceder a bonificaciones especiales y a una Investigación Temporal desde el 4 de abril a las 10:00 a. m. hasta el 4 de mayo de 2025 a las 10:00 a. m. en tu hora local, estés donde estés.
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: Una entrada para acceder a bonificaciones especiales el sábado 19 de diciembre de 2026 de 12:00 a. m. a 11:59 p. m. en tu hora local, estés donde estés.
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: Una entrada para acceder a "Operación eclosión: Agosto" que estará activa desde el 3 de agosto a las 10:00 a. m. hasta el 3 de septiembre de 2025 a las 10:00 a. m. en tu hora local, estés donde estés.
 
@@ -53049,6 +53144,9 @@ TEXT: Entrada
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: Esta entrada se activará automáticamente el 4 de abril para darte acceso a las bonificaciones especiales y a la Investigación Temporal, estés donde estés.
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: Esta entrada se activará automáticamente el 19 de diciembre para darte acceso a las bonificaciones especiales, estés donde estés.
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: Esta entrada se activará automáticamente para darte acceso a Operación eclosión durante el mes de agosto, estés donde estés.
@@ -58377,7 +58475,9 @@ RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_track_unlock_description
 TEXT: ¡Obtén recompensas adicionales y desbloquea un <b>encuentro con Pyukumuku</b> en el rango 30!
 
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
-TEXT: ¡Obtén el Pase de GO Deluxe: Paraíso tropical para conseguir las siguientes recompensas!• Un encuentro con Pyukumuku
+TEXT: ¡Obtén el Pase de GO Deluxe: Paraíso tropical para conseguir las siguientes recompensas!
+
+• Un encuentro con Pyukumuku
 • Encuentros con Pokémon del evento• 1,500 Megaenergías Slowbro• Caramelos Raros XL• ¡Y mucho más!
 
 RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
@@ -61153,10 +61253,10 @@ at SHA 0b3915937aff7
 Pipeline 2177475, job 26434025
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for es-MX
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for es-MX
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEOROS
@@ -63083,6 +63183,9 @@ TEXT: Buceo
 
 RESOURCE ID: move_name_0615
 TEXT: Genufendiente
+
+RESOURCE ID: move_name_0616
+TEXT: Empapar
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -126061,6 +126164,13 @@ TEXT: <b>Las recompensas incluyen:</b>
 • 5 encuentros con Ducklett
 • 2 Inciensos, 4 Caramelos Raros, 4 Huevos Suerte
 • 20 Caramelos Ducklett
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Las bonificaciones incluyen:</b>
+• Ocho Pases de Incursión adicionales al girar fotodiscos en Gimnasios
+• Mayor probabilidad de recibir Caramelos Raros XL en incursiones
+• 2× de Polvo Estrella al completar incursiones
+• 50 % EXP adicionales por completar incursiones
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: Esta Investigación Temporal te desafía a completar tareas de Investigación de Campo y te lleva a encuentros con el Pokémon protagonista que elijas: Horsea, Trapinch, Swablu o Skrelp.

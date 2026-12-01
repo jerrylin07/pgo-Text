@@ -2257,6 +2257,9 @@ TEXT: If the rest of the Trainers of this world are like you, then Team GO Rocke
 RESOURCE ID: arlo_victory#5
 TEXT: It was foolish of you to think you could beat me. It’s because of my brilliance that we have Shadow Pokémon!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Clone Special Raid Day
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Catching Aron may award Aggron Mega Energy
 
@@ -5200,6 +5203,9 @@ TEXT: 2025 Worlds Visor
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: 2026 Worlds Champion Headwear
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Winona-Style Hat
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Xerneas Headwear
 
@@ -7761,6 +7767,9 @@ TEXT: Tinkaton Pose
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: 2024 Worlds Ukulele Pose
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Winona Pose
+
 RESOURCE ID: avatar_pose_01
 TEXT: Pose
 
@@ -7945,6 +7954,9 @@ TEXT: Regional Champ 2026 Tee
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: Regional Champ 2027 Tee
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Winona-Style Top and Gloves
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Wooloo Jacket
 
@@ -8075,6 +8087,9 @@ TEXT: 2024 Worlds Champion Boots
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: 2026 Worlds Champion Boots
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Winona-Style Shoes and Pants
 
 RESOURCE ID: avatar_shop_description
 TEXT: Check out these items!
@@ -31762,6 +31777,9 @@ TEXT: For more details, visit the <a href="https://pokemongo.com/news/10th-anniv
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: For more details, visit the <a href="happy-birthday-professor-willow-2026">website</a>.
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: For more details, visit the <a href="https://pokemongo.com/news/clone-special-raid-day-2026">website</a>.
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: For more details, visit the <a href="https://pokemongo.com/news/community-day-december-2026">website</a>.
 
@@ -40866,6 +40884,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: A ticket to access Pokémon GO Fest on July 17 and 18, 2021, from 10:00 a.m. to 6:00 p.m. local time each day, wherever you are. Discounted for this year in celebration of the fifth anniversary of Pokémon GO. Details can be found in the in-game News.
 
 YOU MUST PLAY DURING THE SPECIFIED TIME TO RECEIVE ALL THE SPECIAL EVENT BONUSES.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Clone Special Raid Day Ticket
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Staraptor Super Mega Raid Day Ticket
@@ -53134,6 +53155,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Come celebrate Indonesia Car Free Day in Jakarta every Sunday from 6:00 a.m. to 9:45 a.m.
 Complete Field Research or Timed Research to encounter Pikachu wearing a red party hat with a Location Background.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachu’s Indonesia Journey 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachu’s Indonesia Journey in Central Park Mall: 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Pikachu’s Indonesia Journey 2026 Timed Research
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3× Candy for catching Pikachu and Eevee
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: Complete Field Research tasks to encounter Pokémon first discovered in the Kanto region and other rewards
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: Up to 3 surprise encounters with Pikachu, Eevee, or Pikachu wearing a batik shirt in GO Snapshot per day
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Pikachu’s Indonesia Journey 2026 is underway! Encounter Pokémon first discovered in the Kanto region and Pikachu wearing a batik shirt, and complete Timed Research to encounter Meltan.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: The celebration at Central Park Mall is underway! Enjoy Lure Modules attracting Pokémon first discovered in the Kanto region, raids featuring Pikachu wearing a batik shirt with a chance for a Location Background, special GO Snapshot surprise encounters, and Supply Balloons!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Pikachu’s Indonesia Journey 2026 Timed Research (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Pikachu’s Indonesia Journey 2026 Timed Research (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Pikachu’s Indonesia Journey 2026 Timed Research (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Pikachu’s Indonesia Journey 2026 Timed Research (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Pikachu’s Indonesia Journey 2026 Timed Research (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Complete the Timed Research to encounter Pikachu wearing a batik shirt, Meltan, and Pokémon first discovered in the Kanto region. It will also award XP, Stardust, and other rewards!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Patterns of the Wild
 
@@ -53628,6 +53691,35 @@ TEXT: Instinct Global Challenge
 
 RESOURCE ID: instinct_reward
 TEXT: Instinct Global Challenge Rewards
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: Gigantamax Inteleon Max Battle Day
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Gigantamax Inteleon Max Battle Day Ticket Bonuses
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Gigantamax Inteleon Premium Timed Research
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Gigantamax Inteleon Max Battle Day Ticket
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: For more details, visit the <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">website</a>.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Gigantamax Inteleon is appearing in Max Battles
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: A ticket to access special bonuses on December 5, 2026, from 2:00 p.m. to 5:00 p.m. local time, wherever you are.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: This ticket will automatically activate to give you access to special bonuses on December 5, wherever you are.
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Includes:</b>
+• 2× XP from Max Battles
+• Timed Research that awards 6,400 Max Particles, 25,000 XP, and a Max Mushroom
 
 RESOURCE ID: into_depths_event_name
 TEXT: Into the Depths
@@ -55001,6 +55093,9 @@ TEXT: A ticket to access the Grow Together Premium Timed Research until Septembe
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: A ticket to access special bonuses and Timed Research from April 4 at 10:00 a.m. to May 4, 2025, at 10:00 a.m. local time, wherever you are.
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: A ticket to access special bonuses on Saturday, December 19, 2026, from 12:00 a.m. to 11:59 p.m. local time, wherever you are.
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: A ticket for Eggs-pedition Access: August, which is active from August 3 at 10:00 a.m. to September 3, 2025, at 10:00 a.m. local time, wherever you are.
 
@@ -55201,6 +55296,9 @@ TEXT: Ticket
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: This ticket will automatically activate on April 4 to give you access to special bonuses and Timed Research, wherever you are.
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: This ticket will automatically activate on December 19 to give you access to special bonuses, wherever you are.
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: This ticket will automatically activate to give you Eggs-pedition Access for August, wherever you are.
@@ -63360,10 +63458,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for en-US
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for en-US
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR SHOWER
@@ -65290,6 +65388,9 @@ TEXT: Dive
 
 RESOURCE ID: move_name_0615
 TEXT: Kowtow Cleave
+
+RESOURCE ID: move_name_0616
+TEXT: Soak
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -84823,9 +84924,9 @@ RESOURCE ID: premium_gift_ftue_title
 TEXT: Introducing More Gifting Options in the Shop
 
 RESOURCE ID: premium_gift_ftue_desc
-TEXT: You can now send and receive more types of gifts through the Shop!
+TEXT: You can now send and receive more types of gifts through the shop!
 
-Do you want to opt in? You can change this at any point in Settings.
+Allow friends to send you gifts purchased in the Shop? You can change this at any point in Settings.
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: GO Pass
@@ -128994,6 +129095,13 @@ TEXT: <b>Included rewards:</b>
 • 5 encounters with Ducklett
 • 2 Incense, 4 Rare Candies, 4 Lucky Eggs
 • 20 Ducklett Candy
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Included bonuses:</b>
+• Eight additional Raid Passes from spinning Photo Discs at Gyms
+• Increased chance to receive Rare Candy XL from raids
+• 2× Stardust from successfully completing raids
+• Additional 50% XP awarded for successful raids
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: This Timed Research, which challenges you to complete Field Research tasks, leads to encounters with the featured Pokémon of your choice: Horsea, Trapinch, Swablu, or Skrelp!

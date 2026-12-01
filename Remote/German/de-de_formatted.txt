@@ -2257,6 +2257,9 @@ TEXT: Wenn der Rest der Trainer dieser Welt wie du ist, ist der Erfolg von Team 
 RESOURCE ID: arlo_victory#5
 TEXT: Es war dumm von dir zu glauben, du könntest mich schlagen. Wegen meiner Brillanz haben wir Crypto-Pokémon!
 
+RESOURCE ID: armored_mewtwo_raid_day_event_name
+TEXT: Besonderer Klon-Raid-Tag
+
 RESOURCE ID: aron_drop_mega_energy
 TEXT: Chance, durch das Fangen von Stollunior Stolloss-Mega-Energie zu erhalten
 
@@ -5476,6 +5479,9 @@ TEXT: Kappe WM 2025
 RESOURCE ID: avatar_hat_wcs2026champion
 TEXT: Champ-Kopfschmuck WM 2026
 
+RESOURCE ID: avatar_hat_winona
+TEXT: Mütze im Stil von Wibke
+
 RESOURCE ID: avatar_hat_xerneas
 TEXT: Xerneas-Kopfschmuck
 
@@ -8297,6 +8303,9 @@ TEXT: Granforgita-Pose
 RESOURCE ID: avatar_pose_wcs2024
 TEXT: Ukulele-Pose WM 2024
 
+RESOURCE ID: avatar_pose_winona
+TEXT: Wibke-Pose
+
 RESOURCE ID: avatar_pose_01
 TEXT: Pose
 
@@ -8482,6 +8491,9 @@ TEXT: Champ-T-Shirt Regional 2026
 RESOURCE ID: avatar_shirt_wcsregional2027
 TEXT: Champ-T-Shirt Regional 2027
 
+RESOURCE ID: avatar_shirt_winona
+TEXT: Top und Handschuhe im Stil von Wibke
+
 RESOURCE ID: avatar_shirt_wooloojacket
 TEXT: Wolly-Jacke
 
@@ -8613,6 +8625,9 @@ TEXT: Champ-Stiefel WM 2024
 
 RESOURCE ID: avatar_shoes_wcs2026champion
 TEXT: Champ-Stiefel WM 2026
+
+RESOURCE ID: avatar_shoes_winona
+TEXT: Schuhe und Hose im Stil von Wibke
 
 RESOURCE ID: avatar_shop_description
 TEXT: Schau dir diese Items an!
@@ -32302,6 +32317,9 @@ TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/10th-
 RESOURCE ID: details_link_key_after_party_2026_willow
 TEXT: Weitere Infos findest du auf der <a href="happy-birthday-professor-willow-2026">Website</a>.
 
+RESOURCE ID: details_link_key_armored_mewtwo_raid_day
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/clone-special-raid-day-2026">Website</a>.
+
 RESOURCE ID: details_link_key_cd_dec2026
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/community-day-december-2026">Website</a>.
 
@@ -41437,6 +41455,9 @@ RESOURCE ID: general1.ticket.5_description
 TEXT: Ein Ticket zur Teilnahme am Pokémon GO Fest am 17. und 18. Juli 2021 von 10:00 bis 18:00 Uhr Ortszeit an beiden Tagen (wo immer du dich befindest). Details findest du unter „Neuigkeiten“ im Spiel.
 
 DU MUSST WÄHREND DES ANGEGEBENEN ZEITRAUMS SPIELEN, UM ALLE BONUSSE DIESES SPEZIAL-EVENTS ZU ERHALTEN.
+
+RESOURCE ID: general1.ticket.5_armoredmewtworaidday
+TEXT: Ticket: Besonderer Klon-Raid-Tag
 
 RESOURCE ID: general1.ticket.5_megastaraptorraidday
 TEXT: Ticket: Super-Mega-Raid-Tag mit Staraptor
@@ -53726,6 +53747,48 @@ RESOURCE ID: id2026_car_free_day_tv_id_desc
 TEXT: Feiere den autofreien Tag Indonesiens in Jakarta jeden Sonntag von 6:00 Uhr bis 9:45 Uhr.
 Schließe Feldforschungen oder Befristete Forschungen ab, um Pikachu mit rotem Partyhut und Ortshintergrund zu begegnen.
 
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_title
+TEXT: Pikachus Indonesien-Reise 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_title
+TEXT: Pikachus Indonesien-Reise 2026: Central Park Mall
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_title
+TEXT: Befristete Forschung: Pikachus Indonesien-Reise 2026
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_0
+TEXT: 3× Bonbons für das Fangen von Pikachu und Evoli
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_1
+TEXT: Schließe Feldforschungsaufgaben ab, um Pokémon, die ursprünglich in der Kanto-Region entdeckt wurden, zu begegnen und weitere Belohnungen zu erhalten
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_bonus_event_area_0
+TEXT: Bis zu drei überraschende Begegnungen pro Tag mit Pikachu, Evoli oder Pikachu mit Batik-Shirt in GO-Schnappschuss
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_country_tv_description
+TEXT: Pikachus Indonesien-Reise 2026 ist in vollem Gange! Begegne Pokémon, die ursprünglich in der Kanto-Region entdeckt wurden, sowie Pikachu mit Batik-Shirt und schließe die Befristete Forschung ab, um Meltan zu begegnen.
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_event_area_tv_description
+TEXT: Die Feier in der Central Park Mall ist in vollem Gange! Freu dich auf Lockmodule, die ursprünglich in der Kanto-Region entdeckte Pokémon anlocken, Raids, in denen Pikachu mit Batik-Shirt erscheint, und die Chance auf einen Ortshintergrund, besondere überraschende Begegnungen in GO-Schnappschuss sowie Versorgungsballons!
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_01
+TEXT: Befristete Forschung: Pikachus Indonesien-Reise 2026 (1/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_02
+TEXT: Befristete Forschung: Pikachus Indonesien-Reise 2026 (2/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_03
+TEXT: Befristete Forschung: Pikachus Indonesien-Reise 2026 (3/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_04
+TEXT: Befristete Forschung: Pikachus Indonesien-Reise 2026 (4/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_05
+TEXT: Befristete Forschung: Pikachus Indonesien-Reise 2026 (5/5)
+
+RESOURCE ID: id_pikachu_indonesia_journey_2026_tr_desc
+TEXT: Schließe die Befristete Forschung ab, um Pikachu mit Batik-Shirt, Meltan und Pokémon, die ursprünglich in der Kanto-Region entdeckt wurden, zu begegnen. Außerdem erhältst du dafür EP, Sternenstaub und weitere Belohnungen!
+
 RESOURCE ID: id_potw_2026_title
 TEXT: Muster der Wildnis
 
@@ -54220,6 +54283,35 @@ TEXT: Globale Herausforderung: Intuition
 
 RESOURCE ID: instinct_reward
 TEXT: Belohnungen für die Globale Herausforderung: Intuition
+
+RESOURCE ID: inteleon_gmax_2026_event_title
+TEXT: Dyna-Kampftag mit Gigadynamax-Intelleon
+
+RESOURCE ID: inteleon_gmax_2026_premium_title
+TEXT: Dyna-Kampftag mit Gigadynamax-Intelleon: Ticket-Boni
+
+RESOURCE ID: inteleon_gmax_2026_research_title
+TEXT: Befristete Premium-Forschung: Gigadynamax-Intelleon
+
+RESOURCE ID: inteleon_gmax_2026_ticket_title
+TEXT: Ticket: Dyna-Kampftag mit Gigadynamax-Intelleon
+
+RESOURCE ID: inteleon_gmax_2026_details_link
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">Website</a>.
+
+RESOURCE ID: inteleon_gmax_2026_gmax_boss
+TEXT: Gigadynamax-Intelleon erscheint in Dyna-Kämpfen
+
+RESOURCE ID: inteleon_gmax_2026_ticket_description
+TEXT: Ein Ticket für den Zugang zu besonderen Boni am 5. Dezember 2026 von 14:00 bis 17:00 Uhr Ortszeit (wo immer du dich befindest).
+
+RESOURCE ID: inteleon_gmax_2026_ticket_details
+TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zu besonderen Boni am 5. Dezember (wo immer du dich befindest).
+
+RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Enthält:</b>
+• 2× EP aus Dyna-Kämpfen
+• Befristete Forschung, die dich mit 6400 Dyna-Partikeln, 25 000 EP und einem Dyna-Pilz belohnt.
 
 RESOURCE ID: into_depths_event_name
 TEXT: Hinab in die Tiefen
@@ -55593,6 +55685,9 @@ TEXT: Ein Ticket für den Zugang zur Befristeten Premium-Forschung „Besser zus
 RESOURCE ID: item_event_ticket_gray_desc_aprilmonthly2025
 TEXT: Ein Ticket für den Zugang zu besonderen Boni und zur Befristeten Forschung vom 4. April um 10:00 Uhr bis zum 4. Mai 2025 um 10:00 Uhr Ortszeit (wo immer du dich befindest).
 
+RESOURCE ID: item_event_ticket_gray_desc_armoredmewtworaidday
+TEXT: Ein Ticket für den Zugang zu besonderen Boni am Samstag, 19. Dezember 2026 von 12:00 bis 17:00 Uhr Ortszeit (wo immer du dich befindest).
+
 RESOURCE ID: item_event_ticket_gray_desc_augmonthly2025
 TEXT: Ein Ticket für Eierlei Zugang: August, das vom 3. August um 10:00 Uhr bis zum 3. September 2025 um 10:00 Uhr Ortszeit (wo immer du dich befindest) aktiv ist.
 
@@ -55793,6 +55888,9 @@ TEXT: Ticket
 
 RESOURCE ID: item_event_ticket_gray_details_aprilmonthly2025
 TEXT: Dieses Ticket aktiviert sich am 4. April automatisch und gewährt dir Zugang zu besonderen Boni und einer Befristeten Forschung (wo immer du dich befindest).
+
+RESOURCE ID: item_event_ticket_gray_details_armoredmewtworaidday
+TEXT: Dieses Ticket aktiviert sich am 19. Dezember automatisch und gewährt dir Zugang zu besonderen Boni (wo immer du dich befindest).
 
 RESOURCE ID: item_event_ticket_gray_details_augmonthly2025
 TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Eierlei Zugang für den August (wo immer du dich befindest).
@@ -63959,10 +64057,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-25T23:56:30.543620+00:00 for de-DE
-at SHA 970594d1f92
-Pipeline 4135952, job 61043763
-Patch from: 0.437.0-SHA-0699286a-RC6, 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-01f4bb65-RC2
+TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for de-DE
+at SHA f23825a3ec2
+Pipeline 4147418, job 61184988
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -65890,6 +65988,9 @@ TEXT: Taucher
 
 RESOURCE ID: move_name_0615
 TEXT: Kniefallspalter
+
+RESOURCE ID: move_name_0616
+TEXT: Überflutung
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -129629,6 +129730,13 @@ TEXT: <b>Enthaltene Belohnungen:</b>
 • 5 Begegnungen mit Piccolente
 • 2 Rauch, 4 Sonderbonbons, 4 Glücks-Eier
 • 20 Piccolente-Bonbons.
+
+RESOURCE ID: text_rewards_key_armoredmewtworaidday
+TEXT: <b>Enthaltene Boni:</b>
+• 8 zusätzliche Raid-Pässe durch das Drehen von Fotoscheiben auf Arenen
+• Erhöhte Chance auf Sonderbonbons XL für Raids
+• 2× Sternenstaub für den erfolgreichen Abschluss von Raids
+• Zusätzliche 50 % EP für gewonnene Raids
 
 RESOURCE ID: text_rewards_key_aspiringtr2024
 TEXT: Diese Befristete Forschung, bei der du Feldforschungsaufgaben abschließen musst, führt zu Begegnungen mit einem Pokémon deiner Wahl: Seeper, Knacklion, Wablu oder Algitt!
