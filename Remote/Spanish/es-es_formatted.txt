@@ -32361,6 +32361,9 @@ TEXT: Para obtener más información, visita el <a href="https://pokemongolive.c
 RESOURCE ID: details_link_key_gotour2026
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/gotour/global/">sitio web</a>.
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/gotour/global">sitio web</a>.
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: Para obtener más información, visita el <a href="https://pokemongolive.com/post/road-to-unova-event/">sitio web</a>.
 
@@ -49235,6 +49238,9 @@ TEXT: Pase de GO: Camino a Kalos
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Entrada: Tour de Pokémon GO: Kalos (Global)
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Entrada: Tour de Pokémon GO: Alola (Global)
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: Lo que esconde el iceberg (1/5)
 
@@ -56995,6 +57001,9 @@ TEXT: Una entrada para acceder de la investigación temporal de Fiestas heladas 
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: Una entrada que da acceso a las investigaciones y bonus del Tour de Pokémon GO: Kalos (Global) el 28 de febrero y el 1 de marzo de 2026, estés donde estés.
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: Una entrada que da acceso a las investigaciones y bonus del Tour de Pokémon GO: Alola (Global) el 27 y 28 de febrero de 2027, estés donde estés.
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: Una entrada para acceder a bonus y a una investigación especial global del Área Silvestre de Pokémon GO del 23 al 24 de noviembre de 2024, estés donde estés.
 
@@ -57051,6 +57060,9 @@ TEXT: Esta entrada se activará automáticamente para darte acceso a la investig
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: Esta entrada se activará automáticamente el 28 de febrero para darte acceso a los bonus especiales, estés donde estés.
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: Esta entrada se activará automáticamente el 27 de febrero para darte acceso a los bonus especiales, estés donde estés.
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: Esta entrada se activará automáticamente para darte acceso a una historia de investigación especial global del Área Silvestre de Pokémon GO el 23 de noviembre, estés donde estés.
@@ -64141,10 +64153,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for es-ES
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for es-ES
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEORITOS
@@ -130169,6 +130181,15 @@ TEXT: <b>Incluye:</b>
 • Mayor probabilidad de encontrarte con Pokémon variocolor 
 • Doble de duración del Incienso
 • ¡Y más!
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Incluye:</b>
+• Tu elección entre la insignia del evento de la Edición Sol o la Edición Luna
+• Una investigación temporal que tiene como recompensa a Solgaleo o a Lunala
+• Investigación magistral de Poipole variocolor
+• Mayor probabilidad de encontrarte con Pokémon variocolor
+• Hasta 9 Pases de incursión diarios al dar vueltas a fotodiscos en Gimnasios
+• Doble de duración del Incienso, ¡y mucho más!
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Los bonus incluyen los siguientes:</b>

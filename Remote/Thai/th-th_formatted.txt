@@ -32260,6 +32260,9 @@ TEXT: ตรวจสอบรายละเอียดได้ที่<a hr
 RESOURCE ID: details_link_key_gotour2026
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/gotour/global/">เว็บไซต์</a>นี้
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/gotour/global">เว็บไซต์</a>นี้
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongolive.com/post/road-to-unova-event/">เว็บไซต์</a>นี้
 
@@ -51338,6 +51341,9 @@ TEXT: บัตรผ่าน GO: เส้นทางสู่คาลอส
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: ตั๋ว Pokémon GO Tour: คาลอส - ทั่วโลก
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: ตั๋ว Pokémon GO Tour: อโลลา - ทั่วโลก
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: ภูเขาน้ำแข็งใต้น้ำ (1/5)
 
@@ -53840,22 +53846,22 @@ RESOURCE ID: great_league_championship_series
 TEXT: การแข่งขันซีรีส์ 2025 Championship
 
 RESOURCE ID: great_league_championship_series_2026
-TEXT: การแข่งขัน GO Championship 2026
+TEXT: การแข่งขัน 2026 GO Championship
 
 RESOURCE ID: great_league_championship_series_2027
-TEXT: การแข่งขัน GO EUIC 2027 (ver. เกรตลีก)
+TEXT: การแข่งขัน 2027 GO EUIC (ver. เกรตลีก)
 
 RESOURCE ID: great_league_championship_series_2027_out
-TEXT: การแข่งขันซีรีส์ 2027 GO Championship
+TEXT: การแข่งขัน 2027 GO Championship
 
 RESOURCE ID: great_league_championship_series_2028
-TEXT: การแข่งขันซีรีส์ 2028 GO Championship
+TEXT: การแข่งขัน 2028 GO Championship
 
 RESOURCE ID: great_league_championship_series_2029
-TEXT: การแข่งขันซีรีส์ 2029 GO Championship
+TEXT: การแข่งขัน 2029 GO Championship
 
 RESOURCE ID: great_league_championship_series_2030
-TEXT: การแข่งขันซีรีส์ 2030 GO Championship
+TEXT: การแข่งขัน 2030 GO Championship
 
 RESOURCE ID: great_league_mega_title
 TEXT: เกรตลีก (ver. เมก้า)
@@ -60772,6 +60778,9 @@ TEXT: ตั๋วสำหรับเข้าร่วม "งานวิจ
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยและรับโบนัสของ "Pokémon GO Tour: คาลอส - ทั่วโลก" ในวันที่ 28 กุมภาพันธ์ และ 1 มีนาคม 2026 ตามเวลาท้องถิ่นทั่วโลก
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยและรับโบนัสของ "Pokémon GO Tour: อโลลา - ทั่วโลก" ในวันที่ 27 และ 28 กุมภาพันธ์ 2027 ตามเวลาท้องถิ่นทั่วโลก
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษและโบนัสของ "Pokémon GO ไวลด์แอเรีย: ทั่วโลก" ในวันที่ 23-24 พฤศจิกายน 2024
 ตามเวลาท้องถิ่นทั่วโลก
@@ -60858,6 +60867,12 @@ TEXT: ตั๋วสำหรับเข้าร่วม "งานวิจ
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
 ในวันที่ 28 กุมภาพันธ์
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
+ในวันที่ 27 กุมภาพันธ์
 คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
 ตามเวลาท้องถิ่นทั่วโลก
 
@@ -67788,7 +67803,7 @@ RESOURCE ID: mega_catch_cup_great_title
 TEXT: การแข่งขันการจับเมก้า (ver. เกรตลีก)
 
 RESOURCE ID: mega_championship_cup_great_title
-TEXT: การแข่งขัน GO LAIC 2026 (ver. เกรตลีก)
+TEXT: การแข่งขัน 2026 GO LAIC (ver. เกรตลีก)
 
 RESOURCE ID: mega_chandelure_global_challenge
 TEXT: คำท้าสำหรับทั่วโลกวันตีบอสซูเปอร์เมก้าแชนเดลา
@@ -68435,10 +68450,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for th-TH
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for th-TH
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -142047,6 +142062,15 @@ TEXT: <b>สิ่งที่จะได้รับ:</b>
 - เพิ่มโอกาสในการเผชิญหน้ากับโปเกมอนสีแตกต่าง
 - 2× ระยะเวลาเครื่องหอม
 - และอื่น ๆ
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>สิ่งที่จะได้รับ:</b>
+- เหรียญรางวัลเข้าร่วมอีเวนต์เวอร์ชัน Sun หรือ เวอร์ชัน Moon
+- งานวิจัยแบบจำกัดเวลาที่จะนำไปสู่การเผชิญหน้ากับโซลกาเลโอหรือลูนาอาลา
+- งานวิจัยระยะยาวของเบเวนอมสีแตกต่าง
+- โอกาสเพิ่มขึ้นที่จะได้เผชิญหน้ากับโปเกมอนสีแตกต่าง
+- บัตรตีบอสฟรีสูงสุด 9 ใบโดยการหมุนแผ่นภาพที่ยิม
+- 2× ระยะเวลาเครื่องหอมและอื่น ๆ
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>โบนัสที่จะได้รับ:</b>

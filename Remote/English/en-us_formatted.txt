@@ -31738,6 +31738,9 @@ TEXT: For more details, visit the <a href="https://pokemongolive.com/post/inboun
 RESOURCE ID: details_link_key_gotour2026
 TEXT: For more details, visit the <a href="https://pokemongo.com/gotour/global/">website</a>.
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: For more details, visit the <a href="https://pokemongo.com/gotour/global">website</a>.
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: For more details, visit the <a href="https://pokemongolive.com/post/road-to-unova-event/">website</a>.
 
@@ -48562,6 +48565,9 @@ TEXT: Pokémon GO Tour: Kalos
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Pokémon GO Tour: Kalos – Global Ticket
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Pokémon GO Tour: Alola – Global Ticket
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: It’s Not Over Yet (1/5)
 
@@ -56322,6 +56328,9 @@ TEXT: A ticket to access the Frosty Festivities Timed Research until December 31
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: A ticket granting research and access to bonuses for Pokémon GO Tour: Kalos – Global on February 28 and March 1, 2026, wherever you are.
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: A ticket granting research and access to bonuses for Pokémon GO Tour: Alola – Global on February 27 and February 28, 2027, wherever you are.
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: A ticket to access Special Research and bonuses for Pokémon GO Wild Area: Global from November 23 to November 24, 2024, wherever you are.
 
@@ -56378,6 +56387,9 @@ TEXT: This ticket will automatically activate to give you access to the Frosty F
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: This ticket will automatically activate on February 28 to give you access to special bonuses, wherever you are.
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: This ticket will automatically activate on February 27 to give you access to special bonuses, wherever you are.
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: This ticket will automatically activate to give you access to Special Research and bonuses for Pokémon GO Wild Area: Global on November 23, wherever you are.
@@ -63458,10 +63470,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for en-US
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for en-US
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR SHOWER
@@ -84926,7 +84938,7 @@ TEXT: Introducing More Gifting Options in the Shop
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: You can now send and receive more types of gifts through the shop!
 
-Allow friends to send you gifts purchased in the Shop? You can change this at any point in Settings.
+Allow friends to send you gifts purchased in the in-game shop? You can change this at any point in Settings.
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: GO Pass
@@ -129457,6 +129469,15 @@ TEXT: <b>Includes:</b>
 • Increased chance of encountering Shiny Pokémon
 • 2× Incense duration
 • And more!
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Includes:</b>
+• Choice of Sun Version or Moon Version event medal
+• Timed Research awarding an encounter with either Solgaleo or Lunala
+• Shiny Poipole Masterwork Research
+• Increased chance of encountering Shiny Pokémon
+• Up to 9 free daily Raid Passes from spinning Gyms
+• 2× Incense duration, and more!
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Included bonuses:</b>

@@ -29486,6 +29486,9 @@ TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongolive.com/pos
 RESOURCE ID: details_link_key_gotour2026
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/gotour/global/">situs web</a>
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/gotour/global">situs web</a>.
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: Untuk detail lebih lanjut, kunjungi <<a href="https://pokemongolive.com/post/road-to-unova-event/">>situs web</a>.
 
@@ -46243,6 +46246,9 @@ TEXT: Tiket GO: Jalan Menuju Kalos
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Tur Pokémon GO: Kalos  – Tiket Global
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Tur Pokémon GO: Alola  – Tiket Global
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: Keseluruhan Gunung Es (1/5)
 
@@ -53997,6 +54003,9 @@ TEXT: Tiket untuk mengakses Penelitian Berwaktu Festival Dingin Membeku hingga 3
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: Tiket yang memberikan penelitian dan akses ke bonus untuk Tur Pokémon GO: Kalos  – Global pada 28 Februari dan 1 Maret, 2026, di mana pun kamu berada.
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: Tiket yang memberikan penelitian dan akses ke bonus untuk Tur Pokémon GO: Alola – Global pada 27 Februari dan 28 Maret 2027, di mana pun kamu berada.
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: Tiket untuk mengakses Penelitian Spesial dan bonus Pokémon GO Wild Area: Global dari 23 November hingga 24 November 2024, di mana pun kamu berada.
 
@@ -54053,6 +54062,9 @@ TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke Penelitian Ber
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke bonus spesial pada 28 Februari, di mana pun kamu berada.
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke bonus spesial pada 27 Februari, di mana pun kamu berada.
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses Penelitian Spesial dan bonus Pokémon GO Wild Area: Global pada 23 November, di mana pun kamu berada.
@@ -61099,10 +61111,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for id-ID
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for id-ID
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR
@@ -126959,6 +126971,15 @@ TEXT: <b>Termasuk:</b>
 • Peningkatan peluang bertemu dengan Pokémon Bersinar
 • Durasi Pewangi ×2
 • Dan banyak lagi!
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Termasuk:</b>
+• Pilihan medali event Versi Sun atau Versi Moon
+• Penelitian Berwaktu yang menghadiahkan pertemuan dengan Solgaleo atau Lunala
+• Penelitian Mahakarya Poipole Bersinar
+• Peningkatan peluang bertemu dengan Pokémon Bersinar
+• Hingga 9 Tiket Raid gratis setiap hari dari memutar Gym
+• Durasi Pewangi ×2 dan masih banyak lagi!
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Termasuk Bonus</b>

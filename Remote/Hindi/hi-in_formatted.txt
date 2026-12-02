@@ -29459,6 +29459,9 @@ TEXT: अधिक जानकारी के लिए, <a href="https://poke
 RESOURCE ID: details_link_key_gotour2026
 TEXT: अधिक जानकारी की लिए <a href="https://pokemongo.com/gotour/global/">वेबसाइट</a> पर जाएं।
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/gotour/global">वेबसाइट</a> पर जाएँ।
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: अधिक जानकारी के लिए, <a href="https://pokemongolive.com/post/road-to-unova-event/">वेबसाइट</a> देखें।
 
@@ -46163,6 +46166,9 @@ TEXT: GO पास - कालोस जाने वाली सड़क
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Pokémon GO टूर : कालोस - ग्लोबल टिकट
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Pokémon GO टूर - अलोला – ग्लोबल टकिट
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: ये तो बस शुरुआत है (1/5)
 
@@ -53928,6 +53934,9 @@ TEXT: स्थानीय समयानुसार 31 दिसंबर 20
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: यह टिकट स्थानीय समयानुसार 28 फ़रवरी और 1 मार्च, 2026 को Pokémon GO टूर : कालोस - ग्लोबल के लिए रिसर्च और बोनस का एक्सेस देगी।
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: यह टकिट स्थानीय समयानुसार 27 और 28 फ़रवरी, 2027 को Pokémon GO टूर - अलोला – ग्लोबल के लिए रसिर्च और बोनस का ऐक्सेस देगी।
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: स्थानीय समयानुसार, 23 नवंबर से 24 नवंबर 2024 तक Pokémon GO वाइल्ड एरिया : ग्लोबल के लिए स्पेशल रिसर्च और बोनस को एक्सेस करने की टिकट।
 
@@ -53984,6 +53993,9 @@ TEXT: यह टिकट अपने आप ऐक्टिवेट होक
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: यह टिकट 28 फ़रवरी को अपने आप ऐक्टिवेट होकर मिलने वाले स्पेशल बोनस का ऐक्सेस आपको देगी।
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: यह टकिट 27 फ़रवरी को अपने आप ऐक्टविेट होकर आपको स्पेशल बोनस का ऐक्सेस देगी।
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: यह टिकट अपने आप ऐक्टिवेट होकर 23 नवम्बर को Pokémon GO वाइल्ड एरिया : ग्लोबल के लिए होने वाली स्पेशल रिसर्च और बोनस का एक्सेस आपको देगा।
@@ -61028,10 +61040,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for hi-IN
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for hi-IN
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -126832,6 +126844,15 @@ TEXT: <b>शामिल रिवॉर्ड:</b>
 • शाइनी पोकेमॉन से मुलाकात का चांस बढ़ा
 • 2× इन्सेंस ड्यूरेशन
 • और भी बहुत कुछ!
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>इसमें मलिेंगे  -</b>
+• सन वर्ज़न या मून वर्ज़न में से आपका चुना इवेंट मेडल
+• सोलगलेयो या लूनाला में से एक से मुलाकात देने वाली सीमति समय वाली रसिर्च
+• शाइनी पॉइपोल मास्टरवर्क रसिर्च
+• शाइनी पोकेमॉन से मुलाकात होने की अधकि संभावना
+• जमि को स्पनि करने पर हर दनि 9 तक  निःशुल्क रेड पास
+• 2× इन्सेंस की अवधि, और भी बहुत कुछ!
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>ये बोनस शामिल हैं:</b>

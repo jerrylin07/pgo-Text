@@ -32009,6 +32009,9 @@ TEXT: 詳細は<a href="https://pokemongolive.com/post/inbound-from-ultra-space-
 RESOURCE ID: details_link_key_gotour2026
 TEXT: （詳細は<a href="https://pokemongo.com/gotour/global/">ウェブサイト</a>でご確認ください）
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: 詳細は<a href="https://pokemongo.com/gotour/global">ウェブサイト</a>でご確認ください
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: 詳細は<a href="https://pokemongolive.com/post/road-to-unova-event/">ウェブサイト</a>でご確認ください
 
@@ -48756,6 +48759,9 @@ TEXT: GOパス：カロスへの道
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Pokémon GO Tour：カロス地方 – グローバルチケット
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Pokémon GO Tour：アローラ地方 – グローバルチケット
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: 氷山の全容(1/5)
 
@@ -56558,6 +56564,9 @@ TEXT: 現地時間2023年12月31日8:00PMまでぬくぬくタイムチャレン
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: 現地時間2026年2月28日・3月1日にPokémon GO Tour：カロス地方 – グローバルのボーナスとスペシャルリサーチなどが受け取れるチケット。
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: 現地時間2027年2月27日・28日にPokémon GO Tour：アローラ地方 – グローバルのボーナスとスペシャルリサーチなどが受け取れるチケット。
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: 現地時間2024年11月23日・24日にPokémonGOワイルドエリア：グローバルのスペシャルリサーチを行うためのチケット。
 
@@ -56614,6 +56623,9 @@ TEXT: このチケットは自動的に発動し「ぬくぬくタイムチャ�
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: このチケットは自動的に発動し2月28日にボーナスが受け取れるようになります。
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: このチケットは自動的に発動し2月27日にボーナスが受け取れるようになります。
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: このチケットは自動的に発動し2024年11月23日にPokémonGOワイルドエリア：グローバルのスペシャルリサーチが行えるようになります。
@@ -63709,10 +63721,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for ja-JP
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for ja-JP
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星群
@@ -129876,6 +129888,15 @@ TEXT: <b>もらえるもの：</b>
 ・色違いポケモンにより出会いやすい
 ・おこう持続時間2倍
 ・その他
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>もらえるもの：</b>
+・サンかムーンのイベント参加用メダル
+・ソルガレオかルナアーラに出会えるタイムチャレンジ
+・色違いベベノムの続行リサーチ
+・色違いポケモンに出会いやすくなる
+・ジムのフォトディスクを回してもらえるレイドパス（1日最大9枚）
+・おこうの持続時間2倍、など
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>適用されるボーナス：</b>

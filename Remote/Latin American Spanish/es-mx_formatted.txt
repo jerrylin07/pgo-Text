@@ -22030,7 +22030,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: Aventuras con tu compañero
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can’t eat another Berry right now.
+TEXT: Tu compañero no puede comer otra Baya en este momento.
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: ¿De verdad quieres dejar de darle golosinas a tu compañero?
@@ -29702,6 +29702,9 @@ TEXT: Para obtener más información, visita el <a href="https://pokemongolive.c
 
 RESOURCE ID: details_link_key_gotour2026
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/gotour/global/">sitio web</a>.
+
+RESOURCE ID: details_link_key_gotour2027
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/gotour/global">sitio web</a>.
 
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: Para obtener más información, visita el <a href="https://pokemongolive.com/post/road-to-unova-event/">sitio web</a>.
@@ -46443,6 +46446,9 @@ TEXT: Tour de Pokémon GO: Kalos
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Entrada: Tour de Pokémon GO: Kalos – Global
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Entrada: Tour de Pokémon GO: Alola – Global
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: Debajo del iceberg (1/5)
 
@@ -54152,6 +54158,9 @@ TEXT: Una entrada para acceder de la Investigación Temporal de Fiestas heladas 
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: Una entrada que da acceso a las investigaciones y bonificaciones del Tour de Pokémon GO: Kalos – Global el 28 de febrero y el 1 de marzo de 2026, estés donde estés.
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: Una entrada que da acceso a las investigaciones y bonificaciones del Tour de Pokémon GO: Alola – Global el 27 de febrero y el 28 de febrero de 2027, estés donde estés.
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: Una entrada para acceder a la Investigación Especial y las bonificaciones del Área Silvestre de Pokémon GO: Global del 23 al 24 de noviembre de 2024, estés donde estés.
 
@@ -54208,6 +54217,9 @@ TEXT: Esta entrada se activará automáticamente para darte acceso a la Investig
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: Esta entrada se activará automáticamente el 28 de febrero para darte acceso a las bonificaciones especiales, estés donde estés.
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: Esta entrada se activará automáticamente el 27 de febrero para darte acceso a las bonificaciones especiales, estés donde estés.
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: Esta entrada se activará automáticamente para darte acceso a la Investigación Especial del Área Silvestre de Pokémon GO: Global el 23 de noviembre, estés donde estés.
@@ -58478,7 +58490,10 @@ RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_upgrade_description
 TEXT: ¡Obtén el Pase de GO Deluxe: Paraíso tropical para conseguir las siguientes recompensas!
 
 • Un encuentro con Pyukumuku
-• Encuentros con Pokémon del evento• 1,500 Megaenergías Slowbro• Caramelos Raros XL• ¡Y mucho más!
+• Encuentros con Pokémon del evento
+• 1,500 Megaenergías Slowbro
+• Caramelos Raros XL
+• ¡Y mucho más!
 
 RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">sitio web</a>.
@@ -61253,10 +61268,10 @@ at SHA 0b3915937aff7
 Pipeline 2177475, job 26434025
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for es-MX
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for es-MX
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEOROS
@@ -126526,6 +126541,15 @@ TEXT: <b>Incluye:</b>
 • Mayor probabilidad de encontrarte con Pokémon brillantes
 • 2× duración del Incienso
 • ¡Y más!
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Incluye:</b>
+• Tu elección entre la insignia del evento de la Versión Sun o la Versión Moon
+• Una Investigación Temporal que tiene como recompensa a Solgaleo o a Lunala
+• Investigación Magistral de Poipole brillante
+• Mayor probabilidad de encontrarte con Pokémon brillantes
+• Hasta 9 Pases de Incursión diarios al girar fotodiscos en Gimnasios
+• 2× duración del Incienso, ¡y mucho más!
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Las bonificaciones incluyen:</b>

@@ -31948,6 +31948,9 @@ TEXT: Tous les détails sont sur le <a href="https://pokemongolive.com/post/inbo
 RESOURCE ID: details_link_key_gotour2026
 TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/gotour/global/">site Web</a>.
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/gotour/global">site Web</a>.
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: Tous les détails sont sur le <a href="https://pokemongolive.com/post/road-to-unova-event/">site Web</a>.
 
@@ -48806,6 +48809,9 @@ TEXT: Passe GO : En route pour Kalos
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Ticket pour l’évènement Circuit Pokémon GO : Kalos – Mondial
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Ticket pour l’évènement Circuit Pokémon GO : Alola – Mondial
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: Ce n’est pas tout (1/5)
 
@@ -56565,6 +56571,9 @@ TEXT: Un ticket pour accéder à l’Étude ponctuelle Frimas festifs jusqu’au
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: Un ticket offrant une Étude et donnant accès à des bonus pour le Circuit Pokémon GO : Kalos – Mondial les 28 février et 1ᵉʳ mars 2026, où que tu sois.
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: Un ticket offrant une Étude et donnant accès à des bonus pour le Circuit Pokémon GO : Alola – Mondial les 27 février et 28 février 2027, où que tu sois.
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: Un ticket pour accéder à l’Étude spéciale de l’évènement Terres Sauvages Pokémon GO : Mondial, du 23 au 24 novembre 2024, où que tu sois.
 
@@ -56621,6 +56630,9 @@ TEXT: Ce ticket s’activera automatiquement pour te donner accès à l’Étude
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: Ce ticket s’activera automatiquement le 28 février pour te donner accès à des bonus spéciaux, où que tu sois.
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: Ce ticket s’activera automatiquement le 27 février pour te donner accès à des bonus spéciaux, où que tu sois.
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: Ce ticket s’activera automatiquement pour te donner accès à l’Étude spéciale et aux bonus de l’évènement Terres Sauvages Pokémon GO : Mondial le 23 novembre, où que tu sois.
@@ -63708,10 +63720,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for fr-FR
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for fr-FR
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: PLUIE DE MÉTÉORES
@@ -129737,6 +129749,15 @@ TEXT: <b>Donne accès à :</b>
 • Durée de l’Encens doublée
 • Et plus encore !
 
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Donne accès à :</b>
+• Une médaille d’évènement de la Version Soleil ou de la Version Lune, au choix
+• Une Étude ponctuelle offrant une rencontre avec soit Solgaleo, soit Lunala
+• L’Étude magistrale Vémini chromatique
+• Davantage de chances de rencontrer des Pokémon chromatiques
+• Jusqu’à 9 passes de Raid gratuits par jour en faisant tourner les PhotoDisques des Arènes
+• Durée de l’Encens doublée, et bien plus encore !
+
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Donne accès aux bonus suivants  :</b>
 • 2 fois plus de PX d’éclosion
@@ -135403,7 +135424,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: Étude ponctuelle Cadeau des fêtes de fin d’année
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Magie des fêtes d’hiver

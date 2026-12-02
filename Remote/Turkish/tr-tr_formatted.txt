@@ -29611,6 +29611,9 @@ TEXT: Ayrıntıları <a href="https://pokemongolive.com/post/inbound-from-ultra-
 RESOURCE ID: details_link_key_gotour2026
 TEXT: Ayrıntıları <a href="https://pokemongo.com/gotour/global/">internet sitemizden</a> öğrenebilirsiniz.
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: Ayrıntıları <a href="https://pokemongo.com/gotour/global">internet sitemizden</a> öğrenebilirsiniz.
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: Ayrıntıları <a href="https://pokemongolive.com/post/road-to-unova-event/">internet sitemizden</a> öğrenebilirsiniz.
 
@@ -46374,6 +46377,9 @@ TEXT: GO Bileti: Kalos Yollarında
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Pokémon GO Tur: Kalos – Küresel Bilet
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Pokémon GO Tur: Alola – Küresel Bilet
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: Dahası Var (1/5)
 
@@ -54131,6 +54137,9 @@ TEXT: 31 Aralık 2023, yerel saatle 20.00’ye kadar sürecek Buz Gibi Eğlence 
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: 28 Şubat ve 1 Mart 2026’da Pokémon GO Tur: Kalos – Küresel araştırmalarına ve bonuslarına dilediğiniz yerden katılmanıza olanak tanıyan bir bilet.
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: 27-28 Şubat 2027’de Pokémon GO Tur: Alola – Küresel araştırmalarına ve bonuslarına dilediğiniz yerden katılmanıza olanak tanıyan bir bilet.
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: 23-24 Kasım 2024 tarihlerinde gerçekleşecek Pokémon GO Vahşi Bölgesi: Küresel kapsamındaki özel araştırma ve bonuslara dilediğiniz yerden katılmanıza olanak tanıyan bir bilet.
 
@@ -54187,6 +54196,9 @@ TEXT: Bu bilet Buz Gibi Eğlence süreli araştırmasına dilediğiniz yerden er
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: Bu bilet özel bonuslara dilediğiniz yerden hak kazanabilmeniz için 28 Şubat’ta otomatik olarak etkinleştirilecek.
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: Bu bilet özel bonuslara dilediğiniz yerden hak kazanabilmeniz için 27 Şubat’ta otomatik olarak etkinleştirilecek.
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: Bu bilet Pokémon GO Vahşi Bölgesi: Küresel kapsamındaki özel araştırma ve bonuslara dilediğiniz yerden erişebilmeniz için 23 Kasım’da otomatik olarak etkinleştirilecek.
@@ -61251,10 +61263,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for tr-TR
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for tr-TR
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -127051,6 +127063,15 @@ TEXT: <b>Şunları içerir:</b>
 • 2× Tütsü süresi
 • Ve dahası!
 
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Şunları içerir:</b>
+• Güneş Versiyonu veya Ay Versiyonu seçenekli etkinlik madalyası
+• Solgaleo veya Lunala ile bir karşılaşma kazandıran bir süreli araştırma
+• Parlak Poipole Ustalık Araştırması
+• Parlak Pokémon’larla karşılaşma şansında artış
+• Spor salonu fotoğraf diski döndürerek her gün 9 adede kadar ücretsiz Akın Bileti
+• 2× Tütsü süresi ve dahası!
+
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Bonuslar arasında şunlar yer alıyor:</b>
 • 2× çatlatma TP'si
@@ -132705,7 +132726,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: Yılbaşı Hediyesi Süreli Araştırması
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Sihirli Kış Sezonu

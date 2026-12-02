@@ -32278,6 +32278,9 @@ TEXT: Weitere Infos findest du auf der <a href=""https://pokemongolive.com/de/po
 RESOURCE ID: details_link_key_gotour2026
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/gotour/global/">Website</a>.
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/gotour/global">Website</a>.
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongolive.com/de/post/road-to-unova-event/">Website</a>.
 
@@ -49153,6 +49156,9 @@ TEXT: GO-Pass: Der Weg nach Kalos
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Ticket: Pokémon GO Tour: Kalos – Global
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Ticket: Pokémon GO Tour: Alola – Global
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: Noch und nöcher (1/5)
 
@@ -56914,6 +56920,9 @@ TEXT: Ein Ticket für den Zugang zur Befristeten Forschung Frostige Festivitäte
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: Ein Ticket, das dir während der Pokémon GO Tour: Kalos – Global vom 28. Februar bis 1. März 2026 Zugang zu Forschungen und Boni verschafft (wo immer du dich befindest).
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: Ein Ticket, mit dem du am 27. und 28. Februar Forschung und Zugang zu Boni für die Pokémon GO Tour: Alola – Global erhältst (wo immer du dich befindest).
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: Ein Ticket zur Teilnahme an der Spezialforschung zu „Pokémon GO-Naturzone: Global“ ab dem 23. November bis zum 24. November 2024 (wo immer du dich befindest).
 
@@ -56970,6 +56979,9 @@ TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zur Befri
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: Dieses Ticket aktiviert sich am 28. Februar automatisch und gewährt dir Zugang zu besonderen Boni (wo immer du dich befindest).
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: Dieses Ticket aktiviert sich am 27. Februar automatisch und gewährt dir Zugang zu besonderen Boni (wo immer du dich befindest).
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zur Spezialforschung zu „Pokémon GO-Naturzone: Global“ am 23. November (wo immer du dich befindest).
@@ -64057,10 +64069,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for de-DE
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for de-DE
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -130090,6 +130102,15 @@ TEXT: <b>Enthält:</b>
 • Erhöhte Chance, Schillernden Pokémon zu begegnen
 • 2× Rauch-Wirkungszeit 
 • Und mehr!
+
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Enthält:</b>
+• Wahl zwischen einer Event-Medaille in der Sonnen- oder Mond-Version
+• Befristete Forschung, die als Belohnung eine Begegnung mit Solgaleo oder Lunala vergibt
+• Schillerndes Venicro Meisterwerk-Forschung
+• Erhöhte Chance, Schillernden Pokémon zu begegnen
+• Bis zu 9 kostenlose Raid-Pässe pro Tag durch das Drehen von Fotoscheiben auf Arenen
+• 2× Wirkungszeit für Rauch und mehr!
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Boni:</b>

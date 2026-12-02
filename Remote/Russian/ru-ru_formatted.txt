@@ -31797,6 +31797,9 @@ TEXT: Чтобы узнать больше, посети <a href="https://pokemo
 RESOURCE ID: details_link_key_gotour2026
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/gotour/global/">этот сайт</a>.
 
+RESOURCE ID: details_link_key_gotour2027
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/gotour/global">этот сайт</a>.
+
 RESOURCE ID: details_link_key_gotourhatch2025
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongolive.com/post/road-to-unova-event/">этот сайт</a>.
 
@@ -48664,6 +48667,9 @@ TEXT: Тур Pokémon GO: Калос
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Билет: Тур Pokémon GO: Калос – По Всему Миру
 
+RESOURCE ID: gotour_2027_ticket_title
+TEXT: Билет: Тур Pokémon GO: Алола – По Всему Миру
+
 RESOURCE ID: gotour_2025_global_sr_title_00
 TEXT: Ещё не всё потеряно (1/5)
 
@@ -56425,6 +56431,9 @@ TEXT: Билет, дающий доступ к квесту на время З
 RESOURCE ID: item_global_event_ticket_desc_gotour2026
 TEXT: Билет, дающий доступ к квестам и бонусам для Тура Pokémon GO: Калос – По Всему Миру 28 февраля и 1 марта 2026, вне зависимости от твоего местонахождения.
 
+RESOURCE ID: item_global_event_ticket_desc_gotour2027
+TEXT: Билет, дающий доступ к квестам и бонусам для Тура Pokémon GO: Алола – По Всему Миру 27  и 28 февраля 2027, вне зависимости от твоего местонахождения.
+
 RESOURCE ID: item_global_event_ticket_desc_gowa24
 TEXT: Билет, дающий доступ к специальному квесту Нетронутые земли Pokémon GO: По всему миру и бонусам с 23 по 24 ноября 2024, вне зависимости от твоего местонахождения.
 
@@ -56481,6 +56490,9 @@ TEXT: Этот билет активируется автоматически, �
 
 RESOURCE ID: item_global_event_ticket_details_gotour2026
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам 28 февраля, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: item_global_event_ticket_details_gotour2027
+TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам 27 февраля, вне зависимости от твоего местонахождения.
 
 RESOURCE ID: item_global_event_ticket_details_gowa24
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальному квесту Нетронутые земли Pokémon GO: По всему миру и бонусам 23 ноября, вне зависимости от твоего местонахождения.
@@ -63564,10 +63576,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-11-30T23:43:02.425710+00:00 for ru-RU
-at SHA f23825a3ec2
-Pipeline 4147418, job 61184988
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.0-SHA-6e900373-RC3
+TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for ru-RU
+at SHA ff685833e4f5
+Pipeline 4152896, job 61262196
+Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -129570,6 +129582,15 @@ TEXT: <b>Включает следующие награды:</b>
 • 2× время действия Ладана
 • И другие!
 
+RESOURCE ID: text_rewards_key_gotour2027
+TEXT: <b>Включает:</b>
+• Медаль события Версия Солнце или Версия Луна на твой выбор
+• Квест на Время, наградой за который является встреча с Солгалео или Луналой
+• Непревзойдённый Квест Сияющий Пойпол
+• Больше шансов встретить Сияющих Покемонов
+• До 9 бесплатных ежедневных Пропусков на Рейды за прокрутку Гимов
+• 2× время действия Ладана и другие!
+
 RESOURCE ID: text_rewards_key_gotourhatch2024
 TEXT: <b>Включает следующие бонусы:</b>
 • 2× XP за вынашивание яиц
@@ -135228,7 +135249,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: Квест на Время Праздничный Подарок
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: Поймай Новогоднее Настроение
