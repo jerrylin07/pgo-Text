@@ -18782,37 +18782,37 @@ RESOURCE ID: bonus_unlocked
 TEXT: ปลดล็อกโบนัสแล้ว!
 
 RESOURCE ID: bonus_1_5x_catch_xp
-TEXT: 1.5× XP จากการจับ
+TEXT: 1.5× XP การจับ
 
 RESOURCE ID: bonus_2k_egg_rate
 TEXT: เพิ่มโอกาสได้รับไข่ 2 กม. ธีมอีเวนต์จากการหมุนเสาโปเกสต็อปหรือยิม
 
 RESOURCE ID: bonus_2x_candy
-TEXT: ลูกอมจากการจับ x2
+TEXT: 2× ลูกอมจากการจับ
 
 RESOURCE ID: bonus_2x_candy_stufful
-TEXT: ลูกอมจากการจับ x2
+TEXT: 2× ลูกอมจากการจับ
 
 RESOURCE ID: bonus_2x_catch_xp
-TEXT: XP การจับ ×2 
+TEXT:  2× XP การจับ
 
 RESOURCE ID: bonus_2x_evo_xp
-TEXT: 2× XP สำหรับวิวัฒนาการโปเกมอน
+TEXT: 2× XP จากการวิวัฒนาการโปเกมอน
 
 RESOURCE ID: bonus_2x_exp_nice_great_excel
-TEXT: XP จากการจับเมื่อขว้างได้ดี เยี่ยม และสุดยอดเพิ่มขึ้น 2 เท่า
+TEXT: 2× XP จากการจับโปเกมอนเมื่อขว้างได้ดีขึ้นไป
 
 RESOURCE ID: bonus_2x_xl_candy_chance
-TEXT: โอกาสได้รับลูกอม XL จากการจับโปเกมอน x2
+TEXT: 2× โอกาสได้รับลูกอม XL จากการจับโปเกมอน
 
 RESOURCE ID: bonus_2x_xl_candy_chance_deino
-TEXT: โอกาสได้รับลูกอม XL จากการจับโมโนซึ x2
+TEXT: 2× โอกาสได้รับลูกอม XL จากการจับโมโนซึ
 
 RESOURCE ID: bonus_2x_xl_candy_chance_stufful
-TEXT: โอกาสได้รับลูกอม XL จากการจับนุยโคกุมะ x2
+TEXT: 2× โอกาสได้รับลูกอม XL จากการจับนุยโคกุมะ
 
 RESOURCE ID: bonus_2x_xl_candy_chance_zigzagoon
-TEXT: โอกาสได้รับลูกอม XL จากการจับจิกุซากุมะร่างกาลาร์ x2
+TEXT: 2× โอกาสได้รับลูกอม XL จากการจับจิกุซากุมะ (ร่างกาลาร์)
 
 RESOURCE ID: bonus_3_daily_raid_passes
 TEXT: รับบัตรตีบอสฟรีได้ถึง 3 ใบด้วยการหมุนแผ่นภาพที่ยิม
@@ -18821,19 +18821,19 @@ RESOURCE ID: bonus_3x_candy
 TEXT: 3× ลูกอมจากการจับ
 
 RESOURCE ID: bonus_3x_catch_xp
-TEXT: 3× XP จากการจับ
+TEXT: 3× XP การจับ
 
 RESOURCE ID: bonus_3x_catch_xp_alodude
-TEXT: XP จากการจับโปเกมอน x3
+TEXT: 3× XP จากการจับโปเกมอน
 
 RESOURCE ID: bonus_3x_catch_xp_stufful
-TEXT: XP การจับ x3
+TEXT: 3× XP การจับ
 
 RESOURCE ID: bonus_4x_catch_stardust
-TEXT: สตาร์ดัสต์จากการจับเพิ่มขึ้น 4 เท่า
+TEXT: 4× สตาร์ดัสต์จากการจับ
 
 RESOURCE ID: bonus_4x_catch_xp_stufful
-TEXT: XP การจับเพิ่มขึ้น 4 เท่า
+TEXT: 4× XP การจับ
 
 RESOURCE ID: bonus_5k_egg_rate
 TEXT: เพิ่มโอกาสได้รับไข่ 5 กม. ธีมอีเวนต์จากการหมุนเสาโปเกสต็อปหรือยิม
@@ -18842,10 +18842,10 @@ RESOURCE ID: bonus_6_daily_raid_passes
 TEXT: รับบัตรตีบอสฟรีสูงสุด 6 ใบด้วยการหมุนแผ่นภาพที่ยิม
 
 RESOURCE ID: bonus_6x_catch_xp
-TEXT: 6× XP จากการจับ
+TEXT: 6× XP การจับ
 
 RESOURCE ID: bonus_8x_catch_xp
-TEXT: 8× XP จากการจับ
+TEXT: 8× XP การจับ
 
 RESOURCE ID: bonus_10_daily_raid_passes
 TEXT: รับบัตรตีบอสฟรีสูงสุด 10 ใบด้วยการหมุนแผ่นภาพที่ยิม
@@ -18857,7 +18857,7 @@ RESOURCE ID: bonus_10k_eggs_increased
 TEXT: เพิ่มโอกาสได้รับไข่ 10 กม. จากการหมุนเสาโปเกสต็อปหรือยิมเป็นอย่างมาก
 
 RESOURCE ID: bonus_10x_catch_xp
-TEXT: 10× XP จากการจับ
+TEXT: 10× XP การจับ
 
 RESOURCE ID: bonus_30thapac_gmax
 TEXT: ลิซาร์ดอน, ฟุชิกิบานะ และคาเม็กซ์ ในร่างกิกะแมกซ์ปรากฏตัวในแบตเทิลแมกซ์
@@ -18876,7 +18876,7 @@ RESOURCE ID: bonus_1/4_hatch_dist_deino
 TEXT: 1/4 ระยะทางฟักไข่
 
 RESOURCE ID: bonus_2.5x_catch_xp
-TEXT: 2.5× XP จากการจับ
+TEXT: 2.5× XP การจับ
 
 RESOURCE ID: bonus_absol_spawns
 TEXT: แอบโซลกำลังปรากฏตัวจำนวนมากในพื้นที่!
@@ -19188,7 +19188,7 @@ RESOURCE ID: bonus_cd_move_wooper_paldean
 TEXT: วิวัฒนาการอูปา (ร่างพัลเดีย) เป็นโดะโอที่รู้ท่าโจมตีชาร์จ "เมก้าฮอร์น"
 
 RESOURCE ID: bonus_cd_ultra_unlock
-TEXT: อัลตร้าโบนัส: XP จากการจับ ×2 และลูกอมจากการถ่ายโอน ×2
+TEXT: อัลตร้าโบนัส: 2× XP การจับ และ 2× ลูกอมจากการถ่ายโอน
 
 RESOURCE ID: bonus_cdc_move_ralts
 TEXT: วิวัฒนาการเคอเรียเป็นเอรูเรโดหรือเซอไนท์ที่รู้ท่าโจมตีชาร์จ "ซิงโครนอยส์"
@@ -19597,10 +19597,10 @@ RESOURCE ID: bonus_hourly_pass_tasks
 TEXT: ภารกิจบัตรผ่านรายชั่วโมงโบนัสที่มอบแต้มทัวร์เพิ่มเติม
 
 RESOURCE ID: bonus_implicit_social_alodude
-TEXT: ถ้าจำนวนโปเกมอนที่จับได้จากอุปกรณ์ปล่อยลัวร์หนึ่งชิ้นถึงจำนวนที่กำหนด โบนัส "สตาร์ดัสต์จากการจับ x3" สำหรับเทรนเนอร์ที่อยู่บริเวณเสาโปเกสต็อปที่ติดตั้งอุปกรณ์ปล่อยลัวร์จะเพิ่มเป็น x4 เป็นเวลา 30 นาที
+TEXT: ถ้าจำนวนโปเกมอนที่จับได้จากอุปกรณ์ปล่อยลัวร์หนึ่งชิ้นถึงจำนวนที่กำหนด โบนัส "3× สตาร์ดัสต์จากการจับ" สำหรับเทรนเนอร์ที่อยู่บริเวณเสาโปเกสต็อปที่ติดตั้งอุปกรณ์ปล่อยลัวร์จะเพิ่มเป็น 4×  เป็นเวลา 30 นาที
 
 RESOURCE ID: bonus_implicit_social_stufful
-TEXT: ถ้าจำนวนโปเกมอนที่จับได้จากอุปกรณ์ปล่อยลัวร์หนึ่งชิ้นถึงจำนวนที่กำหนด โบนัส "XP การจับ x3" สำหรับเทรนเนอร์ที่อยู่บริเวณเสาโปเกสต็อปที่ติดตั้งอุปกรณ์ปล่อยลัวร์จะเพิ่มเป็น x4 เป็นเวลา 30 นาที
+TEXT: ถ้าจำนวนโปเกมอนที่จับได้จากอุปกรณ์ปล่อยลัวร์หนึ่งชิ้นถึงจำนวนที่กำหนด โบนัส "3× XP การจับ" สำหรับเทรนเนอร์ที่อยู่บริเวณเสาโปเกสต็อปที่ติดตั้งอุปกรณ์ปล่อยลัวร์จะเพิ่มเป็น 4×  เป็นเวลา 30 นาที
 
 RESOURCE ID: bonus_implicit_social_unlock
 TEXT: มีโบนัส!
@@ -19654,7 +19654,7 @@ RESOURCE ID: bonus_implicit_social_lure_title
 TEXT: คำท้าคอมมิวนิตี้เดย์: การจับ
 
 RESOURCE ID: bonus_implicit_social_lure_4x_catch_xp
-TEXT: ถ้าจำนวนโปเกมอนที่จับได้จากอุปกรณ์ปล่อยลัวร์หนึ่งชิ้นถึงจำนวนที่กำหนด โบนัส "XP จากการจับ x3" สำหรับเทรนเนอร์ที่อยู่บริเวณเสาโปเกสต็อปที่ติดตั้งอุปกรณ์ปล่อยลัวร์จะเพิ่มเป็น x4 เป็นเวลา 30 นาที
+TEXT: ถ้าจำนวนโปเกมอนที่จับได้จากอุปกรณ์ปล่อยลัวร์หนึ่งชิ้นถึงจำนวนที่กำหนด โบนัส "3× XP จากการจับ " สำหรับเทรนเนอร์ที่อยู่บริเวณเสาโปเกสต็อปที่ติดตั้งอุปกรณ์ปล่อยลัวร์จะเพิ่มเป็น 4× เป็นเวลา 30 นาที
 
 RESOURCE ID: bonus_implicit_social_mankey_raid
 TEXT: หากเทรนเนอร์ร่วมมือกันเอาชนะโอโคริซารุในตีบอสได้สำเร็จ แมนคีจำนวนมากจะปรากฏตัวในบริเวณรอบ ๆ เป็นเวลา 30 นาที
@@ -19711,7 +19711,7 @@ RESOURCE ID: bonus_implicit_social_wooper_raid
 TEXT: หากเทรนเนอร์ร่วมมือกันเอาชนะตีบอสสี่ดาวได้สำเร็จ อูปาและอูปา (ร่างพัลเดีย) จำนวนมากจะปรากฏตัวในบริเวณรอบ ๆ เป็นเวลา 30 นาที
 
 RESOURCE ID: bonus_implicit_social_zigzagoon_raid
-TEXT: หากเทรนเนอร์ร่วมมือกันเอาชนะมัสสึกุมะร่างกาลาร์ในตีบอสได้สำเร็จ จิกุซากุมะร่างกาลาร์จำนวนมากจะปรากฏตัวในบริเวณรอบ ๆ เป็นเวลา 30 นาที
+TEXT: หากเทรนเนอร์ร่วมมือกันเอาชนะมัสสึกุมะ (ร่างกาลาร์) ในตีบอสได้สำเร็จ จิกุซากุมะ (ร่างกาลาร์) จำนวนมากจะปรากฏตัวในบริเวณรอบ ๆ เป็นเวลา 30 นาที
 
 RESOURCE ID: bonus_incense_2h
 TEXT: เครื่องหอมมีผล 2 ชม.
@@ -20108,25 +20108,25 @@ RESOURCE ID: bonus_research_today_view
 TEXT: งานวิจัยแบบจำกัดเวลาโบนัสใช้งานได้แล้ว
 
 RESOURCE ID: bonus_reward_2x_catch_quality_xp
-TEXT: XP จากการขว้างบอลโดน x2
+TEXT: 2× XP จากการขว้างได้ดีขึ้นไป และการขว้างบอลโค้ง
 
 RESOURCE ID: bonus_reward_3_catch_candy
 TEXT: ลูกอมจากการจับ +3
 
 RESOURCE ID: bonus_reward_3x_catch_quality_xp
-TEXT: XP จากการขว้างบอลโดน x3
+TEXT: 3× XP จากการขว้างได้ดีขึ้นไป และการขว้างบอลโค้ง
 
 RESOURCE ID: bonus_reward_4_catch_candy
 TEXT: ลูกอมจากการจับ +4
 
 RESOURCE ID: bonus_reward_4x_catch_quality_xp
-TEXT: XP จากการขว้างบอลโดน x4
+TEXT: 4× XP จากการขว้างได้ดีขึ้นไป และการขว้างบอลโค้ง
 
 RESOURCE ID: bonus_reward_5_catch_candy
 TEXT: ลูกอมจากการจับ +5
 
 RESOURCE ID: bonus_reward_5x_catch_quality_xp
-TEXT: XP จากการขว้างบอลโดน x5
+TEXT: 5× XP จากการขว้างได้ดีขึ้นไป และการขว้างบอลโค้ง
 
 RESOURCE ID: bonus_reward_100_catch_startdust
 TEXT: +สตาร์ดัสต์จากการจับ 100
@@ -21331,7 +21331,7 @@ TEXT: ใช้เครื่องหอมรายวัน
 
 RESOURCE ID: branch_valentines2023_xp_bonus_description_key
 TEXT: เมื่อเลือกคำอธิษฐานนี้ จะได้รับ
-2× XP เมื่อจับโปเกมอนในช่วง
+2× XP จากการจับโปเกมอนในช่วง
 อีเวนต์วาเลนไทน์ คุณจะได้รับ
 ภารกิจ เช่น การจับโปเกมอนรับ XP
 และการเผชิญหน้ากับโปเกมอน
@@ -21345,7 +21345,7 @@ TEXT: จับโปเกมอน
 
 RESOURCE ID: branch_xp_bonus_description_key
 TEXT: เมื่อเลือกคำอธิษฐานนี้ จะได้รับ
-2× XP เมื่อจับโปเกมอนในช่วง
+2× XP จากการจับโปเกมอนในช่วง
 "วินเทอร์ฮอลิเดย์ - 2" คุณจะได้รับ
 ภารกิจ เช่น การจับโปเกมอนรับ XP
 และการเผชิญหน้ากับโปเกมอน
@@ -21358,7 +21358,7 @@ RESOURCE ID: branch_xp_bonus_title_key
 TEXT: จับโปเกมอน
 
 RESOURCE ID: branch_zigzagoon_title
-TEXT: เลือกกาลาร์จิกุซากุมะ!
+TEXT: เลือกจิกุซากุมะ (ร่างกาลาร์)!
 
 RESOURCE ID: branch_zigzagoon_description
 TEXT: หากชวนกาลาร์จิกุซากุมะเข้าร่วมวง จะได้พบกับกาลาร์จิกุซากุมะในชุดพิเศษ!
@@ -22146,7 +22146,7 @@ TEXT: รับบัตรตีบอสระยะไกลจาก
 ความก้าวหน้าในงานวิจัย
 
 RESOURCE ID: breakthrough_xp_double
-TEXT: รับ XP 2 เท่าจากความก้าวหน้าในงานวิจัย
+TEXT: 2× XP จากความก้าวหน้าในงานวิจัย
 
 RESOURCE ID: browse_campfire
 TEXT: ดู Campfire
@@ -23232,6 +23232,12 @@ TEXT: กล่องภูมิภาค
 
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: กล่องผ้าไหม
+
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: กล่องซัมเมอร์สแปลช
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: กล่องซัมเมอร์สแปลช Deluxe
 
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: กล่องจักสาน
@@ -25648,10 +25654,10 @@ RESOURCE ID: catch_a_pokemon_short_title
 TEXT: จับโปเกมอน
 
 RESOURCE ID: catch_candy_double
-TEXT: ลูกอมจากการจับเพิ่มขึ้น 2 เท่า
+TEXT: 2× ลูกอมจากการจับ
 
 RESOURCE ID: catch_candy_triple
-TEXT: ลูกอมจากการจับเพิ่มขึ้น 3 เท่า
+TEXT: 3× ลูกอมจากการจับ
 
 RESOURCE ID: catch_candy_double_party
 TEXT:  2× ลูกอมจากการจับระหว่างเล่นแบบปาร์ตี้
@@ -25660,13 +25666,13 @@ RESOURCE ID: catch_candy_triple_party
 TEXT:  3× ลูกอมจากการจับระหว่างเล่นแบบปาร์ตี้
 
 RESOURCE ID: catch_candy_xl_chance_double
-TEXT: โอกาสได้รับลูกอม XL จากการจับโปเกมอน x2
+TEXT: 2× โอกาสได้รับลูกอม XL จากการจับโปเกมอน
 
 RESOURCE ID: catch_candy_xl_chance_quadruple
-TEXT: โอกาสได้รับลูกอม XL จากการจับโปเกมอน x4
+TEXT: 4× โอกาสได้รับลูกอม XL จากการจับโปเกมอน
 
 RESOURCE ID: catch_candy_xl_chance_triple
-TEXT: เพิ่มโอกาสได้รับลูกอม XL 3 เท่า
+TEXT: 3× โอกาสได้รับลูกอม XL
 
 RESOURCE ID: catch_card_title
 TEXT: การ์ดจับ
@@ -25735,7 +25741,7 @@ RESOURCE ID: catch_recap_text_0
 TEXT: จับโปเกมอนได้ {0} ตัว
 
 RESOURCE ID: catch_rewards_double
-TEXT: สตาร์ดัสต์, ลูกอม และ XP จากการจับ x2
+TEXT: 2× สตาร์ดัสต์, ลูกอม และ XP จากการจับ
 
 RESOURCE ID: catch_stardust_1.5x
 TEXT: 1.5× สตาร์ดัสต์จากการจับ
@@ -25744,40 +25750,40 @@ RESOURCE ID: catch_stardust_2.5x
 TEXT: 2.5× สตาร์ดัสต์จากการจับ
 
 RESOURCE ID: catch_stardust_double
-TEXT: สตาร์ดัสต์จากการจับเพิ่มขึ้น 2 เท่า
+TEXT: 2× สตาร์ดัสต์จากการจับ
 
 RESOURCE ID: catch_stardust_triple
-TEXT: สตาร์ดัสต์จากการจับเพิ่มขึ้น 3 เท่า
+TEXT: 3× สตาร์ดัสต์จากการจับ
 
 RESOURCE ID: catch_stardust_5x
 TEXT: 5× สตาร์ดัสต์จากการจับ
 
 RESOURCE ID: catch_stardust_double_featured
-TEXT: สตาร์ดัสต์จากการจับโปเกมอนเด่นเพิ่มขึ้น 2 เท่า
+TEXT: 2× สตาร์ดัสต์จากการจับโปเกมอนเด่น
 
 RESOURCE ID: catch_stardust_double_marill
-TEXT: สตาร์ดัสต์จากการจับมาริลเพิ่มขึ้น 2 เท่า
+TEXT: 2× สตาร์ดัสต์จากการจับมาริล
 
 RESOURCE ID: catch_stardust_double_party
 TEXT:  2× สตาร์ดัสต์จากการจับระหว่างเล่นแบบปาร์ตี้
 
 RESOURCE ID: catch_stardust_double_pidgey
-TEXT: สตาร์ดัสต์จากการจับป็อปโปะเพิ่มขึ้น 2 เท่า
+TEXT: 2× สตาร์ดัสต์จากการจับป็อปโปะ
 
 RESOURCE ID: catch_stardust_triple_party
 TEXT:  3× สตาร์ดัสต์จากการจับระหว่างเล่นแบบปาร์ตี้
 
 RESOURCE ID: catch_xp_double
-TEXT: XP การจับเพิ่มขึ้น 2 เท่า
+TEXT:  2× XP การจับ
 
 RESOURCE ID: catch_xp_quadruple
-TEXT: XP การจับเพิ่มขึ้น 4 เท่า
+TEXT: 4× XP การจับ
 
 RESOURCE ID: catch_xp_triple
-TEXT: XP การจับเพิ่มขึ้น 3 เท่า
+TEXT: 3× XP การจับ
 
 RESOURCE ID: catch_xp_double_party
-TEXT:  2× XP จากการจับระหว่างเล่นแบบปาร์ตี้
+TEXT:  2× XP การจับระหว่างเล่นแบบปาร์ตี้
 
 RESOURCE ID: catch_xp_increase_cuve_throw
 TEXT: เพิ่ม XP จากการจับโดยการขว้างบอลโค้ง
@@ -25792,10 +25798,10 @@ RESOURCE ID: catch_xp_increase_nice_throw
 TEXT: เพิ่ม XP จากการจับโดยการขว้างได้ดี
 
 RESOURCE ID: catch_xp_quadruple_party
-TEXT:  4× XP จากการจับระหว่างเล่นแบบปาร์ตี้
+TEXT:  4× XP การจับระหว่างเล่นแบบปาร์ตี้
 
 RESOURCE ID: catch_xp_triple_party
-TEXT:  3× XP จากการจับระหว่างเล่นแบบปาร์ตี้
+TEXT:  3× XP การจับระหว่างเล่นแบบปาร์ตี้
 
 RESOURCE ID: cd_walk_challenge
 TEXT: คำท้าระยะทางคอมมิวนิตี้เดย์
@@ -31164,10 +31170,10 @@ RESOURCE ID: community_day_wooper_event_name
 TEXT: อูปาและอูปา (ร่างพัลเดีย) คอมมิวนิตี้เดย์
 
 RESOURCE ID: community_day_zigzagoon_event_name
-TEXT: ปลดล็อกอัลตร้า: คอมมิวนิตี้เดย์ - จิกุซากุมะร่างกาลาร์
+TEXT: ปลดล็อกอัลตร้า: คอมมิวนิตี้เดย์ - จิกุซากุมะ (ร่างกาลาร์)
 
 RESOURCE ID: community_day_zigzagoon_timed_research
-TEXT: จิกุซากุมะร่างกาลาร์: คำท้าการจับ
+TEXT: จิกุซากุมะ (ร่างกาลาร์): คำท้าการจับ
 
 RESOURCE ID: community_day_zorua_event_name
 TEXT: คอมมิวนิตี้เดย์: โซรัว
@@ -32639,7 +32645,7 @@ RESOURCE ID: dont_use_adventure_sync
 TEXT: ไม่ใช้แอดเวนเจอร์ซิงค์
 
 RESOURCE ID: double_buddy_hearts
-TEXT: หัวใจของคู่หู x2
+TEXT: 2× หัวใจของคู่หู
 
 RESOURCE ID: double_time_sunday
 TEXT: วันอาทิตย์ลัวร์เท่าตัว
@@ -36643,7 +36649,7 @@ RESOURCE ID: evolve_without_trading_warning
 TEXT: วิวัฒนาการ{0}โดยไม่ผ่านการแลกเปลี่ยนจำเป็นต้องใช้ลูกอม {1} เม็ด
 
 RESOURCE ID: evolve_xp_double
-TEXT: XP วิวัฒนาการโปเกมอนเพิ่มขึ้น 2 เท่า
+TEXT: 2× XP จากการวิวัฒนาการโปเกมอน
 
 RESOURCE ID: evolved_too_strong_may
 TEXT: โปเกมอนตัวนี้อาจมี CP เกินกำหนดในบางแบตเทิลลีก
@@ -38296,13 +38302,13 @@ RESOURCE ID: first_catch_bonus_desc
 TEXT: โปเกมอนที่มีภาพเหมือนตัวแรกที่จับได้ในแต่ละวันจะให้ XP, ลูกอม และสตาร์ดัสต์เพิ่ม
 
 RESOURCE ID: first_daily_spin_3x_xp
-TEXT: XP x3 เมื่อหมุนแผ่นภาพที่ยิมหรือเสาโปเกสต็อปเป็นครั้งแรกของวัน
+TEXT: 3× XP เมื่อหมุนแผ่นภาพที่ยิมหรือเสาโปเกสต็อปเป็นครั้งแรกของวัน
 
 RESOURCE ID: first_daily_spin_5x_xp
 TEXT: 5× XP เมื่อหมุนแผ่นภาพที่เสาโปเกสต็อปเป็นครั้งแรกในแต่ละวัน
 
 RESOURCE ID: first_daily_spin_10x_xp
-TEXT: XP x10 เมื่อหมุนแผ่นภาพที่ยิมหรือเสาโปเกสต็อปเป็นครั้งแรกของวัน
+TEXT: 10× XP เมื่อหมุนแผ่นภาพที่ยิมหรือเสาโปเกสต็อปเป็นครั้งแรกของวัน
 
 RESOURCE ID: first_time_ar_mode_prompt_title
 TEXT: ใช้กล้องในการหาโปเกมอนในโลกจริง!
@@ -40349,13 +40355,13 @@ RESOURCE ID: gbl_championships_2024_bonus_event
 TEXT: อีเวนต์โบนัส: แบตเทิลกัน!
 
 RESOURCE ID: gbl_double_dust_win
-TEXT: รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีกเพิ่มขึ้น 2 เท่า
+TEXT: 2× รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีก
 
 RESOURCE ID: gbl_double_dust_end_of_set
-TEXT: รางวัลสตาร์ดัสต์จากการจบเซ็ตในโกแบตเทิลลีกเพิ่มขึ้น 2 เท่า
+TEXT: 2× รางวัลสตาร์ดัสต์จากการจบเซ็ตในโกแบตเทิลลีก
 
 RESOURCE ID: gbl_double_dust_rank_up
-TEXT: รางวัลสตาร์ดัสต์จากการเพิ่มระดับในโกแบตเทิลลีกเพิ่มขึ้น 2 เท่า
+TEXT: 2× รางวัลสตาร์ดัสต์จากการเพิ่มระดับในโกแบตเทิลลีก
 
 RESOURCE ID: gbl_down_soon
 TEXT: โปเกมอนโกแบตเทิลลีกจะปิดปรับปรุงระบบในอีก {0} นาที
@@ -40391,13 +40397,13 @@ RESOURCE ID: gbl_pokemon_featured_pidgey
 TEXT: พบกับป็อปโปะจากรางวัลโกแบตเทิลลีก
 
 RESOURCE ID: gbl_quadruple_dust_win
-TEXT: รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีกเพิ่มขึ้น 4 เท่า
+TEXT: 4× รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีก
 
 RESOURCE ID: gbl_quadruple_dust_win_no_stack
-TEXT: รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีกสูงสุด 4 เท่า
+TEXT: รับสูงสุด 4× รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีก
 
 RESOURCE ID: gbl_quintuple_dust_win
-TEXT: รางวัลสตาร์ดัสต์ในโกแบตเทิลลีกเพิ่มขึ้น x5
+TEXT: 5× รางวัลสตาร์ดัสต์ในโกแบตเทิลลีก
 
 RESOURCE ID: gbl_sets_extra_three
 TEXT: โกแบตเทิลลีกสามารถแบตเทิลได้มากขึ้น 3 เซ็ต
@@ -40436,7 +40442,7 @@ RESOURCE ID: gbl_ticket_research_header_4
 TEXT: งานวิจัยแบบจำกัดเวลาโกแบตเทิลลีก (5/5)
 
 RESOURCE ID: gbl_triple_dust_win
-TEXT: รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีกเพิ่มขึ้น 3 เท่า
+TEXT: 3× รางวัลสตาร์ดัสต์จากการชนะในโกแบตเทิลลีก
 
 RESOURCE ID: gbl_walking_distance_zero
 TEXT: ไม่ต้องทำการเดินเพื่อเข้าร่วมโกแบตเทิลลีก
@@ -41795,10 +41801,10 @@ RESOURCE ID: general1.ticket.2_yamasktr24_title
 TEXT: ตั๋วงานวิจัยแบบจำกัดเวลาพรีเมียม: วันวิจัยเดธมาสและเดธมาส (ร่างกาลาร์)
 
 RESOURCE ID: general1.ticket.2_zigzagoon_title
-TEXT: งานวิจัย: จิกุซากุมะร่างกาลาร์
+TEXT: งานวิจัย: จิกุซากุมะ (ร่างกาลาร์)
 
 RESOURCE ID: general1.ticket.2_zigzagoon_description
-TEXT: ตั๋วเข้าร่วมงานวิจัยพิเศษ "งานวิจัย: จิกุซากุมะร่างกาลาร์"
+TEXT: ตั๋วเข้าร่วมงานวิจัยพิเศษ "งานวิจัย: จิกุซากุมะ (ร่างกาลาร์)"
 ในวันที่ 13 สิงหาคม 2022 เวลา 11:00-14:00 น.
 ตามเวลาท้องถิ่น
 สามารถดูรายละเอียดได้ที่ข่าวสารในเกม
@@ -42520,7 +42526,7 @@ TEXT: ตั๋วสำหรับรับโบนัสต่อไปน�
 รับบัตรตีบอสเพิ่ม 6 ใบจากการหมุนแผ่นภาพยิม
 เพิ่มโอกาสในการรับลูกอมประหลาด XL
 เพิ่ม XP 50% เมื่อตีบอสเสร็จสิ้น
-รับสตาร์ดัสต์ ×2 เมื่อตีบอสเสร็จสิ้น
+2× สตาร์ดัสต์เมื่อตีบอสเสร็จสิ้น
 
 สามารถดูรายละเอียดได้ที่ข่าวสารในเกม
 
@@ -43145,13 +43151,13 @@ RESOURCE ID: gift_multi_delete_button_text
 TEXT: ลบ ({0})
 
 RESOURCE ID: gift_open_double
-TEXT: เปิดของขวัญได้มากขึ้น 2 เท่า
+TEXT: 2× จำนวนของขวัญที่เปิดได้
 
 RESOURCE ID: gift_open_bonus_rewards
 TEXT: โบนัสเปิดของขวัญ
 
 RESOURCE ID: gift_open_double_stardust
-TEXT: สตาร์ดัสต์เปิดของขวัญ 2 เท่า
+TEXT: 2× สตาร์ดัสต์จากการเปิดของขวัญ
 
 RESOURCE ID: gift_open_more_daily
 TEXT: เพิ่มจำนวนของขวัญที่เปิดได้ต่อวัน
@@ -43163,7 +43169,7 @@ RESOURCE ID: gift_open_more_daily_20
 TEXT: เพิ่มจำนวนของขวัญที่เปิดได้ 20 ชิ้นต่อวัน
 
 RESOURCE ID: gift_open_one_and_half
-TEXT: เปิดของขวัญได้มากขึ้น 1.5 เท่า
+TEXT: 1.5× จำนวนของขวัญที่เปิดได้
 
 RESOURCE ID: gift_pokemon_wild
 TEXT: โปเกมอนป่าธีมอีเวนต์อาจถือไอเท็มเพิ่มเติมเมื่อจับได้
@@ -43178,19 +43184,19 @@ RESOURCE ID: gift_send_more_daily
 TEXT: เพิ่มจำนวนของขวัญที่ส่งได้ต่อวัน
 
 RESOURCE ID: gift_send_one_and_half
-TEXT: ส่งของขวัญได้มากขึ้น 1.5 เท่า
+TEXT: 1.5× จำนวนของขวัญที่ส่งได้
 
 RESOURCE ID: gift_sent_toast
 TEXT: ส่งของขวัญแล้ว!
 
 RESOURCE ID: gift_storage_double
-TEXT: เก็บของขวัญในกระเป๋าไอเท็มได้มากขึ้น 2 เท่า
+TEXT: 2× จำนวนของขวัญสูงสุดที่สามารถมีได้
 
 RESOURCE ID: gift_storage_more
 TEXT: เก็บของขวัญในกระเป๋าไอเท็มได้มากขึ้น
 
 RESOURCE ID: gift_storage_one_and_half
-TEXT: เก็บของขวัญในกระเป๋าไอเท็มได้มากขึ้น 1.5 เท่า
+TEXT: 1.5× จำนวนของขวัญสูงสุดที่สามารถมีได้
 
 RESOURCE ID: gift_xp_double
 TEXT: 2× XP จากการส่งของขวัญ
@@ -56551,7 +56557,7 @@ RESOURCE ID: incense_day_type_shuffle_event_name
 TEXT: วันเครื่องหอม: สับเปลี่ยนประเภท
 
 RESOURCE ID: incense_duration_double
-TEXT: เครื่องหอมใช้ได้นานขึ้น 2 เท่า
+TEXT: 2× ระยะเวลาเครื่องหอม
 
 RESOURCE ID: incense_duration_generic
 TEXT: เครื่องหอมใช้ได้นานขึ้น
@@ -56572,13 +56578,13 @@ RESOURCE ID: incense_duration_two_hours
 TEXT: เครื่องหอมมีผล 2 ชม.
 
 RESOURCE ID: incense_effectiveness_double
-TEXT: เครื่องหอมมีประสิทธิผลเพิ่มขึ้น 2 เท่า
+TEXT: 2× ประสิทธิผลของเครื่องหอม
 
 RESOURCE ID: incense_effectiveness_generic
 TEXT: เครื่องหอมมีประสิทธิผลเพิ่มขึ้น
 
 RESOURCE ID: incense_effectiveness_triple
-TEXT: เครื่องหอมมีประสิทธิผลเพิ่มขึ้น 3 เท่า
+TEXT: 3× ประสิทธิผลของเครื่องหอม
 
 RESOURCE ID: incense_effectiveness_walking
 TEXT: เพิ่มประสิทธิภาพของเครื่องหอมขณะเดิน
@@ -65664,7 +65670,7 @@ RESOURCE ID: lucky_egg_bonus
 TEXT: โบนัสไข่แห่งความสุข
 
 RESOURCE ID: lucky_egg_duration_double
-TEXT: ไข่แห่งความสุขใช้ได้นานขึ้น 2 เท่า
+TEXT: 2× ระยะเวลาไข่แห่งความสุข
 
 RESOURCE ID: lucky_friend_description
 TEXT: การแลกเปลี่ยนกับเพื่อนคนนี้ครั้งถัดไปจะนำโชค!
@@ -65791,7 +65797,7 @@ RESOURCE ID: lunar_ny_tr_name_2
 TEXT: งานวิจัยแบบจำกัดเวลาพรีเมียม: อีเวนต์ตรุษจีน (2/2)
 
 RESOURCE ID: lure_duration_double
-TEXT: อุปกรณ์ปล่อยลัวร์ใช้ได้นานขึ้น 2 เท่า
+TEXT: 2× ระยะเวลาอุปกรณ์ปล่อยลัวร์
 
 RESOURCE ID: lure_duration_generic
 TEXT: อุปกรณ์ปล่อยลัวร์ใช้ได้นานขึ้น
@@ -67861,7 +67867,7 @@ RESOURCE ID: mega_daily_point_bonus_30
 TEXT: รับแต้มสำหรับเพิ่มระดับเมก้าของโปเกมอนสูงสุด 30 แต้มต่อวัน
 
 RESOURCE ID: mega_duration_triple
-TEXT: ระยะเวลาของร่างเมก้าเพิ่มขึ้น 3 เท่า
+TEXT: 3× ระยะเวลาวิวัฒนาการเมก้า
 
 RESOURCE ID: mega_energy_cap
 TEXT: คุณสามารถเก็บพลังงานเมก้าได้ถึง {0} หน่วย
@@ -68297,13 +68303,13 @@ RESOURCE ID: mega_perk_candy_bonus_excellentplus
 TEXT: เพิ่มโบนัสลูกอมจากการจับอย่างมาก
 
 RESOURCE ID: mega_perk_catch_xp_bonus
-TEXT: โบนัส XP จากการจับ
+TEXT: โบนัส XP การจับ
 
 RESOURCE ID: mega_perk_catch_xp_bonus_excellent
 TEXT: เพิ่มโบนัส XP จากการจับ
 
 RESOURCE ID: mega_perk_catch_xp_bonus_excellentplus
-TEXT: เพิ่มโบนัส XP จากการจับอย่างมาก
+TEXT: เพิ่มโบนัส XP การจับอย่างมาก
 
 RESOURCE ID: mega_perk_cooldown_days
 TEXT: ช่วงพักวิวัฒนาการเมก้า {0} วัน
@@ -68450,10 +68456,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for th-TH
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for th-TH
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -76425,7 +76431,7 @@ RESOURCE ID: photobomb_five_wooper
 TEXT: อูปาแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
 
 RESOURCE ID: photobomb_five_zigzagoon
-TEXT: จิกุซากุมะร่างกาลาร์แย่งซีนถ่ายรูป 5 ครั้ง
+TEXT: จิกุซากุมะ (ร่างกาลาร์) แย่งซีนถ่ายรูป 5 ครั้ง
 
 RESOURCE ID: photobomb_five_zorua
 TEXT: โซรัวแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
@@ -76626,7 +76632,7 @@ RESOURCE ID: poffin.5_description
 TEXT: ของว่างพิเศษสำหรับคู่หูของคุณ!
 
 RESOURCE ID: poffin_duration_double
-TEXT: ระยะเวลาของโปฟฟินเพิ่มขึ้น 2 เท่า
+TEXT: 2× ระยะเวลาโปฟฟิน
 
 RESOURCE ID: poi_error
 TEXT: ข้อผิดพลาด
@@ -91979,22 +91985,22 @@ RESOURCE ID: pokestop_spin_daily_quest_title
 TEXT: หมุนเสาโปเกสต็อปประจำวัน
 
 RESOURCE ID: pokestop_spin_new_xp_five
-TEXT: XP x5 สำหรับการเยือนเสาโปเกสต็อปเป็นครั้งแรก
+TEXT: 5× XP สำหรับการเยือนเสาโปเกสต็อปเป็นครั้งแรก
 
 RESOURCE ID: pokestop_spin_new_xp_ten
-TEXT: XP x10 สำหรับการเยือนเสาโปเกสต็อปเป็นครั้งแรก
+TEXT: 10× XP สำหรับการเยือนเสาโปเกสต็อปเป็นครั้งแรก
 
 RESOURCE ID: pokestop_spin_new_xp_three
-TEXT: XP x3 สำหรับการเยือนเสาโปเกสต็อปเป็นครั้งแรก
+TEXT: 3× XP สำหรับการเยือนเสาโปเกสต็อปเป็นครั้งแรก
 
 RESOURCE ID: pokestop_spin_xp_double
-TEXT: XP หมุนเสาโปเกสต็อปเพิ่มขึ้น 2 เท่า
+TEXT: 2× XP จากการหมุนเสาโปเกสต็อป
 
 RESOURCE ID: pokestop_spin_xp_five
 TEXT: 5× XP จากการหมุนเสาโปเกสต็อป
 
 RESOURCE ID: pokestop_spin_xp_ten
-TEXT: XP หมุนเสาโปเกสต็อปเพิ่มขึ้น 10 เท่า
+TEXT: 10× XP จากการหมุนเสาโปเกสต็อป
 
 RESOURCE ID: pokestop_spin_xp_triple
 TEXT: 3× XP จากการหมุนเสาโปเกสต็อป
@@ -92445,7 +92451,7 @@ TEXT: ไอเท็มที่สามารถส่งเป็นขอ�
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: เพิ่มชนิดของของขวัญให้เพื่อนในร้านค้าแล้ว!
 
-ต้องการตั้งค่าเป็นเปิดหรือไม่? สามารถเปลี่ยนการตั้งค่าได้ทุกเมื่อในภายหลัง
+ต้องการตั้งค่าเปิดรับของขวัญที่เพื่อนซื้อจากร้านค้าในเกมหรือไม่? สามารถเปลี่ยนการตั้งค่าได้ทุกเมื่อในภายหลัง
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: บัตรผ่าน GO
@@ -98085,7 +98091,7 @@ RESOURCE ID: quest_gofest_2021_dialogue_boisterous_10_1
 TEXT: เสียงดนตรีที่แสนครึกครื้นจนเมโลเอตตายังมาฟังและเข้าไปร่วมแจมด้วย เรียกได้ว่าประสบความสำเร็จสุด ๆ
 
 RESOURCE ID: quest_gofest_2021_dialogue_boisterous_8_1
-TEXT: วงแสนครึกครื้นที่มีสมาชิกคือพิคาชู กาลาร์จิกุซากุมะ และเซอไนท์พร้อมแล้ว!
+TEXT: วงแสนครึกครื้นที่มีสมาชิกคือพิคาชู จิกุซากุมะร่างกาลาร์ และเซอไนท์พร้อมแล้ว!
 
 RESOURCE ID: quest_gofest_2021_dialogue_cheery_10_1
 TEXT: เสียงดนตรีที่เต็มไปด้วยความสุขจนเมโลเอตตายังมาฟังและเข้าไปร่วมแจมด้วย เรียกได้ว่าประสบความสำเร็จสุด ๆ
@@ -98115,7 +98121,7 @@ RESOURCE ID: quest_gofest_2021_dialogue_emotional_7_1
 TEXT: ยังไงก็ฝากให้บลองช์ดู...เดี๋ยว นี่มัน!
 
 RESOURCE ID: quest_gofest_2021_dialogue_emotional_8_1
-TEXT: วงที่แสนตราตรึงใจที่มีสมาชิกคือพิคาชู กาลาร์จิกุซากุมะ และเซอไนท์พร้อมแล้ว!
+TEXT: วงที่แสนตราตรึงใจที่มีสมาชิกคือพิคาชู จิกุซากุมะร่างกาลาร์ และเซอไนท์พร้อมแล้ว!
 
 RESOURCE ID: quest_gofest_2021_dialogue_energetic_10_0
 TEXT: เป็นการแสดงที่ยอดเยี่ยมมากเลย %PLAYERNAME%! วงโปเกมอนที่เธอฟอร์มขึ้นมานี่ร็อกสุด ๆ ไปเลย!
@@ -98154,7 +98160,7 @@ RESOURCE ID: quest_gofest_2021_dialogue_energetic_8_0
 TEXT: ขอบคุณที่ช่วยจัดการกับลูกสมุนพวกนั้นนะ %PLAYERNAME%!
 
 RESOURCE ID: quest_gofest_2021_dialogue_energetic_8_1
-TEXT: วงแสนทรงพลังที่มีสมาชิกคือพิคาชู กาลาร์จิกุซากุมะ และฟลายกอนพร้อมแล้ว!
+TEXT: วงแสนทรงพลังที่มีสมาชิกคือพิคาชู จิกุซากุมะร่างกาลาร์ และฟลายกอนพร้อมแล้ว!
 
 RESOURCE ID: quest_gofest_2021_dialogue_energetic_8_2
 TEXT: ดูเหมือนว่า ส่วนที่แคนเดลาคอยดูแลร่วมกับทีมอีเวนต์จะพร้อมแล้วล่ะ ทั้งเวทีและการตกแต่งนี่เลิศสุด ๆไปเลย!
@@ -98196,7 +98202,7 @@ RESOURCE ID: quest_gofest_2021_dialogue_exuberant_10_1
 TEXT: เสียงดนตรีนั้นเต็มไปด้วยความสดใสจนเมโลเอตตายังมาฟังและเข้าไปร่วมแจมด้วย เรียกได้ว่าประสบความสำเร็จสุด ๆ
 
 RESOURCE ID: quest_gofest_2021_dialogue_exuberant_8_1
-TEXT: วงที่เต็มไปด้วยความสดใสที่มีสมาชิกคือพิคาชู กาลาร์จิกุซากุมะ และฟลายกอนพร้อมแล้ว!
+TEXT: วงที่เต็มไปด้วยความสดใสที่มีสมาชิกคือพิคาชู จิกุซากุมะร่างกาลาร์ และฟลายกอนพร้อมแล้ว!
 
 RESOURCE ID: quest_gofest_2021_dialogue_intro_0_0
 TEXT: %PLAYERNAME%! ยินดีต้อนรับสู่ Pokémon GO Fest 2021! ดูเหมือนว่าทั้งเทรนเนอร์และโปเกมอนต่างก็ตื่นเต้นกับอีเวนต์ในปีนี้นะ!
@@ -98250,13 +98256,13 @@ RESOURCE ID: quest_gofest_2021_dialogue_popstarponyta_5_2
 TEXT: แต่ก่อนอื่นเราต้องหาสมาชิกตัวสุดท้ายที่จะมาขึ้นโชว์พร้อมกับพิคาชูและกาลาร์โพนีตะ!
 
 RESOURCE ID: quest_gofest_2021_dialogue_popstarzigzagoon_4_0
-TEXT: กาลาร์จิกุซากุมะสินะ! น่าตื่นเต้นจัง! เดี๋ยวฉันจะแจ้งพวกหัวหน้าทีมให้
+TEXT: จิกุซากุมะร่างกาลาร์สินะ! น่าตื่นเต้นจัง! เดี๋ยวฉันจะแจ้งพวกหัวหน้าทีมให้
 
 RESOURCE ID: quest_gofest_2021_dialogue_popstarzigzagoon_4_1
-TEXT: รู้ไหมว่ากาลาร์จิกุซากุมะนั้นมักจะอยู่ไม่สุข? ความแอคทีฟของมันเหมาะกับบรรยากาศร็อก ๆ มากเลย!
+TEXT: รู้ไหมว่าจิกุซากุมะร่างกาลาร์นั้นมักจะอยู่ไม่สุข? ความแอคทีฟของมันเหมาะกับบรรยากาศร็อก ๆ มากเลย!
 
 RESOURCE ID: quest_gofest_2021_dialogue_popstarzigzagoon_4_2
-TEXT: พิคาชูกับกาลาร์จิกุซากุมะบนเวทีงั้นเหรอ ต้องเป็นโชว์ที่น่าทึ่งมากแน่ ๆ
+TEXT: พิคาชูกับจิกุซากุมะร่างกาลาร์บนเวทีงั้นเหรอ ต้องเป็นโชว์ที่น่าทึ่งมากแน่ ๆ
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstar_2_0
 TEXT: %PLAYERNAME% เลือกได้ร็อกมาก! รู้ไหมว่าฉันเคยอยากจะทำวงร็อกด้วยล่ะ ...แต่เรื่องนั้นเอาไว้ก่อนแล้วกัน
@@ -98268,7 +98274,7 @@ RESOURCE ID: quest_gofest_2021_dialogue_rockstar_3_1
 TEXT: ปล่อยให้บลองช์ดูแลการซ้อมของพิคาชู ส่วนเราไปหาโปเกมอนที่จะขึ้นโชว์พร้อมกับพิคาชูกันดีกว่า
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstar_3_2
-TEXT: ที่จริงฉันไปทาบทามกาลาร์โพนีตะกับกาลาร์จิกุซากุมะไว้แล้ว พวกเขาจะสวมหมวกเทศกาลอยู่ด้วย
+TEXT: ที่จริงฉันไปทาบทามโพนีตะร่างกาลาร์กับจิกุซากุมะร่างกาลาร์ไว้แล้ว พวกเขาจะสวมหมวกเทศกาลอยู่ด้วย
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstar_3_3
 TEXT: ในระหว่างที่เตรียมการอยู่นี่ เธอลองไปคิดดูแล้วกันว่าจะให้ใครขึ้นโชว์พร้อมกับพิคาชู หวังว่าการแสดงจะออกมาในแบบที่เธอวาดฝันไว้นะ!
@@ -98292,13 +98298,13 @@ RESOURCE ID: quest_gofest_2021_dialogue_rockstarponyta_5_2
 TEXT: แต่ก่อนอื่นเราต้องหาสมาชิกตัวสุดท้ายที่จะมาขึ้นโชว์พร้อมกับพิคาชูและกาลาร์โพนีตะ!
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstarzigzagoon_4_0
-TEXT: กาลาร์จิกุซากุมะสินะ! เดี๋ยวฉันจะแจ้งพวกหัวหน้าทีมให้
+TEXT: จิกุซากุมะร่างกาลาร์สินะ! เดี๋ยวฉันจะแจ้งพวกหัวหน้าทีมให้
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstarzigzagoon_4_1
-TEXT: รู้ไหมว่ากาลาร์จิกุซากุมะนั้นมักจะอยู่ไม่สุข? ความแอคทีฟของมันเหมาะกับบรรยากาศร็อก ๆ มากเลย!
+TEXT: รู้ไหมว่าจิกุซากุมะร่างกาลาร์นั้นมักจะอยู่ไม่สุข? ความแอคทีฟของมันเหมาะกับบรรยากาศร็อก ๆ มากเลย!
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstarzigzagoon_4_2
-TEXT: อดใจรอดูการแสดงของพิคาชูกับกาลาร์จิกุซากุมะไม่ไหวแล้ว!
+TEXT: อดใจรอดูการแสดงของพิคาชูกับจิกุซากุมะร่างกาลาร์ไม่ไหวแล้ว!
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstarzigzagoon_5_0
 TEXT: สปาร์กเป็นคนรับผิดชอบการออกแบบการแสดง เพราะงั้นวางใจได้เลย
@@ -98307,7 +98313,7 @@ RESOURCE ID: quest_gofest_2021_dialogue_rockstarzigzagoon_5_1
 TEXT: เมื่อพวกกาลาร์จิกุซากุมะเตรียมตัวเสร็จแล้ว ถ่ายภาพที่ระลึกกันไหม? ถ้าพวกมันสามารถนั่งนิ่ง ๆ ได้ละก็นะ!
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstarzigzagoon_5_2
-TEXT: แต่ก่อนอื่นเราต้องหาสมาชิกตัวสุดท้ายที่จะมาขึ้นโชว์พร้อมกับพิคาชูและกาลาร์จิกุซากุมะ!
+TEXT: แต่ก่อนอื่นเราต้องหาสมาชิกตัวสุดท้ายที่จะมาขึ้นโชว์พร้อมกับพิคาชูและจิกุซากุมะร่างกาลาร์!
 
 RESOURCE ID: quest_gofest_2021_dialogue_rockstarzigzagoon_5_3
 TEXT: ตอนออดิชัน ฟลายกอนกับเซอไนท์ค่อนข้างโดดเด่นเลย เธอชอบฝั่งไหนล่ะ?
@@ -114398,7 +114404,7 @@ RESOURCE ID: quest_title_yokosuka
 TEXT: Pokémon GO ซาฟารีโซน ที่ YOKOSUKA
 
 RESOURCE ID: quest_title_zigzagoon
-TEXT: งานวิจัย: จิกุซากุมะร่างกาลาร์
+TEXT: งานวิจัย: จิกุซากุมะ (ร่างกาลาร์)
 
 RESOURCE ID: quest_title_zorua
 TEXT: เส้นทางแห่งเล่ห์กล
@@ -118163,16 +118169,16 @@ RESOURCE ID: quest_title_yamask_tr_22_1
 TEXT: งานวิจัยแบบจำกัดเวลาของเดซึมาซึ (2/2)
 
 RESOURCE ID: quest_title_zigzagoon_0
-TEXT: งานวิจัย: จิกุซากุมะร่างกาลาร์ (1/4)
+TEXT: งานวิจัย: จิกุซากุมะ (ร่างกาลาร์) (1/4)
 
 RESOURCE ID: quest_title_zigzagoon_1
-TEXT: งานวิจัย: จิกุซากุมะร่างกาลาร์ (2/4)
+TEXT: งานวิจัย: จิกุซากุมะ (ร่างกาลาร์) (2/4)
 
 RESOURCE ID: quest_title_zigzagoon_2
-TEXT: งานวิจัย: จิกุซากุมะร่างกาลาร์ (3/4)
+TEXT: งานวิจัย: จิกุซากุมะ (ร่างกาลาร์) (3/4)
 
 RESOURCE ID: quest_title_zigzagoon_3
-TEXT: งานวิจัย: จิกุซากุมะร่างกาลาร์ (4/4)
+TEXT: งานวิจัย: จิกุซากุมะ (ร่างกาลาร์) (4/4)
 
 RESOURCE ID: quest_title_zorua_0
 TEXT: เส้นทางแห่งเล่ห์กล (1/3)
@@ -119005,13 +119011,13 @@ RESOURCE ID: quest_xp_plural
 TEXT: รับ {0} XP
 
 RESOURCE ID: quest_zigzagoon_catch_b
-TEXT: จับกาลาร์จิกุซากุมะ {0} ตัว
+TEXT: จับจิกุซากุมะ (ร่างกาลาร์) {0} ตัว
 
 RESOURCE ID: quest_zigzagoon_evolve_b
-TEXT: วิวัฒนาการกาลาร์จิกุซากุมะ {0} ตัว
+TEXT: วิวัฒนาการจิกุซากุมะ (ร่างกาลาร์) {0} ตัว
 
 RESOURCE ID: quest_zigzagoon_snapshot_b
-TEXT: ถ่ายภาพจิกุซากุมะร่างกาลาร์ {0} ภาพ
+TEXT: ถ่ายภาพจิกุซากุมะ (ร่างกาลาร์) {0} ภาพ
 
 RESOURCE ID: quest_zorua_catch_b
 TEXT: จับโซรัว {0} ตัว
@@ -121843,13 +121849,13 @@ RESOURCE ID: raid_stardust_1.5x
 TEXT: 1.5× สตาร์ดัสต์จากตีบอส
 
 RESOURCE ID: raid_stardust_double
-TEXT: สตาร์ดัสต์จากตีบอสเพิ่มขึ้น 2 เท่า
+TEXT: 2× สตาร์ดัสต์จากตีบอส
 
 RESOURCE ID: raid_stardust_xp_double
-TEXT: สตาร์ดัสต์จากตีบอสและ XP เพิ่มขึ้น 2 เท่า
+TEXT: 2× สตาร์ดัสต์และ XP จากตีบอส
 
 RESOURCE ID: raid_stardust_xp_triple
-TEXT: สตาร์ดัสต์และ XP จากตีบอสเพิ่มขึ้น 3 เท่า
+TEXT: 3× สตาร์ดัสต์และ XP จากตีบอส
 
 RESOURCE ID: raid_stun_mode_key
 TEXT: โปเกมอนของคุณหมดสติแล้ว!
@@ -124104,7 +124110,7 @@ RESOURCE ID: raid_win_plus5000_bonus
 TEXT: +5,000 XP เมื่อตีบอสเสร็จสิ้น
 
 RESOURCE ID: raid_xp_double
-TEXT: XP ตีบอสเพิ่มขึ้น 2 เท่า
+TEXT: 2× XP ตีบอส
 
 RESOURCE ID: raid_xp_increase
 TEXT: เพิ่ม XP จากตีบอส
@@ -124116,7 +124122,7 @@ RESOURCE ID: raid_xp_2x_ultrabeast
 TEXT: 2× XP ตีบอสอัลตร้าบีสต์
 
 RESOURCE ID: raid_xp_25_fivestar
-TEXT: XP จากตีบอสห้าดาว 1.25 เท่า
+TEXT: 1.25× XP จากตีบอสห้าดาว
 
 RESOURCE ID: raid_xp_25_onethreestar
 TEXT: 1.25× XP ที่ได้รับจากตีบอสหนึ่งดาวและสามดาว
@@ -126324,7 +126330,7 @@ RESOURCE ID: rocket_celebration_event_name
 TEXT: การเฉลิมฉลองของแก๊งโกร็อกเกต
 
 RESOURCE ID: rocket_component_double
-TEXT: ได้รับชิ้นส่วนลึกลับจากลูกสมุนแก๊งโกร็อกเกตเพิ่มขึ้น 2 เท่า
+TEXT: 2× ชิ้นส่วนลึกลับจากลูกสมุนแก๊งโกร็อกเกต
 
 RESOURCE ID: rocket_event_name
 TEXT: อีเวนต์แก๊งโกร็อกเกต
@@ -126349,7 +126355,7 @@ RESOURCE ID: rocket_raid_increase
 TEXT: ตีบอสชาโดว์จะปรากฏบ่อยขึ้น
 
 RESOURCE ID: rocket_stardust_double
-TEXT: สตาร์ดัสต์จากการแบตเทิลกับแก๊งโกร็อกเกตเพิ่มขึ้น 2 เท่า
+TEXT: 2× สตาร์ดัสต์จากการแบตเทิลกับแก๊งโกร็อกเกต
 
 RESOURCE ID: rocket_takeover_event_name
 TEXT: แก๊งโกร็อกเกตเข้ายึดครอง
@@ -135500,7 +135506,7 @@ RESOURCE ID: spawn_wooper
 TEXT: อูปาปรากฏตัวมากขึ้นในธรรมชาติ
 
 RESOURCE ID: spawn_zigzagoon
-TEXT: จิกุซากุมะร่างกาลาร์ปรากฏตัวมากขึ้นในธรรมชาติ
+TEXT: จิกุซากุมะ (ร่างกาลาร์)ปรากฏตัวมากขึ้นในธรรมชาติ
 
 RESOURCE ID: spawn_zorua
 TEXT: โซรัวปรากฏตัวออกมามากขึ้น!
@@ -138761,7 +138767,7 @@ RESOURCE ID: standard_raid_box_title
 TEXT: กล่องตีบอสมาตรฐาน
 
 RESOURCE ID: star_piece_duration_double
-TEXT: สตาร์พีซใช้ได้นานขึ้น 2 เท่า
+TEXT: 2× ระยะเวลาสะเก็ดดาว
 
 RESOURCE ID: stardust_blast_event_name
 TEXT: อีเวนต์สตาร์ดัสต์
@@ -141150,6 +141156,57 @@ TEXT: งานวิจัยแบบจำกัดเวลาท้อง�
 
 RESOURCE ID: summer_solstice_event_name
 TEXT: ครีษมายัน
+
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: งานวิจัยแบบจำกัดเวลาซัมเมอร์สแปลช (2/4): ระลอก 1
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: งานวิจัยแบบจำกัดเวลาซัมเมอร์สแปลช: ผจญภัยไต่ลำธาร
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: งานวิจัยแบบจำกัดเวลาซัมเมอร์สแปลช (1/4): มาริล
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: งานวิจัยแบบจำกัดเวลาซัมเมอร์สแปลช (1/4): โคดัก
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: งานวิจัยแบบจำกัดเวลาซัมเมอร์สแปลช (3/4): ระลอก 2
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: งานวิจัยแบบจำกัดเวลาซัมเมอร์สแปลช (4/4): ระลอก 3
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: ซัมเมอร์สแปลช
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: สนุกกับการสำรวจเสาโปเกสต็อปและยิมซัมเมอร์สแปลชด้วยงานวิจัยแบบจำกัดเวลาธีมอีเวนต์
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: ทำงานวิจัยแบบจำกัดเวลาให้เสร็จสิ้นเพื่อปลดล็อกซัมเมอร์สแปลชขั้นต่อไป
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: เพิ่มโอกาสเผชิญหน้ากับโปเกมอนสีแตกต่างจากงานวิจัยแบบจำกัดเวลาธีมอีเวนต์
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: เลือกมาริล
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: เลือกโคดัก
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: สำรวจเสร็จสิ้นแบบชื่นฉ่ำ!
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: เลือกมาริลเพื่อเผชิญหน้ากับมาริลเมื่อทำงานวิจัยแบบจำกัดเวลานี้เสร็จสิ้น
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: เลือกโคดักเพื่อเผชิญหน้ากับโคดักเมื่อทำงานวิจัยแบบจำกัดเวลานี้เสร็จสิ้น
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: หมุนเสาโปเกสต็อปหรือยิมซัมเมอร์สแปลช {0} ครั้ง
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: หมุนเสาโปเกสต็อปหรือยิมซัมเมอร์สแปลช
 
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: งานวิจัยนภาไพศาล
@@ -143690,7 +143747,7 @@ RESOURCE ID: ticket_wooper
 TEXT: สามารถซื้อตั๋วสำหรับเนื้อเรื่องงานวิจัยพิเศษได้ที่ร้านค้า
 
 RESOURCE ID: ticket_zigzagoon
-TEXT: สามารถซื้อตั๋วสำหรับเนื้อเรื่องงานวิจัยพิเศษ "งานวิจัย: จิกุซากุมะร่างกาลาร์" ได้ที่ร้านค้า
+TEXT: สามารถซื้อตั๋วสำหรับเนื้อเรื่องงานวิจัยพิเศษ "งานวิจัย: จิกุซากุมะ (ร่างกาลาร์)" ได้ที่ร้านค้า
 
 RESOURCE ID: ticket_active_location_reminder
 TEXT: ตั๋วของคุณกำลังมีผลอยู่!
@@ -148355,7 +148412,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: งานวิจัยแบบจำกัดเวลาคริสต์มาส
+TEXT: งานวิจัยแบบจำกัดเวลาของขวัญวันหยุด
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: ฮอลิเดย์เมจิก
@@ -149074,10 +149131,10 @@ RESOURCE ID: transfer_pokemon
 TEXT: ส่งโปเกมอน
 
 RESOURCE ID: transfer_candy_double
-TEXT: ลูกอมจากการถ่ายโอนเพิ่มขึ้น 2 เท่า
+TEXT: 2× ลูกอมจากการถ่ายโอน
 
 RESOURCE ID: transfer_candy_triple
-TEXT: ลูกอมจากการถ่ายโอนเพิ่มขึ้น 3 เท่า
+TEXT: 3× ลูกอมจากการถ่ายโอน
 
 RESOURCE ID: transfer_candy_double_party
 TEXT:  2× ลูกอมจากการถ่ายโอนระหว่างเล่นแบบปาร์ตี้
@@ -149089,7 +149146,7 @@ RESOURCE ID: transfer_candy_xl_chance_double
 TEXT: 2× โอกาสได้รับลูกอม XL จากการถ่ายโอนโปเกมอน
 
 RESOURCE ID: transfer_candy_xl_chance_quadruple
-TEXT: โอกาสได้รับลูกอม XL จากการถ่ายโอนโปเกมอน x4
+TEXT: 4× โอกาสได้รับลูกอม XL จากการถ่ายโอนโปเกมอน
 
 RESOURCE ID: transfer_candy_xl_chance_triple
 TEXT: 3× โอกาสได้รับลูกอม XL จากการถ่ายโอนโปเกมอน

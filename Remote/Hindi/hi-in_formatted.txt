@@ -22676,6 +22676,12 @@ TEXT: रीजन बॉक्स
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: सिल्क बॉक्स
 
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: समर स्प्लैश बॉक्स
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: समर स्प्लैश डीलक्स बॉक्स
+
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: खपच्ची बॉक्स
 
@@ -51309,16 +51315,16 @@ RESOURCE ID: instinct_reward
 TEXT: इंस्टिंक्ट ग्लोबल चैलेंज रिवॉर्ड
 
 RESOURCE ID: inteleon_gmax_2026_event_title
-TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल दविस
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल डे
 
 RESOURCE ID: inteleon_gmax_2026_premium_title
-TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल दविस टकिट बोनस
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल डे टकिट बोनस
 
 RESOURCE ID: inteleon_gmax_2026_research_title
 TEXT: जायगैंटामैक्स इंटेलयिन प्रीमयिम सीमति समय वाली रसिर्च
 
 RESOURCE ID: inteleon_gmax_2026_ticket_title
-TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल दविस टकिट
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल डे टकिट
 
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">वेबसाइट</a> पर जाएँ।
@@ -61040,10 +61046,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for hi-IN
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for hi-IN
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -82466,7 +82472,7 @@ TEXT: अब शॉप में गफ़्टि करने के और �
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: अब आप शॉप से और भी प्रकार के गफ़्टि भेज और पा सकते हैं!
 
-क्या आप इसे चालू करना चाहते हैं? आप जब चाहें, सेटिंग में जाकर इसे बदल सकते हैं।
+अपने दोस्तों को आपके लिए इन-गेम शॉप से गफ़्टि लेकर भेजने की अनुमति दें? आप इसे सेटिंग में कभी भी बदल सकते हैं।
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: GO पास
@@ -125979,6 +125985,57 @@ TEXT: Pokémon GO - समर क्वेस्ट लोकल सीमति
 RESOURCE ID: summer_solstice_event_name
 TEXT: समर इवेंट
 
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: समर स्प्लैश सीमति समय वाली रसिर्च (2/4) - फ़र्स्ट स्प्लैश
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: समर स्प्लैश सीमति समय वाली रसिर्च - एक साथ एक्सप्लोर
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: समर स्प्लैश सीमति समय वाली रसिर्च (1/4) - मैरलि
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: समर स्प्लैश सीमति समय वाली रसिर्च (1/4) - साईडक
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: समर स्प्लैश सीमति समय वाली रसिर्च (3/4) - सेकंड स्प्लैश
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: समर स्प्लैश सीमति समय वाली रसिर्च (4/4) - थर्ड स्प्लैश
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: समर स्प्लैश
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: इवेंट-थीम की सीमति समय वाली रसिर्च से समर स्प्लैश पोकेस्टॉप और जमि एक्सप्लोर करें।
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: समर स्प्लैश के अगले भाग को अनलॉक करने के लिए, हर सीमति समय वाली रसिर्च को पूरा करें।
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: इवेंट-थीम की सीमति समय वाली रसिर्च से शाइनी पोकेमॉन से मुलाकात होने की अधकि संभावना
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: मैरलि को चुने
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: साईडक को चुनें
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: रसिर्च पूरी हुई - साथ बने रहने के लिए धन्यवाद!
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: इस सीमति समय वाली रसिर्च को पूरा कर मैरलि से मुलाकातें पाने के लिए, मैरलि को चुने।
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: इस सीमति समय वाली रसिर्च को पूरा कर साईडक से मुलाकातें पाने के लिए, साईडक को चुने।
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: समर स्प्लैश के {0} पोकेस्टॉप या जमि स्पनि करें
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: समर स्प्लैश के कसिी पोकेस्टॉप या जमि को स्पनि करें
+
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: आसमानी रिसर्च डे
 
@@ -132512,7 +132569,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: छूटयिों का गफ़्टि सीमति समय वाली रसिर्च
+TEXT: क्रसिमस सीमति समय वाली रसिर्च
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: हॉलिडे मौजिक

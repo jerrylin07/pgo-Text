@@ -21727,7 +21727,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: 파트너 포켓몬과 모험
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can’t eat another Berry right now.
+TEXT: 지금은 배불러서 나무열매를 먹을 수 없습니다
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: 간식 주는 걸 관두겠습니까?
@@ -22622,6 +22622,12 @@ TEXT: 에리어 박스
 
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: 실크 박스
+
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: 서머 스플래시 박스
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: 서머 스플래시 디럭스 박스
 
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: 라탄 박스
@@ -63161,10 +63167,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for ko-KR
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for ko-KR
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: 유성군
@@ -128246,6 +128252,57 @@ TEXT: Pokémon GO: 서머 퀘스트 로컬 시간제한 리서치(2/2)
 RESOURCE ID: summer_solstice_event_name
 TEXT: 여름 이벤트
 
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: 서머 스플래시 시간제한 리서치(2/4): 퍼스트 웨이브
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: 서머 스플래시 시간제한 리서치: 계곡 등반
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: 서머 스플래시 시간제한 리서치(1/4): 마릴
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: 서머 스플래시 시간제한 리서치(1/4): 고라파덕
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: 서머 스플래시 시간제한 리서치(3/4): 세컨드 웨이브
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: 서머 스플래시 시간제한 리서치(4/4): 서드 웨이브
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: 서머 스플래시
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: 이벤트 테마 시간제한 리서치로 서머 스플래시의 포켓스톱과 체육관 탐색을 즐길 수 있다
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: 시간제한 리서치를 완료하면 서머 스플래시를 단계적으로 잠금해제
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: 이벤트 테마 시간제한 리서치에서 색이 다른 포켓몬과 만날 확률 증가 
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: 마릴
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: 고라파덕
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: 유려한 조사완료!
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: 마릴을 선택하면 이 시간제한 리서치 완료로 마릴과 만날 수 있습니다.
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: 고라파덕을 선택하면 이 시간제한 리서치 완료로 고라파덕과 만날 수 있습니다.
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: 서머 스플래시 포켓스톱 또는 체육관을 {0}개 돌린다
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: 서머 스플래시 포켓스톱 또는 체육관을 돌린다
+
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: 천공 리서치데이
 
@@ -134774,7 +134831,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: Global Unlock: Ghost in the Machine (1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: 홀리데이 기프트 시간제한 리서치
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: 홀리데이 매직

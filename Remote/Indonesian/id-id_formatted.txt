@@ -22701,6 +22701,12 @@ TEXT: Kotak Regional
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: Kotak Sutra
 
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: Kotak Gebyuran Musim Panas
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: Kotak Luks Gebyuran Musim Panas
+
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: Kotak Anyaman
 
@@ -61111,10 +61117,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for id-ID
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for id-ID
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR
@@ -82582,7 +82588,7 @@ TEXT: Memperkenalkan Lebih Banyak Pilihan Hadiah di Toko
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: Kini kamu bisa mengirim dan menerima lebih banyak jenis hadiah melalui toko!
 
-Apa kamu ingin mengaktifkan fitur ini? Kamu bisa mengubahnya kapan saja di Pengaturan.
+Izinkan teman untuk mengirimkan hadiah yang dibeli di toko dalam game kepadamu? Kamu bisa mengubahnya kapan saja di Pengaturan.
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: Tiket GO
@@ -126104,6 +126110,57 @@ TEXT: Penelitian Berwaktu Pokémon GO: Pencarian Musim Panas Lokal (2/2)
 
 RESOURCE ID: summer_solstice_event_name
 TEXT: Solstis Musim Panas
+
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: Penelitian Berwaktu Gebyuran Musim Panas (2/4): Gebyuran Pertama
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: Penelitian Berwaktu Gebyuran Musim Panas: Jelajahi Bersama
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: Penelitian Berwaktu Gebyuran Musim Panas (1/4): Marill
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: Penelitian Berwaktu Gebyuran Musim Panas (1/4): Psyduck
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: Penelitian Berwaktu Gebyuran Musim Panas (3/4): Gebyuran Kedua
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: Penelitian Berwaktu Gebyuran Musim Panas (4/4): Gebyuran Ketiga
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: Gebyuran Musim Panas
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: Jelajahi PokéStop dan Gym Gebyuran Musim Panas dengan Penelitian Berwaktu bertema event
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: Selesaikan setiap Penelitian Berwaktu untuk membuka tahap selanjutnya dari Gebyuran Musim Panas
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: Peningkatan peluang bertemu dengan Pokémon Bersinar dari Penelitian Berwaktu bertema event
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: Pilih Marill
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: Pilih Psyduck
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: Terima kasih sudah mengikuti gebyuran keseruan ini!
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: Pilih Marill untuk mendapatkan pertemuan dengan Marill setelah menyelesaikan Penelitian Berwaktu ini.
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: Pilih Psyduck untuk mendapatkan pertemuan dengan Psyduck setelah menyelesaikan Penelitian Berwaktu ini.
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: Putar {0} PokéStop atau Gym Gebyuran Musim Panas
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: Putar PokéStop atau Gym Gebyuran Musim Panas
 
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: Hari Penelitian Selestial

@@ -22834,6 +22834,12 @@ TEXT: Региональная коробка
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: Шёлковая коробка
 
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: Коробка Летний Всплеск
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: Делюкс-Коробка Летний Всплеск
+
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: Плетёная коробка
 
@@ -36230,7 +36236,7 @@ RESOURCE ID: f_avatar_poses_bundle_pose_10
 TEXT: С Поке-Боллом в руке
 
 RESOURCE ID: f_avatar_poses_bundle_pose_11
-TEXT: Силовая поза
+TEXT: Поза Силы
 
 RESOURCE ID: f_avatar_poses_bundle_pose_12
 TEXT: Наготове
@@ -61271,7 +61277,7 @@ RESOURCE ID: m_naganadel pants
 TEXT: Штаны Наганадел
 
 RESOURCE ID: m_avatar_poses_bundle_pose_01
-TEXT: Силовая поза
+TEXT: Поза Силы
 
 RESOURCE ID: m_avatar_poses_bundle_pose_02
 TEXT: Наготове
@@ -63576,10 +63582,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for ru-RU
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for ru-RU
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -85045,7 +85051,7 @@ TEXT: Представляем Больше Опций для Подарков �
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: Теперь ты можешь отправлять и получать больше разных подарков в магазине!
 
-Хочешь попробовать? Ты можешь изменить это в Настройках в любой момент.
+Разрешить друзьям отправлять тебе подарки, купленные в магазине? Ты можешь изменить это в Настройках в любой момент.
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: Пропуск GO
@@ -128713,6 +128719,57 @@ TEXT: Местный Квест на Время Pokémon GO: Летнее При
 
 RESOURCE ID: summer_solstice_event_name
 TEXT: Летнее солнцестояние
+
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: Квест на Время Летний Всплеск (2/4): Первый Всплеск
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: Квест на Время Летний Всплеск: Исследуем Вместе
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: Квест на Время Летний Всплеск (1/4): Мэрилл
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: Квест на Время Летний Всплеск (1/4): Псайдак
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: Квест на Время Летний Всплеск (3/4): Второй Всплеск
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: Квест на Время Летний Всплеск (4/4): Третий Всплеск
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: Летний Всплеск
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: Исследуй Покестопы и Гимы Летний Всплеск с тематическим Квестом на Время
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: Заверши каждый Квест на Время, чтобы получить доступ к следующей части события Летний Всплеск
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: Больше шансов встретить Сияющих Покемонов в тематическом Квесте на Время
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: Выбери Мэрилла
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: Выбери Псайдака
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: Спасибо за всплеск активности!
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: Выбери Мэрилла, чтобы заработать встречи с Мэриллом после завершения этого Квеста на Время.
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: Выбери Псайдака, чтобы заработать встречи с Псайдаком после завершения этого Квеста на Время.
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: Покрути Покестопы или Гимы Летний Всплеск ×{0}
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: Покрути Покестоп или Гим Летний Всплеск
 
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: День Исследований Небесные Тела

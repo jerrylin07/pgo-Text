@@ -22826,6 +22826,12 @@ TEXT: Bölgesel Kutu
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: İpek Kutu
 
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: Yaza Cuppadak Dalış Kutusu
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: Lüks Yaza Cuppadak Dalış Kutusu
+
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: Hasır Kutu
 
@@ -61263,10 +61269,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for tr-TR
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for tr-TR
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -82668,7 +82674,7 @@ TEXT: Mağazada Yepyeni Hediye Gönderme Seçenekleri
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: Artık mağaza üzerinden daha farklı türlerde hediye gönderip alabileceksiniz!
 
-Denemek ister misiniz? Bu özelliği dilediğiniz zaman Ayarlar bölümünden kapatıp açabilirsiniz.
+Arkadaşlarınızın oyun içi mağazadan aldıkları hediyeleri size göndermelerine izin vermek ister misiniz? Bu özelliği dilediğiniz zaman Ayarlar bölümünden kapatıp açabilirsiniz.
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: GO Bileti
@@ -126195,6 +126201,57 @@ TEXT: Pokémon GO: Yaz Macerası Yerel Süreli Araştırması (2/2)
 
 RESOURCE ID: summer_solstice_event_name
 TEXT: Yaz Gün Dönümü
+
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: Yaza Cuppadak Dalış Süreli Araştırması (2/4): Birinci Dalış
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: Yaza Cuppadak Dalış Süreli Araştırması: Birlikte Keşfe Çıkalım
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: Yaza Cuppadak Dalış Süreli Araştırması (1/4): Marill
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: Yaza Cuppadak Dalış Süreli Araştırması (1/4): Psyduck
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: Yaza Cuppadak Dalış Süreli Araştırması (3/4): İkinci Dalış
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: Yaza Cuppadak Dalış Süreli Araştırması (4/4): Üçüncü Dalış
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: Yaza Cuppadak Dalış
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: Etkinlik temalı süreli araştırmalar içeren Yaza Cuppadak Dalış PokéDurağı ve spor salonlarını keşfedin
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: Her bir süreli araştırmayı tamamlayarak Yaza Cuppadak Dalış’ın bir sonraki bölümünün kilidini açın
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: Etkinlik temalı süreli araştırmalarda Parlak Pokémon’larla karşılaşma şansında artış
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: Marill’i seçin
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: Psyduck’ı seçin
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: Yaza cuppadak daldığınız için teşekkürler!
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: Bu süreli araştırmayı tamamlayarak Marill ile karşılaşmalar kazanmak için Marill’i seçin.
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: Bu süreli araştırmayı tamamlayarak Psyduck ile karşılaşmalar kazanmak için Psyduck’ı seçin.
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: {0} Yaza Cuppadak Dalış PokéDurağı veya spor salonu döndürün
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: Bir Yaza Cuppadak Dalış PokéDurağı veya spor salonu döndürün
 
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: Gök Kubbe Araştırma Günü

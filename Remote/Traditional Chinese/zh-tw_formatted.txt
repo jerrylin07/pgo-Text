@@ -22040,7 +22040,7 @@ RESOURCE ID: buddy_feature_name
 TEXT: 和夥伴一起冒險
 
 RESOURCE ID: buddy_feed_berry_no_effect
-TEXT: Your buddy can’t eat another Berry right now.
+TEXT: 飽得吃不下樹果了
 
 RESOURCE ID: buddy_feed_stop_title
 TEXT: 確定不餵夥伴吃點心了嗎？
@@ -22936,6 +22936,12 @@ TEXT: 地區禮盒
 
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: 絲質禮盒
+
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: 飛濺一夏禮盒
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: 飛濺一夏豪華版禮盒
 
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: 藤編禮盒
@@ -63642,10 +63648,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for zh-TW
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for zh-TW
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星雨
@@ -85223,7 +85229,7 @@ TEXT: 可贈送給朋友的道具已增加
 RESOURCE ID: premium_gift_ftue_desc
 TEXT: 商店裡可買來送給朋友的贈禮種類增加了！
 
-要開啟設定嗎？之後隨時可以變更設定。
+要接收朋友在遊戲內商店購買的贈禮嗎？之後隨時可以變更設定。
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: GO Pass
@@ -128979,6 +128985,57 @@ TEXT: Pokémon GO：夏日任務當地限時調查(2/2)
 RESOURCE ID: summer_solstice_event_name
 TEXT: 夏至
 
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: 飛濺一夏限時調查(2/4)：第一浪
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: 飛濺一夏限時調查：溯溪
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: 飛濺一夏限時調查(1/4)：瑪力露
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: 飛濺一夏限時調查(1/4)：可達鴨
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: 飛濺一夏限時調查(3/4)：第二浪
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: 飛濺一夏限時調查(4/4)：第三浪
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: 飛濺一夏
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: 可透過活動主題限時調查來享受探索飛濺一夏的寶可補給站或道館的樂趣
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: 完成限時調查以依序解鎖飛濺一夏
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: 在活動主題限時調查容易遇見異色寶可夢
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: 瑪力露
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: 可達鴨
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: 行雲流水地完成了調查！
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: 如果選擇瑪力露，你將能透過完成這個限時調查來遇見瑪力露。
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: 如果選擇可達鴨，你將能透過完成這個限時調查來遇見可達鴨。
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: 旋轉{0}個飛濺一夏的寶可補給站或道館轉盤
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: 旋轉飛濺一夏的寶可補給站或道館轉盤
+
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: 天空調查日
 
@@ -135690,7 +135747,7 @@ RESOURCE ID: tr_rotom_mystery_quest_global_00
 TEXT: 全球解鎖：不可思議的存在(1/1)
 
 RESOURCE ID: tr_s25_holiday_gift_title
-TEXT: Holiday Gift Timed Research
+TEXT: 佳節限時調查
 
 RESOURCE ID: tr_sg2025_suntec_title
 TEXT: 假日魔法
