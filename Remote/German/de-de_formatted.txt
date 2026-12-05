@@ -23312,6 +23312,12 @@ TEXT: Regional-Box
 RESOURCE ID: bundle.silk.box.1_title
 TEXT: Seiden-Box
 
+RESOURCE ID: bundle.summer.splash.box.1_title
+TEXT: Sommerplatscher-Box
+
+RESOURCE ID: bundle.summer.splash.box.2_title
+TEXT: Sommerplatscher-Deluxe-Box
+
 RESOURCE ID: bundle.wicker.box.1_title
 TEXT: Korb-Box
 
@@ -64069,10 +64075,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-02T00:15:12.561174+00:00 for de-DE
-at SHA ff685833e4f5
-Pipeline 4152896, job 61262196
-Patch from: 0.441.0-SHA-01f4bb65-RC2, 0.439.1-SHA-a9d892ba-RC1
+TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for de-DE
+at SHA 587f2b6fc56
+Pipeline 4168546, job 61482827
+Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -85549,9 +85555,9 @@ RESOURCE ID: premium_gift_ftue_title
 TEXT: Neue Geschenkoptionen im Shop
 
 RESOURCE ID: premium_gift_ftue_desc
-TEXT: Du kannst jetzt weitere Arten von Geschenken über den Shop erhalten und verschicken!
+TEXT: Du kannst jetzt mehr Arten von Geschenken über den Shop erhalten und verschicken!
 
-Möchtest du diese Funktion aktivieren? Du kannst dies jederzeit in den Einstellungen anpassen.
+Sollen deine Freunde dir gekaufte Geschenke aus dem In-Game-Shop schicken dürfen? Pass deine Einstellungen jederzeit an.
 
 RESOURCE ID: premium_gift_notification_event_pass_title
 TEXT: GO-Pass
@@ -129229,6 +129235,57 @@ TEXT: Pokémon GO: Summer Quest – Lokale Befristete Forschung (2/2)
 
 RESOURCE ID: summer_solstice_event_name
 TEXT: Sommersonnenwende
+
+RESOURCE ID: summer_splash_2026_first_title
+TEXT: Sommerplatscher Befristete Forschung (2/4): Erster Platscher
+
+RESOURCE ID: summer_splash_2026_live_event_title
+TEXT: Sommerplatscher Befristete Forschung: Gemeinsames Erkunden
+
+RESOURCE ID: summer_splash_2026_marill_title
+TEXT: Sommerplatscher Befristete Forschung (1/4): Marill
+
+RESOURCE ID: summer_splash_2026_psyduck_title
+TEXT: Sommerplatscher Befristete Forschung (1/4): Enton
+
+RESOURCE ID: summer_splash_2026_second_title
+TEXT: Sommerplatscher Befristete Forschung (3/4): Zweiter Platscher
+
+RESOURCE ID: summer_splash_2026_third_title
+TEXT: Sommerplatscher Befristete Forschung (4/4): Dritter Platscher
+
+RESOURCE ID: summer_splash_2026_title
+TEXT: Sommerplatscher
+
+RESOURCE ID: summer_splash_2026_bonus_campaign_research
+TEXT: Erkunde Sommerplatscher-PokéStops und Arenen mit eventspezifischen Befristeten Forschungen
+
+RESOURCE ID: summer_splash_2026_bonus_research_series
+TEXT: Schließe jede Befristete Forschung ab, um den nächsten Teil von Sommerplatscher freizuschalten
+
+RESOURCE ID: summer_splash_2026_bonus_shiny_research
+TEXT: Erhöhte Chance, Schillernden Pokémon aus eventspezifischen Befristeten Forschungen zu begegnen
+
+RESOURCE ID: summer_splash_2026_choose_marill
+TEXT: Wähle Marill
+
+RESOURCE ID: summer_splash_2026_choose_psyduck
+TEXT: Wähle Enton
+
+RESOURCE ID: summer_splash_2026_complete
+TEXT: Dein Platscher hat Wellen geschlagen!
+
+RESOURCE ID: summer_splash_2026_marill_description
+TEXT: Wähle Marill, um dir Begegnungen mit Marill zu verdienen, indem du diese Befristete Forschung abschließt.
+
+RESOURCE ID: summer_splash_2026_psyduck_description
+TEXT: Wähle Enton, um dir Begegnungen mit Enton zu verdienen, indem du diese Befristete Forschung abschließt.
+
+RESOURCE ID: summer_splash_2026_spin_campaign_plural
+TEXT: Drehe {0} Sommerplatscher-PokéStops oder -Arenen.
+
+RESOURCE ID: summer_splash_2026_spin_campaign_singular
+TEXT: Drehe 1 Sommerplatscher-PokéStop oder -Arena.
 
 RESOURCE ID: sun_moon_research_day_event_name
 TEXT: Himmlischer Forschungstag
