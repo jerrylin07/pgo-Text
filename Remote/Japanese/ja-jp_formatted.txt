@@ -26086,6 +26086,33 @@ TEXT: こどもの日タイムチャレンジ(2/2)
 RESOURCE ID: chinesetraditional
 TEXT: 繁體中文
 
+RESOURCE ID: chingling_hatch_day_event_name
+TEXT: リーシャンふかの日
+
+RESOURCE ID: chingling_hatch_day_free_tr_title
+TEXT: リーシャンふかの日タイムチャレンジ
+
+RESOURCE ID: chingling_hatch_day_paid_tr_title
+TEXT: リーシャンふかの日プレミアムタイムチャレンジ
+
+RESOURCE ID: chingling_hatch_day_ticket_title
+TEXT: リーシャンふかの日プレミアムタイムチャレンジチケット
+
+RESOURCE ID: chingling_hatch_day_ticket_description
+TEXT: 現地時間2026年12月26日11:00AM～5:00PMにリーシャンふかの日プレミアムタイムチャレンジが行えるチケット。
+
+RESOURCE ID: chingling_hatch_day_ticket_details
+TEXT: このチケットは自動的に発動し12月26日にリーシャンふかの日プレミアムタイムチャレンジが行えるようになります。
+
+RESOURCE ID: chingling_hatch_day_ticket_rewards
+TEXT: <b>もらえるもの：</b>
+・スーパーふかそうち2個
+・ほしのかけら1個
+・10000XP
+・5000ほしのすな
+<b>適用ボーナス：</b>
+・タマゴがかえる距離1/4、など
+
 RESOURCE ID: choose_event_variant_failed
 TEXT: エラー：選択できませんでした。再度お試しください。
 
@@ -29207,6 +29234,21 @@ TEXT: 四万十市
 RESOURCE ID: city_manhole_493
 TEXT: いの町
 
+RESOURCE ID: city_manhole_494
+TEXT: 国頭村
+
+RESOURCE ID: city_manhole_495
+TEXT: 館林市
+
+RESOURCE ID: city_manhole_496
+TEXT: 下仁田町
+
+RESOURCE ID: city_manhole_497
+TEXT: 北大東村
+
+RESOURCE ID: city_manhole_498
+TEXT: 大宜味村
+
 RESOURCE ID: city_manhole_4(ibusuki)_d64e
 TEXT: 指宿市
 
@@ -32074,6 +32116,9 @@ TEXT: 詳細は<a href="https://pokemongolive.com/news">ウェブサイト</a>�
 
 RESOURCE ID: details_link_key_cdc_ralts25
 TEXT: 詳細は<a href="https://pokemongolive.com/news">ウェブサイト</a>でご確認ください
+
+RESOURCE ID: details_link_key_chingling_hatch_day_2026dec
+TEXT: 詳細は<a href="https://pokemongo.com/news/chingling-hatch-day-2026">ウェブサイト</a>でご確認ください
 
 RESOURCE ID: details_link_key_dmax_ho_oh
 TEXT: （詳細は<a href="https://pokemongo.com/news/ho-oh-max-battle-weekend-2026">ウェブサイト</a>でご確認ください）
@@ -60926,6 +60971,30 @@ TEXT: GOパスデラックス：熱帯楽園を購入すると以下のリワー
 ・ふしぎなアメXL
 ・その他
 
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_details_link
+TEXT: 詳細は<a href="https://pokemongo.com/news/winter-holiday-2026">ウェブサイト</a>でご確認ください
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_event_duration
+TEXT: 12月22日～28日
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_premium_banner_bottom
+TEXT: ランク15でもらえる
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_premium_banner_middle
+TEXT: ホリデーヘッドウェア
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_track_upgrade_header_description
+TEXT: 追加リワードを入手でき、ランク15で<b>ホリデーヘッドウェア</b>をアンロック！
+
+RESOURCE ID: live_ops_event_pass_2026_winter_holidays_upgrade_description
+TEXT: GOパスデラックス：ウィンターを購入すると以下のリワードがアンロックできます！
+
+・イベントテーマポケモンとの出会い
+・プレミアムバトルパス
+・1000オニゴーリのメガエナジー
+・ふしぎなアメXL
+・その他
+
 RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
 TEXT: 詳細は<a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">ウェブサイト</a>でご確認ください
 
@@ -60946,6 +61015,15 @@ TEXT: GOパスデラックス：コラボセレブレーションイベントを
 ・すごいわざマシンスペシャル
 ・ふしぎなアメXL
 ・その他
+
+RESOURCE ID: live_ops_event_pass_winter_holiday_base_track_title
+TEXT: GOパス：ウィンター
+
+RESOURCE ID: live_ops_event_pass_winter_holiday_deluxe_plus_6_ranks_title
+TEXT: GOパスデラックス：ウィンター＋6ランク
+
+RESOURCE ID: live_ops_event_pass_winter_holiday_deluxe_track_title
+TEXT: GOパスデラックス：ウィンター
 
 RESOURCE ID: lny_wishes_tr_title
 TEXT: ラッキーウィッシュ
@@ -63727,10 +63805,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-05T01:18:29.646467+00:00 for ja-JP
-at SHA 587f2b6fc56
-Pipeline 4168546, job 61482827
-Patch from: 0.441.0-SHA-60e8c54a-RC3, 0.439.0-SHA-3df493e8-RC2
+TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for ja-JP
+at SHA ef3df5b9603
+Pipeline 4179398, job 61623702
+Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星群
@@ -69328,11 +69406,50 @@ RESOURCE ID: new_quests_available_time
 TEXT: 新パスタスク入手まで：
 {0}
 
+RESOURCE ID: new_years_2027_tr_a_title
+TEXT: ケーシィ
+
+RESOURCE ID: new_years_2027_tr_b_title
+TEXT: エイパム
+
+RESOURCE ID: new_years_2027_tr_c_title
+TEXT: アシマリ
+
+RESOURCE ID: new_years_2027_tr_title
+TEXT: お正月2027
+
 RESOURCE ID: new_years_box
 TEXT: お正月ボックス
 
 RESOURCE ID: new_years_2024_tr
 TEXT: お正月2024
+
+RESOURCE ID: new_years_2027_tr_a_description
+TEXT: カーブボールを投げるとケーシィに出会える！
+
+RESOURCE ID: new_years_2027_tr_b_description
+TEXT: ポケストップを回すとエイパムに出会える！
+
+RESOURCE ID: new_years_2027_tr_branch_dialog
+TEXT: 新しい年の始まりに、目の前にある別れ道。きみならどれを選ぶかな？
+
+RESOURCE ID: new_years_2027_tr_branch_prompt
+TEXT: 新年を一緒に迎えるポケモンを選んでください
+
+RESOURCE ID: new_years_2027_tr_c_description
+TEXT: きのみを使うとアシマリに出会える！
+
+RESOURCE ID: new_years_2027_tr_title_no_pagination
+TEXT: お正月2027タイムチャレンジ
+
+RESOURCE ID: new_years_2027_tr_title_one
+TEXT: お正月2027タイムチャレンジ (1/3)
+
+RESOURCE ID: new_years_2027_tr_title_three
+TEXT: お正月2027タイムチャレンジ (3/3)
+
+RESOURCE ID: new_years_2027_tr_title_two
+TEXT: お正月2027タイムチャレンジ (2/3)
 
 RESOURCE ID: new_years_event_name
 TEXT: お正月
@@ -69498,6 +69615,9 @@ TEXT: タグの色を選択してください
 
 RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: タグ名を入力してください
+
+RESOURCE ID: no_take_me_to_settings
+TEXT: いいえ、設定でオフにします
 
 RESOURCE ID: no_usable_items_error
 TEXT: 使える道具がありません
@@ -139712,6 +139832,9 @@ TEXT: 冬真っ盛りイベント
 
 RESOURCE ID: winter_holiday_catch_timed_research
 TEXT: ウィンター：キャッチチャレンジ
+
+RESOURCE ID: winter_holiday_event_title
+TEXT: ウィンターイベント
 
 RESOURCE ID: winter_holiday_event_name
 TEXT: ウィンターイベント
