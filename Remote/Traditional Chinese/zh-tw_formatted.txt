@@ -20591,6 +20591,9 @@ TEXT: 在「走出趣！」路線可能會遇見換上服飾的卡比獸
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: 旋轉道館轉盤時最多可獲得2張免費團體戰入場券
 
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 在究極異獸團體戰獲勝時可獲得的星星沙子加倍
 
@@ -63726,10 +63729,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for zh-TW
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for zh-TW
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星雨
@@ -69512,7 +69515,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: 請輸入標籤名
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: 不，我要在設定調整為關閉
 
 RESOURCE ID: no_usable_items_error
 TEXT: 沒有可用的道具
@@ -135633,6 +135636,9 @@ TEXT: 合作夥伴特別調查 – 黃昏之旅：全家便利商店
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: 合作夥伴特別調查：
 SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: 合作夥伴特別調查 – 夢途漫漫：SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: 合作夥伴特別調查 – 嶄新的步伐：SoftBank

@@ -20683,6 +20683,9 @@ TEXT: อาจเผชิญหน้ากับคาบิกอนใน�
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: รับบัตรตีบอสฟรีสูงสุด 2 ใบด้วยการหมุนแผ่นภาพที่ยิม
 
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2× สตาร์ดัสต์จากการชนะตีบอสอัลตร้าบีสต์
 
@@ -35142,10 +35145,10 @@ RESOURCE ID: event_details_link_gowa_2026
 TEXT: เรียนรู้เพิ่มเติมเกี่ยวกับโบนัสตั๋วได้<a href="pokemongo.com/gowildarea/global">ที่นี่</a>
 
 RESOURCE ID: event_evolve_cubone
-TEXT: คาระคาระสามารถวิวัฒนาการเป็นการะการะร่างอโลลาได้
+TEXT: คาระคาระสามารถวิวัฒนาการเป็นการะการะ (ร่างอโลลา) ได้
 
 RESOURCE ID: event_evolve_exeggcute
-TEXT: ทามะทามะสามารถวิวัฒนาการเป็นอโลลา นัชชีได้
+TEXT: ทามะทามะสามารถวิวัฒนาการเป็นนัชชี (ร่างอโลลา) ได้
 
 RESOURCE ID: event_fashion_challenger_title
 TEXT: ผู้ท้าชิงสายแฟชั่น
@@ -68538,10 +68541,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for th-TH
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for th-TH
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -142247,10 +142250,14 @@ TEXT: <b>สิ่งที่จะได้รับ:</b>
 RESOURCE ID: text_rewards_key_gotour2027
 TEXT: <b>สิ่งที่จะได้รับ:</b>
 - เหรียญรางวัลเข้าร่วมอีเวนต์เวอร์ชัน Sun หรือ เวอร์ชัน Moon
-- งานวิจัยแบบจำกัดเวลาที่จะนำไปสู่การเผชิญหน้ากับโซลกาเลโอหรือลูนาอาลา
+- งานวิจัยแบบจำกัดเวลาที่จะนำไปสู่
+การเผชิญหน้ากับโซลกาเลโอหรือ
+ลูนาอาลา
 - งานวิจัยระยะยาวของเบเวนอมสีแตกต่าง
-- โอกาสเพิ่มขึ้นที่จะได้เผชิญหน้ากับโปเกมอนสีแตกต่าง
-- บัตรตีบอสฟรีสูงสุด 9 ใบโดยการหมุนแผ่นภาพที่ยิม
+- โอกาสเพิ่มขึ้นที่จะได้เผชิญหน้ากับ
+โปเกมอนสีแตกต่าง
+- บัตรตีบอสฟรีสูงสุด 9 ใบโดยการหมุน
+แผ่นภาพที่ยิม
 - 2× ระยะเวลาเครื่องหอมและอื่น ๆ
 
 RESOURCE ID: text_rewards_key_gotourhatch2024
@@ -148336,6 +148343,9 @@ TEXT: งานวิจัยพาร์ทเนอร์ - เส้นท�
 
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: งานวิจัยพาร์ทเนอร์: SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: งานวิจัยพาร์ทเนอร์ - ปลายทางในห้วงเคลิ้มฝัน: SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: งานวิจัยพาร์ทเนอร์ - ก้าวเดินครั้งใหม่: SoftBank

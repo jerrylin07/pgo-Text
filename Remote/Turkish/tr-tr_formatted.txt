@@ -20479,6 +20479,9 @@ TEXT: Kostümlü bir Snorlax bulmak için yakınlarda bir “Rotalara GİDELİM!
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Spor salonlarındaki fotoğraf disklerini döndürerek ücretsiz olarak 2 adede kadar Akın Bileti alın
 
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: Kazanılan Ultra Yaratık akınlarından 2× yıldız tozu
 
@@ -61347,10 +61350,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for tr-TR
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for tr-TR
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -132703,6 +132706,9 @@ TEXT: Partner Araştırması – Akşamüstü Keyfi: FamilyMart
 
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: Partner Araştırması: SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: Partner Araştırması – Hayallerdeki Seyahatler: SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: Partner Araştırması – Daima İleri: SoftBank

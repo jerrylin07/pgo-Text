@@ -20277,6 +20277,9 @@ TEXT: GO하자! 루트에서 의상 입은 잠만보와 만날 수도 있다!
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: 체육관의 포토디스크를 돌려 레이드패스 2장까지 입수
 
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2× 울트라비스트 레이드에 이겨서 받을 수 있는 별의모래
 
@@ -63244,10 +63247,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for ko-KR
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for ko-KR
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: 유성군
@@ -134750,6 +134753,9 @@ TEXT: 파트너 리서치- 황혼의 여정: Family Mart
 
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: 파트너 리서치: SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: 파트너 리서치 - 꿈꾸던 길: SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: 파트너 리서치 - 새로운 발걸음: SoftBank

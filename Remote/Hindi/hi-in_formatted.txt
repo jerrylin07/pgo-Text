@@ -20332,6 +20332,9 @@ TEXT: कॉस्ट्यूम पहने स्नोरलैक्स �
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: जिम की फ़ोटो डिस्क को स्पिन कर 2 रेड पास तक निशुल्क हासिल करें
 
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: अल्ट्रा बीस्ट रेड जीतने पर 2× स्टार-डस्ट
 
@@ -35486,7 +35489,7 @@ RESOURCE ID: fitness_weekly_goals_label
 TEXT: रिवॉर्ड
 
 RESOURCE ID: five_additional_candy_max_battle_bonus
-TEXT: मैक्स बैटल पूरा करने पर पाँच अतरिक्ति कैंडी XL
+TEXT: मैक्स बैटल पूरा करने पर पाँच अतरिक्ति कैंडी
 
 RESOURCE ID: five_free_raid_passes
 TEXT: जिम की फ़ोटो डिस्क स्पिन करके, बिना किसी शुल्क के पांच रेड पास तक पाएं
@@ -61124,10 +61127,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for hi-IN
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for hi-IN
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -132489,6 +132492,9 @@ TEXT: लमिटिेड पार्टनर रसिर्च – सं�
 
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: पार्टनर रसिर्च - SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: पार्टनर रसिर्च – सपनों के ठकिाने - SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: पार्टनर रसिर्च – सदा आगे - SoftBank

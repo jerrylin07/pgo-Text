@@ -18996,7 +18996,7 @@ RESOURCE ID: bonus_event_party_quests
 TEXT: Tugas Penelitian Lapangan Main Bergrup bertema event tersedia sekarang
 
 RESOURCE ID: bonus_event_safari_pikachu_snapshot_incheon
-TEXT: Sampai 5 pertemuan kejutan dengan Pikachu bertopi safari di Foto GO
+TEXT: Hingga 5 pertemuan kejutan dengan Pikachu bertopi safari di Foto GO
 
 RESOURCE ID: bonus_event_spawn_routes
 TEXT: Pokémon Event mungkin akan muncul saat menelusuri Rute
@@ -19207,7 +19207,7 @@ RESOURCE ID: bonus_go_tour_2024_basculin_routes
 TEXT: Basculin Bergaris Putih dapat muncul ketika kamu menulusuri Rute
 
 RESOURCE ID: bonus_go_tour_2024_photobomb
-TEXT: Maks. 12 Pertemuan kejutan dengan Pokémon berkostum di Foto GO 
+TEXT: Hingga 12 Pertemuan kejutan dengan Pokémon berkostum di Foto GO 
 
 RESOURCE ID: bonus_go_tour_2024_stickers
 TEXT: Stiker bertema Tur GO: Sinnoh tersedia dari Hadiah dan memutar PokéStop atau Gym
@@ -19216,7 +19216,7 @@ RESOURCE ID: bonus_go_tour_2024_unown
 TEXT: Pewangi dapat memikat Unown
 
 RESOURCE ID: bonus_go_tour_2025_photobomb
-TEXT: Maks. 12 pertemuan kejutan dengan Pikachu berkostum di Foto GO 
+TEXT: Hingga 12 pertemuan kejutan dengan Pikachu berkostum di Foto GO 
 
 RESOURCE ID: bonus_go_tour_2025_stickers
 TEXT: Stiker bertema Tur GO: Unova tersedia dari Hadiah dan memutar PokéStop atau Gym
@@ -20357,6 +20357,9 @@ TEXT: Jelajahi Rute "Ayo GO!" di dekatmu untuk menemukan Snorlax berkostum!
 
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Dapatkan hingga 2 Tiket Raid gratis dengan memutar Disk Foto di Gym
+
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: Debu Bintang ×2 dari memenangkan Raid Ultra Beast
@@ -46292,7 +46295,7 @@ RESOURCE ID: gotour_2026_event_pass_deluxe_title
 TEXT: Tiket GO Luks: Jalan menuju Kalos
 
 RESOURCE ID: gotour_2026_event_pass_title
-TEXT: Tiket GO: Jalan Menuju Kalos
+TEXT: Tur Pokémon GO: Kalos
 
 RESOURCE ID: gotour_2026_ticket_title
 TEXT: Tur Pokémon GO: Kalos  – Tiket Global
@@ -50955,7 +50958,7 @@ RESOURCE ID: id_potw_2026_bonus_0
 TEXT: Pewangi cenderung memikat Pikachu berkemeja Batik dan Pokémon bertema event
 
 RESOURCE ID: id_potw_2026_bonus_1
-TEXT: Pertemuan kejutan dengan Pikachu berkemeja Batik di Foto GO hingga 3 kali
+TEXT: Hingga 3 pertemuan kejutan dengan Pikachu berkemeja Batik di Foto GO
 
 RESOURCE ID: id_potw_2026_collection_challenge
 TEXT: Tantangan Koleksi Pola-Pola Alam Bebas
@@ -61195,10 +61198,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for id-ID
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for id-ID
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR
@@ -132601,6 +132604,9 @@ TEXT: Penelitian Partner – Jejak Senja: FamilyMart
 
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: Penelitian Partner: SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: Penelitian Partner – Destinasi Dambaan: SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: Penelitian Partner – Terus Melangkah Maju: SoftBank

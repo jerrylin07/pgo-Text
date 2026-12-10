@@ -21046,6 +21046,9 @@ TEXT: ¡Explora una Ruta de "¡Disfruta de GO!" cercana para encontrarte con un 
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Recibe hasta 2 Pases de incursión sin coste dando vueltas a fotodiscos en Gimnasios
 
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: Doble de Polvos Estelares al ganar en incursiones de Ultraentes
 
@@ -26466,10 +26469,10 @@ RESOURCE ID: chingling_hatch_day_ticket_title
 TEXT: Entrada: Investigación temporal prémium del Día de eclosiones de Chingling
 
 RESOURCE ID: chingling_hatch_day_ticket_description
-TEXT: Una entrada para acceder a la investigación temporal prémium del Día de eclosiones de Chingling y a los bonus especiales el 26 de octubre de 11:00 a 17:00 en tu hora local, estés donde estés.
+TEXT: Una entrada para acceder a la investigación temporal prémium del Día de eclosiones de Chingling y a los bonus especiales el 26 de diciembre de 11:00 a 17:00 en tu hora local, estés donde estés.
 
 RESOURCE ID: chingling_hatch_day_ticket_details
-TEXT: Esta entrada se activará automáticamente para darte acceso a la investigación temporal prémium del Día de eclosiones de Chingling y a bonus especiales el 26 de octubre, estés donde estés.
+TEXT: Esta entrada se activará automáticamente para darte acceso a la investigación temporal prémium del Día de eclosiones de Chingling y a bonus especiales el 26 de diciembre, estés donde estés.
 
 RESOURCE ID: chingling_hatch_day_ticket_rewards
 TEXT: <b>Recompensas incluidas:</b>
@@ -64236,10 +64239,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for es-ES
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for es-ES
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEORITOS
@@ -81367,7 +81370,7 @@ RESOURCE ID: pokemon_inventory_remove_favorites
 TEXT: ¿Quieres eliminar esta búsqueda de favoritos?
 
 RESOURCE ID: pokemon_inventory_see_all
-TEXT: VER TODOS {{0}}
+TEXT: VER TODOS ({0})
 
 RESOURCE ID: pokemon_inventory_select_all
 TEXT: SELECCIONAR TODO
@@ -135834,6 +135837,9 @@ TEXT: Investigación de socio de Caminos Crepusculares: FamilyMart
 
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: Investigación de socio: SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: Investigación de socio de Destinos de Ensueño: SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: Investigación de socio de Siempre Adelante: SoftBank

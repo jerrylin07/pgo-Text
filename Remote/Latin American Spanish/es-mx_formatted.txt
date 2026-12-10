@@ -20580,6 +20580,9 @@ TEXT: ¡Explora una Ruta de "¡Disfruta de GO!" cercana para encontrarte con un 
 RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Recibe hasta 2 Pases de Incursión sin costo girando fotodiscos en Gimnasios
 
+RESOURCE ID: bonus_two_free_raid_passes_paid
+TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2× Polvo Estrella por ganar en incursiones de Ultraentes
 
@@ -61352,10 +61355,10 @@ at SHA 0b3915937aff7
 Pipeline 2177475, job 26434025
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-09T01:16:03.995652+00:00 for es-MX
-at SHA ef3df5b9603
-Pipeline 4179398, job 61623702
-Patch from: 0.439.0-SHA-310604ba-RC1, 0.441.0-SHA-2a64d474-RC1, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for es-MX
+at SHA 2403d6cd8e4
+Pipeline 4186890, job 61720248
+Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEOROS
@@ -132160,6 +132163,9 @@ TEXT: Investigación de Socio de Caminos Crepusculares: FamilyMart
 
 RESOURCE ID: tr_partner_softbank_june2026
 TEXT: Investigación de Socio: SoftBank
+
+RESOURCE ID: tr_partner_softbank_dec2026_badge0254
+TEXT: Investigación de Socio de Destinos de Ensueño: SoftBank
 
 RESOURCE ID: tr_partner_softbank_june2026_badge0202
 TEXT: Investigación de Socio de Siempre Adelante: SoftBank
