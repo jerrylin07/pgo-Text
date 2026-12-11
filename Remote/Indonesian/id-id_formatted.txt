@@ -277,6 +277,9 @@ TEXT: Dapat dinonaktifkan kapan saja di menu Pengaturan Akun Scopely Explore Soc
 RESOURCE ID: abi_new_player_onboarding_opt_in_check_box
 TEXT: Izinkan Pelatih lain mengirimkan Permintaan Berteman jika terdaftar di kontak mereka.
 
+RESOURCE ID: abi_rationale_privacy_link
+TEXT: Obtén más información
+
 RESOURCE ID: ability_already_applied
 TEXT: Telah digunakan.
 
@@ -61198,10 +61201,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for id-ID
-at SHA 2403d6cd8e4
-Pipeline 4186890, job 61720248
-Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
+TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for id-ID
+at SHA 9818839000a
+Pipeline 4194053, job 61804403
+Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR

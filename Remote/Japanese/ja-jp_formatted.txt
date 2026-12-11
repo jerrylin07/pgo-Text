@@ -280,6 +280,9 @@ TEXT: Scopely Exploreソーシャルのアカウント設定でいつでもオ�
 RESOURCE ID: abi_new_player_onboarding_opt_in_check_box
 TEXT: 自分が連絡先に含まれていた場合フレンド申請を受け取る
 
+RESOURCE ID: abi_rationale_privacy_link
+TEXT: 詳細を見る
+
 RESOURCE ID: ability_already_applied
 TEXT: すでに使っています
 
@@ -20673,7 +20676,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: ジムのフォトディスクを回してレイドパス2枚まで入手
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: ジムのフォトディスクを回してレイドパス2枚まで入手
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2×　ウルトラビーストレイドに勝ってもらえるほしのすな
@@ -63808,10 +63811,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for ja-JP
-at SHA 2403d6cd8e4
-Pipeline 4186890, job 61720248
-Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
+TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for ja-JP
+at SHA 9818839000a
+Pipeline 4194053, job 61804403
+Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星群

@@ -280,6 +280,9 @@ TEXT: Bu özelliği istediğiniz zaman Scopely Explore Sosyal Hesap Ayarları me
 RESOURCE ID: abi_new_player_onboarding_opt_in_check_box
 TEXT: Kişi listelerindeysem başkalarının bana Arkadaşlık İsteği göndermesine izin ver.
 
+RESOURCE ID: abi_rationale_privacy_link
+TEXT: और जानें
+
 RESOURCE ID: ability_already_applied
 TEXT: Yetenek zaten uygulanmış.
 
@@ -61350,10 +61353,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for tr-TR
-at SHA 2403d6cd8e4
-Pipeline 4186890, job 61720248
-Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
+TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for tr-TR
+at SHA 9818839000a
+Pipeline 4194053, job 61804403
+Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -67037,7 +67040,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: Etiketin bir adı olmalı.
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: HAYIR, AYARLAR’A GİT
 
 RESOURCE ID: no_usable_items_error
 TEXT: Kullanılabilir eşya yok

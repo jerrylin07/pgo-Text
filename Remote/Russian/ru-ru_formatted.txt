@@ -280,6 +280,9 @@ TEXT: Ты можешь отключить эту функцию в любое �
 RESOURCE ID: abi_new_player_onboarding_opt_in_check_box
 TEXT: Разрешить другим игрокам отправлять мне запрос в друзья, если я в их списке контактов.
 
+RESOURCE ID: abi_rationale_privacy_link
+TEXT: Ayrıntılı Bilgi
+
 RESOURCE ID: ability_already_applied
 TEXT: Способность уже используется.
 
@@ -63663,10 +63666,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for ru-RU
-at SHA 2403d6cd8e4
-Pipeline 4186890, job 61720248
-Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
+TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for ru-RU
+at SHA 9818839000a
+Pipeline 4194053, job 61804403
+Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -69360,7 +69363,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: Tag must have a name.
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: НЕТ, ПЕРЕЙТИ К НАСТРОЙКАМ
 
 RESOURCE ID: no_usable_items_error
 TEXT: No usable items

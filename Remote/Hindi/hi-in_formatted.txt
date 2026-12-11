@@ -277,6 +277,9 @@ TEXT: इसे Scopely Explore सोशल अकाउंट सेटिं�
 RESOURCE ID: abi_new_player_onboarding_opt_in_check_box
 TEXT: अगर मैं लोगों की कॉन्टैक्ट लिस्ट में हूं, तो उन्हें मुझे दोस्ती का अनुरोध भेजने की परमिशन दें।
 
+RESOURCE ID: abi_rationale_privacy_link
+TEXT: Lebih Lanjut
+
 RESOURCE ID: ability_already_applied
 TEXT: ये अबिलिटी पहले ही लगा दी गई है।
 
@@ -506,7 +509,7 @@ RESOURCE ID: additional_candy_evolve_singular
 TEXT: पोकेमॉन वकिसति करने के लिए एक अतरिक्ति कैंडी XL
 
 RESOURCE ID: additional_candy_max_battle_singular
-TEXT: मैक्स बैटल पूरा करने पर एक अतिरिक्त कैंडी XL
+TEXT: मैक्स बैटल पूरा करने पर एक अतरिक्ति कैंडी
 
 RESOURCE ID: additional_candy_raid_singular
 TEXT: रेड से एक अतिरिक्त कैंडी
@@ -61127,10 +61130,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-10T00:41:15.856791+00:00 for hi-IN
-at SHA 2403d6cd8e4
-Pipeline 4186890, job 61720248
-Patch from: 0.443.0-SHA-30655bb9-RC1, 0.441.0-SHA-d31734c3-RC5, 0.439.0-SHA-3df493e8-RC2
+TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for hi-IN
+at SHA 9818839000a
+Pipeline 4194053, job 61804403
+Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -66851,7 +66854,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: टैग का नाम होना ज़रूरी है।
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: नहीं, सेटिंग पर ले चलें
 
 RESOURCE ID: no_usable_items_error
 TEXT: इस्तेमाल करने लायक कोई आइटम नहीं
