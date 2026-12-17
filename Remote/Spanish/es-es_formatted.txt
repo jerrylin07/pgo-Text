@@ -1261,6 +1261,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GO requiere permisos de ubicación para jugar. Ve a la configuración de tu dispositivo para activar los permisos de ubicación.
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: Crea una cuenta de menor con el proveedor de inicio de sesión.
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: Será más probable que los Pokémon que aparezcan al tocar en las Manzanas tengan artículos de evolución de Applin
 
@@ -19368,6 +19371,9 @@ TEXT: ¡Haz evolucionar a Steenee para conseguir un Tsareena que conozca el ataq
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: ¡Haz evolucionar a Chansey para conseguir un Blissey que conozca el ataque cargado Voltio Cruel!
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: Haz evolucionar a Charcadet para obtener un Armarouge que conozca el ataque cargado Cañón Armadura o un Ceruledge que conozca el ataque cargado Espada Lamento.
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: ¡Haz evolucionar a Charmeleon para conseguir un Charizard que conozca el ataque rápido Dragoaliento y el ataque cargado Anillo Ígneo!
 
@@ -19511,6 +19517,9 @@ TEXT: ¡Haz evolucionar a Togetic para conseguir un Togekiss que conozca el ataq
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: ¡Haz evolucionar a Croconaw para conseguir un Feraligatr que conozca el ataque cargado Hidrocañón!
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: ¡Haz evolucionar a Grovyle para conseguir un Sceptile que conozca el ataque cargado Planta Feroz!
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: ¡Haz evolucionar a Eelektrik para conseguir un Eelektross que conozca el ataque rápido Voltiocambio!
@@ -21050,7 +21059,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Recibe hasta 2 Pases de incursión sin coste dando vueltas a fotodiscos en Gimnasios
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: Recibe hasta 2 Pases de incursión dando vueltas a fotodiscos en Gimnasios
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: Doble de Polvos Estelares al ganar en incursiones de Ultraentes
@@ -26381,6 +26390,24 @@ TEXT: CAMBIAR CÓDIGO
 RESOURCE ID: change_your_code_message
 TEXT: ¿Quieres proceder a cambiar tu código de Entrenador? No podrás recibir más solicitudes de amistad con tu código de Entrenador actual. Este cambio no afectará a tu lista de amigos actual.
 
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: Entrada: Día de la Comunidad de Charcadet
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: Una entrada para acceder a la investigación especial del Día de la Comunidad de Charcadet, Una fábula de dos llamas, desde el 16 de enero de 2027 a las 14:00 en tu hora local, estés donde estés.
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: Esta entrada se activará automáticamente el 16 de enero para darte acceso a la investigación especial Una fábula de dos llamas, estés donde estés.
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>Recompensas incluidas:</b>
+• Artículos prémium dentro del juego, como un Pase de combate prémium, una MT de ataque cargado y Caramelos Raros
+• Encuentros con Charcadet con un fondo especial
+• ¡Y mucho más!
+
+RESOURCE ID: charcadet_website_link
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/communityday-january-2027-charcadet">sitio web</a>.
+
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: Charged TMs can’t be used on Shadow Pokémon.
 
@@ -31029,6 +31056,9 @@ TEXT: Clásicos del Día de la Comunidad: Cyndaquil
 RESOURCE ID: community_day_chansey_event_name
 TEXT: Día de la Comunidad: Chansey
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: Día de la Comunidad: Charcadet
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: Día de la Comunidad de Charmander
 
@@ -31337,6 +31367,9 @@ TEXT: Investigación limitada de Togetic
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: Clásicos del Día de la Comunidad: Totodile
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: Clásicos del Día de la Comunidad: Treecko
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: Día de la Comunidad: Tynamo
@@ -42317,6 +42350,9 @@ TEXT: Entrada: Clásicos del Día de la Comunidad (Ralts)
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: Entrada: Clásicos del Día de la Comunidad (Totodile)
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: Entrada: Clásicos del Día de la Comunidad (Treecko)
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: Entrada: Investigación temporal prémium del Día de eclosiones de Cleffa
@@ -56364,6 +56400,9 @@ TEXT: Una entrada para acceder a la investigación especial del evento Clásicos
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: Una entrada para acceder a la investigación especial del evento Clásicos del Día de la Comunidad de Totodile desde el 22 de marzo a las 14:00 en tu hora local, estés donde estés.
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: Una entrada para acceder a la investigación especial del evento Clásicos del Día de la Comunidad de Treecko a partir del 2 de enero a las 14:00 en tu hora local, estés donde estés.
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: Una entrada para acceder a la investigación especial del Día de la Comunidad de Chansey el 4 de febrero de 2024 de 2 p. m. a 5 p. m. en tu hora local, estés donde estés.
 
@@ -56762,6 +56801,9 @@ TEXT: Esta entrada se activará automáticamente para darte acceso a la investig
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: Esta entrada se activará automáticamente para darte acceso a la investigación especial "Clásicos del Día de la Comunidad: Totodile" el 22 de marzo, estés donde estés.
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: Esta entrada se activará automáticamente el 2 de enero para darte acceso a la investigación especial de Clásicos del Día de la Comunidad: Treecko, estés donde estés.
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: Esta entrada se activará automáticamente para darte acceso a la investigación temporal prémium del Día de investigación de fósiles el 2 de agosto, estés donde estés.
@@ -57873,6 +57915,9 @@ TEXT: Una Poké Ball muy eficaz a la hora de capturar Pokémon. Solo está dispo
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: Safari GO Ball
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: Encuentro con Clobbopus
 
 RESOURCE ID: item_x_attack_desc
 TEXT: SIN DEFINIR
@@ -61384,6 +61429,15 @@ TEXT: Pase de GO deluxe de Paraíso tropical + 6 niveles
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: Pase de GO deluxe: Paraíso tropical
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: Pase de GO: Maratón invernal
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: Pase de GO deluxe de Maratón  + 6 niveles
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: Pase de GO deluxe: Maratón invernal
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: 5 veces más Megaenergía al explorar conSlowpoke, Slowbro o Slowking como compañero después de hacer megaevolucionar a Slowbro al menos una vez
 
@@ -61447,6 +61501,23 @@ TEXT: ¡Hazte con el Pase de GO deluxe de Celebración del evento de colaboraci�
 • Encuentro con Incineroar
 • Encuentros con Pokémon del evento
 • MT élite de ataque cargado
+• Caramelos Raros ++
+• ¡Y mucho más!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">sitio web</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: Del 5 al 11 de enero
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: ¡Consigue recompensas adicionales y desbloquea un <b>encuentro con Clobbopus</b> en el nivel 30!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: ¡Hazte con el Pase de GO deluxe del Maratón invernal para conseguir las siguientes recompensas!
+
+• Superincubadoras
+• Encuentros con Pokémon del evento
 • Caramelos Raros ++
 • ¡Y mucho más!
 
@@ -64242,10 +64313,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for es-ES
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for es-ES
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEORITOS
@@ -66175,6 +66246,12 @@ TEXT: Genufendiente
 
 RESOURCE ID: move_name_0616
 TEXT: Empapar
+
+RESOURCE ID: move_name_0617
+TEXT: Cañón Armadura
+
+RESOURCE ID: move_name_0618
+TEXT: Espada Lamento
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -71866,6 +71943,9 @@ TEXT: 5 encuentros sorpresa con Bulbasaur al usar Instantánea de GO
 RESOURCE ID: photobomb_five_chansey
 TEXT: 5 encuentros sorpresa con Chansey al usar Instantánea de GO
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: 5 encuentros sorpresa con Charcadet al usar Instantánea de GO
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: 5 encuentros sorpresa con Charmander al usar Instantánea de GO
 
@@ -72066,6 +72146,9 @@ TEXT: 5 encuentros sorpresa con Togetic al usar Instantánea de GO
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: 5 encuentros sorpresa con Totodile al usar Instantánea de GO
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: 5 encuentros sorpresa con Treecko al usar Instantánea de GO
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: 5 encuentros sorpresa con Tynamo al usar Instantánea de GO
@@ -80846,6 +80929,9 @@ TEXT: CAMBIO EN LA DEFENSA
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: Este Pokémon cambia a su Forma Filo cuando usa un ataque cargado y cambia a su Forma Escudo cuando usa un escudo protector.
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: Cuando sus PS son iguales o superiores al 25 %, este Pokémon se agrupa en bancos para concentrar su poder.
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: Cuando tiene como mínimo la mitad de sus PS, el caparazón externo de este Pokémon recubre su núcleo y aumenta su defensa.
 
@@ -80860,6 +80946,9 @@ TEXT: Este Pokémon se transforma cuando usa un ataque cargado. Cuando está en 
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: Forma Filo
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: Forma Banco
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: Forma Meteorito
@@ -88354,6 +88443,9 @@ TEXT: Haz evolucionar un Chansey
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: Consigue una instantánea de {0} Chansey
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: Captura {0} Charcadet
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: Usa {0} ataques cargados mientras estás en un equipo
@@ -104164,6 +104256,9 @@ TEXT: Una ondulación en el tiempo
 RESOURCE ID: quest_title_chansey
 TEXT: La forma de la felicidad
 
+RESOURCE ID: quest_title_charcadet
+TEXT: Una fábula de dos llamas
+
 RESOURCE ID: quest_title_charmander
 TEXT: Clásicos del Día de la Comunidad: Charmander
 
@@ -104482,6 +104577,9 @@ TEXT: Alegría para todos
 RESOURCE ID: quest_title_totodile
 TEXT: Clásicos del Día de la Comunidad: Totodile
 
+RESOURCE ID: quest_title_treecko
+TEXT: Clásicos del Día de la Comunidad: Treecko
+
 RESOURCE ID: quest_title_tynamo
 TEXT: La banda del vatio
 
@@ -104718,6 +104816,15 @@ TEXT: La forma de la felicidad (3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: La forma de la felicidad (4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: Una fábula de dos llamas (1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: Una fábula de dos llamas (2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: Una fábula de dos llamas (3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: Clásicos del Día de la Comunidad: Charmander (1/5)
@@ -107800,6 +107907,15 @@ TEXT: Clásicos del Día de la Comunidad: Totodile (2/3)
 RESOURCE ID: quest_title_totodile_2
 TEXT: Clásicos del Día de la Comunidad: Totodile (3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: Clásicos del Día de la Comunidad: Treecko (1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: Clásicos del Día de la Comunidad: Treecko (2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: Clásicos del Día de la Comunidad: Treecko (3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: La banda del vatio (1/4)
 
@@ -108237,6 +108353,9 @@ TEXT: Camina {0} km mientras recorres Rutas
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: Camina {0} m mientras recorres Rutas
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: Captura {0} Treecko
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: Captura {0} Tynamo
@@ -124519,6 +124638,9 @@ TEXT: Están apareciendo más Bulbasaur en estado salvaje
 RESOURCE ID: spawn_chansey
 TEXT: ¡Están apareciendo más Chansey en estado salvaje!
 
+RESOURCE ID: spawn_charcadet
+TEXT: ¡Están apareciendo más Charcadet en estado salvaje!
+
 RESOURCE ID: spawn_charmander
 TEXT: Están apareciendo más Charmander en estado salvaje
 
@@ -124722,6 +124844,9 @@ TEXT: ¡Están apareciendo más Togetic en estado salvaje!
 
 RESOURCE ID: spawn_totodile
 TEXT: ¡Están apareciendo más Totodile en estado salvaje!
+
+RESOURCE ID: spawn_treecko
+TEXT: ¡Están apareciendo más Treecko en estado salvaje!
 
 RESOURCE ID: spawn_tynamo
 TEXT: ¡Están apareciendo más Tynamo en estado salvaje!
@@ -131360,6 +131485,12 @@ TEXT: <b>Recompensas incluidas:</b>
 • Encuentros con Totodile con un fondo especial
 • ¡Y mucho más!
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>Recompensas incluidas:</b>
+• Artículos prémium dentro del juego, como un Pase de combate prémium, una MT de ataque cargado y Caramelos Raros
+• Encuentros con Treecko con un fondo especial
+• ¡Y mucho más!
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>Recompensas incluidas:</b>
 • Encuentros con Dunsparce
@@ -131883,6 +132014,9 @@ TEXT: La entrada para la investigación temporal "Encontronazo playero" está di
 RESOURCE ID: ticket_beldum_cdc
 TEXT: Las entradas para la historia de investigación especial "Clásicos del Día de la Comunidad: Beldum" están disponibles en la tienda
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: La entrada para la investigación especial del Día de la Comunidad de Charcadet está disponible en la tienda
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: Las entradas para la historia de investigación especial "Clásicos del Día de la Comunidad: Charmander" están disponibles en la tienda
 
@@ -132013,6 +132147,9 @@ TEXT: Las entradas para la investigación especial del Día de la Comunidad de T
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: Las entradas para la historia de investigación especial "Clásicos del Día de la Comunidad: Totodile" están disponibles en la tienda
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: Las entradas para la investigación especial del evento Clásicos del Día de la Comunidad de Treecko están disponibles en la tienda
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: La entrada para la investigación temporal "Maravillas del Ultraespacio" está disponible en la tienda
@@ -136723,6 +136860,9 @@ TEXT: No puedes enviar Pokémon megaevolucionados.
 RESOURCE ID: trash_cloak
 TEXT: Tronco Basura
 
+RESOURCE ID: treecko_website_link
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">sitio web</a>.
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: Pokémon bromistas
 
@@ -140034,6 +140174,12 @@ TEXT: Fiestas de finales de año (parte 1) (3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: Fiestas de finales de año (parte 2)
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: Investigación temporal del Maratón invernal
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: Maratón invernal: Calentamiento
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: Solsticio de invierno

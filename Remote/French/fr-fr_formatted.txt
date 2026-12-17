@@ -1261,6 +1261,9 @@ TEXT: https://pokemongolive.com/fr/
 RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GO a besoin de l’autorisation de suivi d’emplacement pour te permettre de jouer. Active le suivi d’emplacement dans les paramètres de ton téléphone.
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: Crée un compte enfant avec le fournisseur de connexion.
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: Les Pokémon qui apparaissent par appui sur les pommes ont plus de chances de tenir des objets d’Évolution de Verpom
 
@@ -18957,6 +18960,9 @@ TEXT: Fais évoluer Candine pour obtenir une Sucreine connaissant l’Attaque Ch
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: Fais évoluer Leveinard pour obtenir un Leuphorie connaissant l’Attaque Chargée Éclair Fou.
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: Fais évoluer Charbambin pour obtenir un Carmadura connaissant l’Attaque Chargée Canon Blindé ou un Malvalame connaissant l’Attaque Chargée Lame en Peine !
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: Fais évoluer Reptincel pour obtenir un Dracaufeu connaissant l’Attaque Immédiate Draco-Souffle et l’Attaque Chargée Rafale Feu !
 
@@ -19100,6 +19106,9 @@ TEXT: Faites évoluer Togetic pour obtenir un Togekiss connaissant l’Attaque C
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: Fais évoluer Crocrodil pour obtenir un Aligatueur connaissant l’Attaque Chargée Hydroblast !
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: Fais évoluer Massko pour obtenir un Jungko connaissant l’Attaque Chargée Végé-Attaque !
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: Fais évoluer Lampéroie pour obtenir un Ohmassacre connaissant l’Attaque Immédiate Change Éclair.
@@ -20639,7 +20648,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Reçois jusqu’à 2 passes de Raids gratuits en faisant tourner les PhotoDisques des Arènes
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: Reçois jusqu’à 2 passes de Raids en faisant tourner les PhotoDisques des Arènes
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: *2 fois plus de Poussières Étoiles quand tu gagnes des Raids Ultra-Chimère
@@ -25968,6 +25977,24 @@ TEXT: CHANGER DE CODE
 RESOURCE ID: change_your_code_message
 TEXT: Veux-tu vraiment changer ton Code de Dresseur ? Tu ne pourras plus recevoir d’Invitations d’amis avec ton Code de Dresseur actuel. Ceci n’aura aucun effet sur tes amis existants.
 
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: Ticket pour la Journée Communauté de Charbambin
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: Un ticket pour accéder à l’Étude spéciale de la Journée Communauté de Charbambin, Histoire de deux flammes, dès le 16 janvier à 14h, heure locale, où que tu sois.
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: Ce ticket s’activera automatiquement le 16 janvier pour te donner accès à l’Étude spéciale Histoire de deux flammes, où que tu sois.
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>Donne accès aux récompenses suivantes :</b>
+• Des objets en jeu premium, tels qu’un passe de combat premium, une CT Attaque Chargée et des Super Bonbons
+• Des rencontres avec Charbambin avec un Fond spécial
+• Et plus encore !
+
+RESOURCE ID: charcadet_website_link
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/communityday-january-2027-charcadet">site Web</a>.
+
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: Une CT Attaque Chargée n’est pas utilisable avec les Pokémon Obscurs.
 
@@ -30617,6 +30644,9 @@ TEXT: Les classiques de la Journée Communauté : Héricendre
 RESOURCE ID: community_day_chansey_event_name
 TEXT: Journée Communauté : Leveinard
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: Journée Communauté : Charbambin
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: Journée Communauté : Salamèche
 
@@ -30925,6 +30955,9 @@ TEXT: Étude ciblée : Togetic
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: Les classiques de la Journée Communauté : Kaiminus
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: Les classiques de la Journée Communauté : Arcko
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: Journée Communauté : Anchwatt
@@ -41889,6 +41922,9 @@ TEXT: Ticket pour Les classiques de la Journée Communauté – Tarsal
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: Ticket pour Les classiques de la Journée Communauté – Kaiminus
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: Ticket pour Les classiques de la Journée Communauté – Arcko
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: Ticket Étude ponctuelle premium de la Journée Éclosion de Mélo
@@ -55935,6 +55971,9 @@ TEXT: Un ticket pour accéder à l’Étude spéciale de l’évènement Les cla
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: Un ticket pour accéder à l’Étude spéciale de l’évènement Les Classiques de la Journée Communauté – Kaiminus dès le 22 mars à 14h, heure locale, où que tu sois.
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: Un ticket pour accéder à l’Étude spéciale de l’évènement Les classiques de la Journée Communauté – Arcko dès le 2 janvier à 14h, heure locale, où que tu sois.
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: Un ticket pour accéder à l’Étude spéciale de la Journée Communauté de Leveinard le 4 février 2024 de 14h à 17h (heures locales), où que tu sois.
 
@@ -56333,6 +56372,9 @@ TEXT: Ce ticket s’activera automatiquement pour te donner accès à l’Étude
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: Ce ticket s’activera automatiquement pour te donner accès à l’Étude spéciale de l’évènement Les classiques de la Journée Communauté – Kaiminus le 22 mars, où que tu sois.
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: Ce ticket s’activera automatiquement le 2 janvier pour te donner accès à l’Étude spéciale des Classiques de la Journée Communauté d’Arcko, où que tu sois.
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: Ce ticket s’activera automatiquement pour te donner accès à l’Étude ponctuelle premium Journée Étude Fossiles le 2 août, où que tu sois.
@@ -57052,7 +57094,7 @@ RESOURCE ID: item_other_evolution_stone_a_desc
 TEXT: Une pièce mystérieuse. Elle semble provenir de la région de Paldea.
 
 RESOURCE ID: item_other_evolution_stone_a_name
-TEXT: Pièce ??????
+TEXT: Pièces Mordudor
 
 RESOURCE ID: item_other_evolution_stone_a_name_plural
 TEXT: Pièces Mordudor
@@ -57444,6 +57486,9 @@ TEXT: Une balle extrêmement efficace pour attraper des Pokémon. Elle est uniqu
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: Safari GO Ball
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: Rencontre avec Poulpaf
 
 RESOURCE ID: item_x_attack_desc
 TEXT: UNDEFINED
@@ -60955,6 +61000,15 @@ TEXT: Passe GO deluxe : Paradis tropical + 6 rangs
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: Passe GO deluxe : Paradis tropical
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: Passe GO : Marathon hivernal
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: Passe GO deluxe : Marathon hivernal + 6 rangs
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: Passe GO deluxe : Marathon hivernal
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: 5 fois plus de Méga-Énergie lorsque tu pars en exploration avec Ramoloss, Flagadoss ou Roigada comme copain après avoir fait méga-évoluer Flagadoss au moins une fois
 
@@ -61019,6 +61073,23 @@ TEXT: Achète le Passe GO deluxe : Célébration de collaboration pour déverr
 • Des rencontres avec des Pokémon sur le thème de l’évènement
 • Une CT Attaque Chargée d’élite 
 • Des Super Bonbons L
+• Et bien plus encore !
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">site Web</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: Du 5 janvier au 11 février
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: Gagne des récompenses supplémentaires et obtiens une <b>rencontre avec Poulpaf</b> lorsque tu atteins le rang 30 !
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: Achète le Passe GO deluxe : Marathon hivernal pour déverrouiller les récompenses suivantes !
+
+• Des Super-Incubateurs
+• Des rencontres avec des Pokémon sur le thème de l’évènement
+• Des Super Bonbons L
 • Et bien plus encore !
 
 RESOURCE ID: live_ops_event_pass_winter_holiday_base_track_title
@@ -63810,10 +63881,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for fr-FR
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for fr-FR
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: PLUIE DE MÉTÉORES
@@ -65744,6 +65815,12 @@ TEXT: Génusection
 
 RESOURCE ID: move_name_0616
 TEXT: Détrempage
+
+RESOURCE ID: move_name_0617
+TEXT: Canon Blindé
+
+RESOURCE ID: move_name_0618
+TEXT: Lame en Peine
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>> +
@@ -69504,7 +69581,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: Un mot-clé doit avoir un nom.
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: NON, VOIR LES OPTIONS
 
 RESOURCE ID: no_usable_items_error
 TEXT: Tu n’as aucun objet utilisable
@@ -71426,6 +71503,9 @@ TEXT: Bulbizarre s’introduit 5 fois dans tes Clichés GO
 RESOURCE ID: photobomb_five_chansey
 TEXT: Leveinard s’introduit 5 fois dans tes Clichés GO
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: Charbambin s’introduit 5 fois dans tes Clichés GO
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: Salamèche s’introduit 5 fois dans tes Clichés GO
 
@@ -71626,6 +71706,9 @@ TEXT: Togetic s’introduit 5 fois dans tes Clichés GO
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: Kaiminus s’introduit 5 fois dans tes Clichés GO
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: Arcko s’introduit 5 fois dans tes Clichés GO
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: Anchwatt s’introduit 5 fois dans tes Clichés GO
@@ -80413,6 +80496,9 @@ TEXT: CHANGEMENT DE DÉFENSE
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: Ce Pokémon prend la Forme Assaut lorsqu’il utilise une Attaque Chargée et la Forme Parade lorsqu’il utilise un Bouclier Protecteur.
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: Lorsque ses PV sont supérieurs ou égaux à 25 %, ce Pokémon prend sa Forme Banc pour concentrer toute sa puissance.
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: Lorsqu’il dispose d’au moins la moitié de ses PV, la carapace qui enveloppe son noyau augmente sa Défense.
 
@@ -80427,6 +80513,9 @@ TEXT: Ce Pokémon se transforme quand il utilise une Attaque Chargée. En Mode A
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: Forme Assaut
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: Forme Banc
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: Forme Météore
@@ -87921,6 +88010,9 @@ TEXT: Fais évoluer un Leveinard
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: Prends en photo {0} Leveinard
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: Attrape {0} Charbambin
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: Utilise {0} Attaques Chargées en équipe
@@ -103730,6 +103822,9 @@ TEXT: Ondulation du temps
 RESOURCE ID: quest_title_chansey
 TEXT: Le bonheur sous toutes ses formes
 
+RESOURCE ID: quest_title_charcadet
+TEXT: Histoire de deux flammes
+
 RESOURCE ID: quest_title_charmander
 TEXT: Les classiques de la Journée Communauté : Salamèche
 
@@ -104048,6 +104143,9 @@ TEXT: Joie communicative
 RESOURCE ID: quest_title_totodile
 TEXT: Les classiques de la Journée Communauté : Kaiminus
 
+RESOURCE ID: quest_title_treecko
+TEXT: Les classiques de la Journée Communauté : Arcko
+
 RESOURCE ID: quest_title_tynamo
 TEXT: Ambiance électrique
 
@@ -104284,6 +104382,15 @@ TEXT: Le bonheur sous toutes ses formes (3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: Le bonheur sous toutes ses formes (4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: Histoire de deux flammes (1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: Histoire de deux flammes (2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: Histoire de deux flammes (3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: Les classiques de la Journée Communauté : Salamèche (1/5)
@@ -107366,6 +107473,15 @@ TEXT: Les classiques de la Journée Communauté : Kaiminus (2/3)
 RESOURCE ID: quest_title_totodile_2
 TEXT: Les classiques de la Journée Communauté : Kaiminus (3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: Les classiques de la Journée Communauté : Arcko (1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: Les classiques de la Journée Communauté : Arcko (2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: Les classiques de la Journée Communauté : Arcko (3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: Ambiance électrique (1/4)
 
@@ -107803,6 +107919,9 @@ TEXT: Marche {0} km en parcourant des Routes
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: Marche {0} m en parcourant des Routes
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: Attrape {0} Arcko
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: Attrape {0} Anchwatt
@@ -124086,6 +124205,9 @@ TEXT: Plus de Bulbizarre apparaissent dans la nature
 RESOURCE ID: spawn_chansey
 TEXT: Davantage de Leveinard apparaissent dans la nature.
 
+RESOURCE ID: spawn_charcadet
+TEXT: Davantage de Charbambin apparaissent dans la nature !
+
 RESOURCE ID: spawn_charmander
 TEXT: Plus de Salamèche apparaissent dans la nature
 
@@ -124289,6 +124411,9 @@ TEXT: Davantage de Togetic apparaissent dans la nature.
 
 RESOURCE ID: spawn_totodile
 TEXT: Davantage de Kaiminus apparaissent dans la nature.
+
+RESOURCE ID: spawn_treecko
+TEXT: Davantage d’Arcko apparaissent dans la nature !
 
 RESOURCE ID: spawn_tynamo
 TEXT: Davantage d’Anchwatt apparaissent dans la nature.
@@ -130927,6 +131052,12 @@ TEXT: <b>Donne accès aux récompenses suivantes :</b>
 • Des rencontres avec Kaiminus avec un Fond spécial
 • Et plus encore !
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>Donne accès aux récompenses suivantes :</b>
+• Des objets en jeu premium, tels qu’un passe de combat premium, une CT Attaque Chargée et des Super Bonbons
+• Des rencontres avec Arcko avec un Fond spécial
+• Et plus encore !
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>Donne accès aux récompenses suivantes :</b>
 • Des rencontres avec Insolourdo
@@ -131451,6 +131582,9 @@ TEXT: Ticket pour accéder à l’Étude ponctuelle Plage en fête disponible da
 RESOURCE ID: ticket_beldum_cdc
 TEXT: Ticket pour l’Étude spéciale dans la Boutique : Les classiques de la Journée Communauté – Terhal
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: Ticket pour l’Étude spéciale de la Journée Communauté de Charbambin disponible dans la Boutique
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: Ticket pour l’Étude spéciale dans la Boutique : Les classiques de la Journée Communauté – Salamèche
 
@@ -131581,6 +131715,9 @@ TEXT: Ticket pour l’Étude spéciale de la Journée Communauté de Forgerette 
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: Ticket pour l’Étude spéciale dans la Boutique : Les classiques de la Journée Communauté – Kaiminus
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: Ticket pour l’Étude spéciale dans la Boutique : Les classiques de la Journée Communauté – Arcko
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: Ticket pour accéder à l’Étude ponctuelle Étude Merveilles de l’Ultra-Dimension disponible dans la Boutique
@@ -136291,6 +136428,9 @@ TEXT: Tu ne peux pas envoyer un Pokémon méga-évolué.
 RESOURCE ID: trash_cloak
 TEXT: Cape Déchet
 
+RESOURCE ID: treecko_website_link
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">site Web</a>.
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: Pokémon farceurs
 
@@ -139605,6 +139745,12 @@ TEXT: Fêtes de fin d’année – 1ʳᵉ partie (3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: Fêtes de fin d’année – 2ᵉ partie
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: Étude ponctuelle Marathon hivernal
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: Marathon hivernal : On s’échauffe
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: Solstice d’hiver

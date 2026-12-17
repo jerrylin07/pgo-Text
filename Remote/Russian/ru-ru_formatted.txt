@@ -1261,6 +1261,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: Для игры в <i>Pokémon GO</i> требуются права доступа к твоему местоположению. Перейди в настройки своего устройства, чтобы включить разрешения на местоположение.
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: Please create a child account with the login provider.
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: У Покемонов, которые появляются из яблок после нажатия, с большей вероятностью могут быть предметы Эволюции для Апплина
 
@@ -18809,6 +18812,9 @@ TEXT: Эволюционируй Стини, чтобы получить Цар�
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: Эволюционируй Ченси, чтобы получить Блисси, которая знает заряженную атаку Дикий Разряд!
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: Эволюционируй Чаркадета, чтобы получить Армаружа, который знает Заряженную Атаку Пушка из Доспехов, или Серуледжа, который знает Заряженную Атаку Лезвие Горечи!
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: Эволюционируй Чармелеона, чтобы получить Чаризарда, который знает быструю атаку Дыхание Дракона и заряженную атаку Обжигающий Взрыв!
 
@@ -18952,6 +18958,9 @@ TEXT: Эволюционируй Тогэтика, чтобы получить �
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: Эволюционируй Кроконава, чтобы получить Фералигейтора, который знает заряженную атаку Гидропушка!
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: Эволюционируй Гровайла, чтобы получить Септайла, который знает заряженную атаку Ярость Леса!
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: Эволюционируй Электрика, чтобы получить Электросса, который знает быструю атаку Вольт Хлыст!
@@ -20491,7 +20500,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Получи бесплатно до 2 пропусков на рейды, покрутив фотодиски в Гимах
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: Получи до 2 Пропусков на Рейды, покрутив Фотодиски в Гимах
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2× звёздной пыли за победу в рейдах против Ультрачудовищ
@@ -25822,6 +25831,24 @@ TEXT: CHANGE MY CODE
 RESOURCE ID: change_your_code_message
 TEXT: Are you sure you want to change your Trainer Code? You'll no longer be able to receive Friend Requests with your current Trainer Code. This change won't affect your current Friend List.
 
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: Билет: День Cообщества Чаркадет
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: Билет, дающий доступ к Специальному Квесту День Сообщества Чаркадет Сказание о Двух Огнях с 14:00 16 января 2027 по местному времени, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: Этот билет активируется автоматически 16 января, чтобы дать тебе доступ к Специальному Квесту Сказание о Двух Огнях, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>Включает следующие награды:</b>
+• Внутриигровые премиум-предметы, такие как Боевой Премиум-Пропуск, Заряженная TM и Редкая Конфета
+• Встречи с Чаркадетом с Особым Фоном
+• И другие!
+
+RESOURCE ID: charcadet_website_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/communityday-january-2027-charcadet">этот сайт</a>.
+
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: Charged TMs can’t be used on Shadow Pokémon.
 
@@ -30468,6 +30495,9 @@ TEXT: Классический день сообщества Синдаквил
 RESOURCE ID: community_day_chansey_event_name
 TEXT: День сообщества Ченси
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: День Cообщества: Чаркадет
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: День cообщества: Чармандер
 
@@ -30776,6 +30806,9 @@ TEXT: Ограниченный квест: Тогэтик
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: Классический день сообщества: Тотодайл
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: Классический День Сообщества: Трико
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: День сообщества Тинамо
@@ -41747,6 +41780,9 @@ TEXT: Билет: Классический день сообщества Рол�
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: Билет: Классический день сообщества Тотодайл
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: Билет: Классический День Сообщества Трико
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: Билет: премиум-квест на время День вынашивания яиц Клеффа
@@ -55795,6 +55831,9 @@ TEXT: Билет, дающий доступ к специальному кве�
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: Билет на специальный квест Классический день сообщества Тотодайл с 14:00 22 марта по местному времени, вне зависимости от твоего местонахождения.
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: Билет, дающий доступ к Специальному Квесту Классический День Сообщества Трико с 14:00 2 января по местному времени, вне зависимости от твоего местонахождения.
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: Билет на специальный квест дня сообщества Ченси 4 февраля 2024 с 14:00 до 17:00 по местному времени, вне зависимости от твоего местонахождения.
 
@@ -56193,6 +56232,9 @@ TEXT: Этот билет активируется автоматически, �
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальному квесту Классический день сообщества Тотодайл 22 марта, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: Этот билет активируется автоматически 2 января, чтобы дать тебе доступ к Специальному Квесту Классический День Сообщества Трико, вне зависимости от твоего местонахождения.
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к Премиум-Квесту на Время День Исследований Ископаемых 2 августа, вне зависимости от твоего местонахождения.
@@ -57304,6 +57346,9 @@ TEXT: Болл, обладающий невероятной эффективно
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: Сафари-Болл GO
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: Встреча с Клоббопусом
 
 RESOURCE ID: item_x_attack_desc
 TEXT: НЕ ОПРЕДЕЛЕНО
@@ -60815,6 +60860,15 @@ TEXT: Делюкс-Пропуск GO: Тропический Рай + 6 Ранг
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: Делюкс-Пропуск GO: Тропический Рай
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: Пропуск GO: Зимний Марафон
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: Делюкс-Пропуск GO: Зимний Марафон + 6 Рангов
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: Делюкс-Пропуск GO: Зимний Марафон
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: 5× Мегаэнергии во время исследований со Слоупоком, Слоубро или Слоукингом в качестве приятеля после хотя бы одной Мегаэволюции Слоубро
 
@@ -60878,6 +60932,23 @@ TEXT: Приобрети Праздничное Событие Делюкс-Пр
 • Встреча с Инсинероаром
 • Встречи с тематическими Ивент-Покемонами
 • Элитная Заряженная ТМ
+• Редкие Конфеты XL
+• И многим другим!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">этот сайт</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: 5 января – 11 января
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: Заработай дополнительные награды и получи доступ к <b>встрече с Клоббопусом</b> в Ранге 30!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: Приобрети Делюкс-Пропуск GO: Зимний Марафон, чтобы получить доступ к следующим наградам!
+
+• Суперинкубаторы
+• Встречи с тематическими Ивент-Покемонами
 • Редкие Конфеты XL
 • И многим другим!
 
@@ -63666,10 +63737,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for ru-RU
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for ru-RU
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -65600,6 +65671,12 @@ TEXT: Предательский Удар
 
 RESOURCE ID: move_name_0616
 TEXT: Замачивание
+
+RESOURCE ID: move_name_0617
+TEXT: Пушка из Доспехов
+
+RESOURCE ID: move_name_0618
+TEXT: Лезвие Горечи
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -71287,6 +71364,9 @@ TEXT: 5 неожиданных встреч с Бульбазавром в Ст�
 RESOURCE ID: photobomb_five_chansey
 TEXT: 5 неожиданных встреч с Ченси в Стоп-кадре GO
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: 5 неожиданных встреч с Чаркадетом в Стоп-Кадре GO
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: 5 surprise encounters with Charmander in GO Snapshot
 
@@ -71487,6 +71567,9 @@ TEXT: 5 неожиданных встреч с Тогэтиком в Стоп-к
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: 5 неожиданных встреч с Тотодайлом в Стоп-кадре GO
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: 5 неожиданных встреч с Трико в Стоп-Кадре GO
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: 5 неожиданных встреч с Тинамо в Стоп-кадре GO
@@ -80253,6 +80336,9 @@ TEXT: ИЗМЕНЕНИЕ ЗАЩИТЫ
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: Этот Покемон меняет форму на Форму Лезвие, когда использует Заряженную Атаку, и на Форму Щит, когда использует Защитную Стену.
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: Когда его ОЖ равны 25% или выше, этот Покемон собирается вместе с другими, чтобы сконцентрировать свою силу.
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: Когда у него остаётся хотя бы половина ОЖ, внешний панцирь этого Покемона закрывается вокруг ядра и Защита повышается.
 
@@ -80267,6 +80353,9 @@ TEXT: Этот Покемон преображается, когда испол�
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: Форма Лезвие
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: Форма Стая
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: Метеорная Форма
@@ -87770,6 +87859,9 @@ TEXT: Эволюционируй Ченси
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: Сделай фото Ченси ×{0}
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: Поймай Чаркадетов ×{0}
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: Играя в команде, используй заряженные атаки ×{0}
@@ -103563,6 +103655,9 @@ TEXT: Рябь времени
 RESOURCE ID: quest_title_chansey
 TEXT: Чудесная Ченси
 
+RESOURCE ID: quest_title_charcadet
+TEXT: Сказание о Двух Огнях
+
 RESOURCE ID: quest_title_charmander
 TEXT: Классический день сообщества Чармандер
 
@@ -103881,6 +103976,9 @@ TEXT: Окрыляющая радость
 RESOURCE ID: quest_title_totodile
 TEXT: Классический день сообщества: Тотодайл
 
+RESOURCE ID: quest_title_treecko
+TEXT: Классический День Сообщества: Трико
+
 RESOURCE ID: quest_title_tynamo
 TEXT: Сила стаи
 
@@ -104117,6 +104215,15 @@ TEXT: Чудесная Ченси (3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: Чудесная Ченси (4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: Сказание о Двух Огнях (1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: Сказание о Двух Огнях (2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: Сказание о Двух Огнях (3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: Классический день сообщества Чармандер (1/5)
@@ -107199,6 +107306,15 @@ TEXT: Классический день сообщества: Тотодайл (
 RESOURCE ID: quest_title_totodile_2
 TEXT: Классический день сообщества: Тотодайл (3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: Классический День Сообщества: Трико (1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: Классический День Сообщества: Трико (2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: Классический День Сообщества: Трико (3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: Сила стаи (1/4)
 
@@ -107636,6 +107752,9 @@ TEXT: Пройди {0} км по маршрутам
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: Пройди {0} м по маршрутам
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: Поймай Трико ×{0}
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: Поймай Тинамо ×{0}
@@ -123925,6 +124044,9 @@ TEXT: Появляется больше диких Бульбазавров
 RESOURCE ID: spawn_chansey
 TEXT: Появляется больше диких Ченси!
 
+RESOURCE ID: spawn_charcadet
+TEXT: Появляется больше диких Чаркадетов!
+
 RESOURCE ID: spawn_charmander
 TEXT: More Charmander are appearing in the wild
 
@@ -124128,6 +124250,9 @@ TEXT: Появляется больше диких Тогэтиков!
 
 RESOURCE ID: spawn_totodile
 TEXT: Появляется больше диких Тотодайлов!
+
+RESOURCE ID: spawn_treecko
+TEXT: Появляется больше диких Трико!
 
 RESOURCE ID: spawn_tynamo
 TEXT: Появляется больше диких Тинамо!
@@ -130763,6 +130888,12 @@ TEXT: <b>Включает следующие награды:</b>
 • Встречи с Тотодайлом с особым фоном
 • И другие!
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>Включает следующие награды:</b>
+• Внутриигровые премиум-предметы, такие как Боевой Премиум-Пропуск, Заряженная TM и Редкая Конфета
+• Встречи с Трико с Особым Фоном
+• И другие!
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>Включает следующие награды:</b>
 • Встречи с Данспарсом
@@ -131287,6 +131418,9 @@ TEXT: Билет, дающий доступ к квесту на время П
 RESOURCE ID: ticket_beldum_cdc
 TEXT: Билет на специальный квест Классического дня сообщества Белдам доступен в магазине
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: Билет на Специальный Квест День Сообщества Чаркадет доступен в магазине
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: Билет на специальный квест Классического дня сообщества Чармандер доступен в магазине
 
@@ -131417,6 +131551,9 @@ TEXT: Билет на Специальный Квест День Сообщес
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: Билет, дающий доступ к специальному квесту Классический день сообщества Тотодайл, доступен в магазине
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: Билет на Специальный Квест Классический День Сообщества Трико доступен в магазине
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: Билет, дающий доступ к квесту на время Чудеса Ультраизмерения, доступен в магазине
@@ -136115,6 +136252,9 @@ TEXT: You can’t send Mega-Evolved Pokémon.
 RESOURCE ID: trash_cloak
 TEXT: Мусорный покров
 
+RESOURCE ID: treecko_website_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">этот сайт</a>.
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: Розыгрыш Покемонов
 
@@ -139424,6 +139564,12 @@ TEXT: Праздники: Часть 1 (3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: Праздники: Часть 2
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: Квест на Время Зимний Марафон
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: Зимний Марафон: Разминка
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: Зимнее солнцестояние

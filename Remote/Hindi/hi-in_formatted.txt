@@ -1258,6 +1258,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GO खेलने के लिए, जगह से जुड़ी जानकारी की अनुमति की ज़रूरत होती है। जगह से जुड़ी अनुमतियां चालू करने के लिए, डिवाइस की सेटिंग में जाएं।
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: Please create a child account with the login provider.
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: टैप किए गए ऐप्पल से आने वाले पोकेमॉन के पास, फ़्रूकीरा के विकास आइटम पकड़े होने की अधिक संभावना
 
@@ -18654,6 +18657,9 @@ TEXT: स्टीनी को विकसित कर एक ऐसे ज�
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: चैनसी को विकसित कर ऐसी ब्लिसी पाएं जिसे चार्ज्ड अटैक वाइल्ड चार्ज आता है।
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: चार्ज्ड अटैक आर्मर कैनन जानने वाला आर्मरूज़ या चार्ज्ड अटैक बटिर ब्लेड जानने वाला सरूलेज पाने के लिए, चारकडेट को वकिसति करें!
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: चार्मिलियन को विकसित कर ऐसा चारिज़ार्ड पाएं जिसे फ़ास्ट अटैक ड्रैगन ब्रेथ और चार्ज्ड अटैक ब्लास्ट बर्न आता है!
 
@@ -18797,6 +18803,9 @@ TEXT: Evolve Togetic to get a Togekiss that knows the Charged Attack Aura Sphere
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: क्रॉकोनॉ को विकसित कर ऐसा फ़रैलिगेटर पाएं जिसे चार्ज्ड अटैक हाइड्रो कैनन आता है!
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: चार्ज्ड अटैक फ़्रेन्ज़ी प्लांट जानने वाला सेप्टाइल पाने के लिए ग्रोवाइल को वकिसति करें!
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: ईलैक्ट्रिक को विकसित कर ऐसा ईलैक्ट्रॉस पएं जिसे फ़ास्ट अटैक वोल्ट स्विच आत है।
@@ -20336,7 +20345,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: जिम की फ़ोटो डिस्क को स्पिन कर 2 रेड पास तक निशुल्क हासिल करें
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: जमि की फ़ोटो डस्कि स्पनि कर 2 तक रेड पास पाएँ
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: अल्ट्रा बीस्ट रेड जीतने पर 2× स्टार-डस्ट
@@ -23483,6 +23492,24 @@ TEXT: मेरा कोड बदलें
 
 RESOURCE ID: change_your_code_message
 TEXT: क्या आप वाकई अपना ट्रेनर कोड बदलना चाहते हैं? अपने मौजूदा ट्रेनर कोड से आपको दोस्ती के अनुरोध नहीं मिल सकेंगे। इस बदलाव से आपकी दोस्तों की मौजूदा लिस्ट प्रभावित नहीं होगी।
+
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: चारकडेट कम्युनटिी डे टकिट
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: स्थानीय समयानुसार 16 जनवरी, दुपहर 2:00 बजे से शुरू होने वाली चारकडेट कम्युनटिी डे स्पेशल रसिर्च, दो ज्वालाओं की कहानी, को ऐक्सेस करने की टकिट।
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: यह टकिट 16 जनवरी को अपने आप ऐक्टविेट होकर आपको स्पेशल रसिर्च दो ज्वालाओं की कहानी का ऐक्सेस देगी।
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>शामलि रविॉर्ड -</b>
+• प्रीमयिम इन-गेम आइटम, जैसे कि प्रीमयिम बैटल पास, चार्ज्ड TM और रेयर कैंडी
+• स्पैशल बैकग्राउंड वाले चारकडेट के साथ मुलाकातें
+• और और-भी!
+
+RESOURCE ID: charcadet_website_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/communityday-january-2027-charcadet">वेबसाइट</a> पर जाएँ।
 
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: चार्ज्ड TM का इस्तेमाल शैडो पोकेमॉन पर नहीं किया जा सकता।
@@ -28128,6 +28155,9 @@ TEXT: कम्युनिटी डे क्लासिक - सिंडा
 RESOURCE ID: community_day_chansey_event_name
 TEXT: कम्युनिटी डे : चैनसी
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: कम्युनटिी डे - चारकडेट
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: कम्युनिटी डे : चारमैंडर
 
@@ -28436,6 +28466,9 @@ TEXT: टोगेटिक सीमित रिसर्च
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: कम्युनिटी डे क्लासिक - टोटोडाइल
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: कम्युनटिी डे क्लासकि - ट्रीको
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: कम्युनिटी डे - टायनमो
@@ -39248,6 +39281,9 @@ TEXT: रॉल्ट्स कम्युनिटी डे क्लास�
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: टोटोडाइल कम्युनिटी डे क्लासिक टिकट
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: ट्रीको कम्युनटिी डे क्लासकि टकिट
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: क्लेफ़ा हैच डे प्रीमियम सीमित समय वाली रिसर्च टिकट
@@ -53298,6 +53334,9 @@ TEXT: स्थानीय समयानुसार 25 जनवरी, द�
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: स्थानीय समयानुसार 22 मार्च, दुपहर 2:00 बजे से शुरू होने वाली टोटोडाइल कम्युनिटी डे क्लासिक स्पेशल रिसर्च को एक्सेस करने की टिकट।
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: स्थानीय समयानुसार 2 जनवरी, दुपहर 2:00 बजे से शुरू होने वाली ट्रीको कम्युनटिी डे क्लासकि स्पेशल रसिर्च को ऐक्सेस करने की टकिट।
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: चैनसी कम्यूनिटी डे स्पेशल रिसर्च को स्थानीय समयानुसार 4 फ़रवरी 2024 दुपहर 2:00 से शाम 5:00 तक एक्सेस करने की टिकट।
 
@@ -53696,6 +53735,9 @@ TEXT: यह टिकट अपने आप ऐक्टिवेट होक
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: यह टिकट अपने आप ऐक्टिवेट होकर 22 मार्च, को होने वाली टोटोडाइल कम्युनिटी डे क्लासिक स्पेशल रिसर्च का एक्सेस देगा।
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: यह टकिट 2 जनवरी को अपने आप ऐक्टविेट होकर, आपको ट्रीको कम्युनटिी डे क्लासकि स्पेशल रसिर्च का एक्सेस देगी।
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: यह टिकट अपने आप ऐक्टिवेट होकर 2 अगस्त को आपको फ़ॉसिल रिसर्च डे प्रीमियम सीमित समय वाली रिसर्च का ऐक्सेस देगी।
@@ -54804,6 +54846,9 @@ TEXT: यह बॉल पोकेमॉन को पकड़ने के �
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: GO सफ़ारी बॉल
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: क्लॉबोपस से मुलाकात
 
 RESOURCE ID: item_x_attack_desc
 TEXT: अपरिभाषित
@@ -58315,6 +58360,15 @@ TEXT: GO पास डीलक्स - ट्रॉपकिल पैराड
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: GO पास डीलक्स - ट्रॉपकिल पैराडाइस
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: GO पास - विंटर मैराथन
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: GO पास डीलक्स - विंटर मैराथन + 6 रैंक
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: GO पास डीलक्स - विंटर मैराथन
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: स्लोब्रो को कम-से-कम एक बार मेगा एवॉल्व कर लेने के बाद, स्लोपोक, स्लोब्रो या स्लोकिंग को अपने पार्टनर बनाकर साथ में एक्सप्लोर करने पर 5× मेगा एनर्जी पाएँ
 
@@ -58380,6 +58434,23 @@ TEXT: नीचे दयिे गए रविॉर्ड को अनलॉ
 • एलीट चार्ज्ड TM
 • रेयर कैंडी XL
 • और-भी बहुत कुछ! 
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: 5 जनवरी – 11 जनवरी
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: अतरिक्ति रविॉर्ड पायें और रैंक 30 पर <b>क्लॉबोपस के साथ एक मुलाकात</b> अनलॉक करें!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: नीचे दयिे गए रविॉर्ड को अनलॉक करने के लिए GO पास डीलक्स - विंटर मैराथन खरीदें!
+
+• सुपर इनक्यूबेटर
+• इवेंट की थीम वाले पोकेमॉन से मुलाकातें
+• रेयर कैंडी XL
+• और-भी बहुत कुछ!
 
 RESOURCE ID: live_ops_event_pass_winter_holiday_base_track_title
 TEXT: GO पास - विंटर हॉलडिे
@@ -61130,10 +61201,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for hi-IN
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for hi-IN
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -63063,6 +63134,12 @@ TEXT: काओटाओ क्लीव
 
 RESOURCE ID: move_name_0616
 TEXT: सोक
+
+RESOURCE ID: move_name_0617
+TEXT: आर्मर कैनन
+
+RESOURCE ID: move_name_0618
+TEXT: बटिर ब्लेड
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -68776,6 +68853,9 @@ TEXT: GO स्नैपशॉट में बल्बासॉर के स�
 RESOURCE ID: photobomb_five_chansey
 TEXT: GO स्नैपशॉट में चैनसी के साथ 5 सरप्राइज़ मुलाकात
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: GO स्नैपशॉट में चारकडेट के साथ 5 सरप्राइज़ मुलाकातें
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: GO स्नैपशॉट में चारमैंडर के साथ 5 सरप्राइज़ मुलाकात
 
@@ -68976,6 +69056,9 @@ TEXT: 5 surprise encounters with Togetic in GO Snapshot
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: GO स्नैपशॉट में टोटोडाइल के साथ 5 सरप्राइज़ मुलाकात
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: GO स्नैपशॉट में ट्रीको के साथ 5 सरप्राइज़ मुलाकातें
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: GO स्नैपशॉट में टायनमो के साथ 5 सरप्राइज़ मुलाकात
@@ -77685,6 +77768,9 @@ TEXT: डिफ़ेंस में बदलाव
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: जब यह पोकेमॉन किसी चार्ज्ड अटैक का इस्तेमाल करता है तो यह अपने ब्लेड फ़ॉर्म में परिवर्तित हो जाता है, और जब यह प्रोटेक्ट शील्ड का इस्तेमाल करता है तो यह अपने शील्ड फ़ॉर्म में परिवर्तित हो जाता है।
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: इसकी HP 25% या उससे अधकि रहते समय, यह पोकेमॉन एकजुट होकर अपनी शक्ति जोड़ लेता है।
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: इस पोकेमॉन के पास जब तक आधी या उससे ज़्यादा HP हो, तो इसका बाहरी कवच इसके आंतरकि कोर को ढंके रख, इसके डफ़िेंस को बढ़ाता है।
 
@@ -77699,6 +77785,9 @@ TEXT: यह पोकेमॉन चार्ज्ड अटैक का इ
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: ब्लेड फ़ॉर्म
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: एकजुट फ़ॉर्म
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: मीटयिोर फ़ॉर्म
@@ -85188,6 +85277,9 @@ TEXT: एक चैनसी को विकसित करें
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: {0} चैनसी के स्नैपशॉट लें
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: {0} चारकडेट पकड़ें
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: टीम में शामिल हो कर {0} चार्ज्ड अटैक का उपयोग करें
@@ -100919,6 +101011,9 @@ TEXT: वक्त की हलचल
 RESOURCE ID: quest_title_chansey
 TEXT: खुशियों का गोला
 
+RESOURCE ID: quest_title_charcadet
+TEXT: दो ज्वालाओं की कहानी
+
 RESOURCE ID: quest_title_charmander
 TEXT: कम्युनिटी डे क्लासिक : चारमैंडर
 
@@ -101237,6 +101332,9 @@ TEXT: Spreading Cheer
 RESOURCE ID: quest_title_totodile
 TEXT: कम्युनिटी डे क्लासिक - टोटोडाइल
 
+RESOURCE ID: quest_title_treecko
+TEXT: कम्युनटिी डे क्लासकि - ट्रीको
+
 RESOURCE ID: quest_title_tynamo
 TEXT: वॉट्स अप
 
@@ -101473,6 +101571,15 @@ TEXT: खुशियों का गोला (3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: खुशियों का गोला (4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: दो ज्वालाओं की कहानी (1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: दो ज्वालाओं की कहानी (2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: दो ज्वालाओं की कहानी (3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: कम्युनिटी डे क्लासिक : चारमैंडर (1/5)
@@ -104555,6 +104662,15 @@ TEXT: कम्युनिटी डे क्लासिक - टोटोड
 RESOURCE ID: quest_title_totodile_2
 TEXT: कम्युनिटी डे क्लासिक - टोटोडाइल (3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: कम्युनटिी डे क्लासकि - ट्रीको (1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: कम्युनटिी डे क्लासकि - ट्रीको (2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: कम्युनटिी डे क्लासकि - ट्रीको (3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: वॉट्स अप (1/4)
 
@@ -104992,6 +105108,9 @@ TEXT: रूट पर  {0} km चलें
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: रूट पर  {0} m चलें
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: {0} ट्रीको पकड़ें
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: {0} टायनमो पकड़ें
@@ -121194,6 +121313,9 @@ TEXT: जंगल में और ज़्यादा बल्बासॉ�
 RESOURCE ID: spawn_chansey
 TEXT: जंगल में और ज़्यादा चैनसी दिखाई दे रहे हैं!
 
+RESOURCE ID: spawn_charcadet
+TEXT: जंगल में और भी चारकडेट दखिाई दे रहे हैं!
+
 RESOURCE ID: spawn_charmander
 TEXT: खुले में और ज़्यादा चारमैंडर दिखाई दे रहे हैं
 
@@ -121397,6 +121519,9 @@ TEXT: More Togetic are appearing in the wild!
 
 RESOURCE ID: spawn_totodile
 TEXT: जंगल में और ज़्यादा टोटोडाइल दिखाई दे रहे हैं!
+
+RESOURCE ID: spawn_treecko
+TEXT: जंगल में और ज़्यादा ट्रीको दखिाई दे रहे हैं!
 
 RESOURCE ID: spawn_tynamo
 TEXT: जंगल में ज़्यादा टायनमो दिखाई दे रहे हैं!
@@ -128032,6 +128157,12 @@ TEXT: <b>शामिल रिवॉर्ड -</b>
 • स्पैशल बैकग्राउंड वाले टोटोडाइल के साथ मुलाकातें
 • और भी बहुत कुछ!
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>शामलि रविॉर्ड -</b>
+• प्रीमयिम इन-गेम आइटम, जैसे कि प्रीमयिम बैटल पास, चार्ज्ड TM और रेयर कैंडी
+• स्पैशल बैकग्राउंड वाले ट्रीको के साथ मुलाकातें
+• और भी बहुत कुछ!
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>शामिल रिवॉर्ड -</b>
 • विरीरेरेंग के साथ मुलाकातें
@@ -128558,6 +128689,9 @@ TEXT: बीच पर धमाल सीमित समय वाली र�
 RESOURCE ID: ticket_beldum_cdc
 TEXT: शॉप में बेलडम कम्युनिटी डे क्लासिक स्पेशल रिसर्च की टिकट उपलब्ध है
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: शॉप में चारकडेट कम्युनटिी डे स्पेशल रसिर्च की टकिट उपलब्ध है
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: शॉप में चारमैंडर कम्युनिटी डे क्लासिक स्पेशल रिसर्च स्टोरी की टिकट उपलब्ध है
 
@@ -128688,6 +128822,9 @@ TEXT: शॉप में टिंकाटिंक कम्युनिट�
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: शॉप में टोटोडाइल कम्युनिटी डे क्लासिक स्पेशल रिसर्च की टिकट उपलब्ध है
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: शॉप में ट्रीको कम्युनटिी डे क्लासकि स्पेशल रसिर्च की टकिट उपलब्ध है
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: अल्ट्रा स्पेस वंडर सीमित समय वाली रिसर्च की टिकट अब शॉप में उपलब्ध है
@@ -133378,6 +133515,9 @@ TEXT: आप मेगा-एवॉल्व किए पोकेमॉन क
 RESOURCE ID: trash_cloak
 TEXT: ट्रैश क्लोक
 
+RESOURCE ID: treecko_website_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">वेबसाइट</a> पर जाएँ।
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: टि्रकी फ़ॉक्स पोकेमॉन
 
@@ -136671,6 +136811,12 @@ TEXT: हॉलिडे पार्ट 1 (3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: हॉलिडे पार्ट 2
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: विंटर मैराथन सीमति समय वाली रसिर्च
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: विंटर मैराथन - वॉर्म-अप
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: विंटर इवेंट

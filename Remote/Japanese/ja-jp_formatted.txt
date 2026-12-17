@@ -1269,6 +1269,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GOは位置情報を使用します。端末の設定から位置情報をオンにしてください。
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: ご希望のログイン方法を使い、お子さまアカウントを作成してください。
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: りんごをタップして出会うポケモンがカジッチュ進化に必要なりんごを持っている可能性アップ
 
@@ -15771,7 +15774,7 @@ RESOURCE ID: batch_transfer_result
 TEXT: 博士からアメをもらった
 
 RESOURCE ID: batch_transfer_100_pokemon
-TEXT: ★100%ポケモン{0}匹
+TEXT: ★100%ポケモン（{0}）
 
 RESOURCE ID: batch_transfer_100_pokemon_plural
 TEXT: ★100%ポケモン（{0}）
@@ -15834,7 +15837,7 @@ RESOURCE ID: batch_transfer_unique_bread_level_pokemon_singular
 TEXT: ダイマックス ({0})
 
 RESOURCE ID: batch_transfer_unique_day_night_level_pokemon
-TEXT: ポートレートつきポケモン{0}匹
+TEXT: ポートレートつきポケモン（{0}）
 
 RESOURCE ID: batch_transfer_unique_event_pokemon
 TEXT: 特殊なポケモン{0}匹
@@ -15846,19 +15849,19 @@ RESOURCE ID: batch_transfer_unique_event_pokemon_singular
 TEXT: とくしゅ（{0}）
 
 RESOURCE ID: batch_transfer_unique_language_tag_pokemon
-TEXT: 言語タグがついているポケモン（{0}）
+TEXT: 言語タグつきポケモン（{0}）
 
 RESOURCE ID: batch_transfer_unique_language_tag_pokemon_plural
-TEXT: 言語タグつきポケモン{0}匹
+TEXT: 言語タグつきポケモン（{0}）
 
 RESOURCE ID: batch_transfer_unique_language_tag_pokemon_singular
-TEXT: 言語タグつきポケモン{0}匹
+TEXT: 言語タグつきポケモン（{0}）
 
 RESOURCE ID: batch_transfer_unique_legendary_or_mythical_pokemon
 TEXT: 伝説もしくは幻のポケモン{0}匹
 
 RESOURCE ID: batch_transfer_unique_legendary_or_mythical_or_ultra_beast_pokemon
-TEXT: 伝説・幻のポケモンもしくはウルトラビースト{0}匹
+TEXT: 伝説・幻のポケモンもしくはウルトラビースト（{0}）
 
 RESOURCE ID: batch_transfer_unique_location_background_pokemon_plural
 TEXT: ロケーション背景（{0}）
@@ -15867,7 +15870,7 @@ RESOURCE ID: batch_transfer_unique_location_background_pokemon_singular
 TEXT: ロケーション背景（{0}）
 
 RESOURCE ID: batch_transfer_unique_location_card_pokemon
-TEXT: めずらしい背景つきポケモン{0}匹
+TEXT: めずらしい背景つきポケモン（{0}）
 
 RESOURCE ID: batch_transfer_unique_mega_level_pokemon
 TEXT: メガレベルあり{0}匹
@@ -18990,6 +18993,9 @@ TEXT: アママイコをアマージョに進化させるととびひざげり�
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: ラッキーをハピナスに進化させるとワイルドボルトを覚えている
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: カルボウをグレンアルマに進化させるとアーマーキャノンを覚えており、ソウブレイズに進化させるとむねんのつるぎを覚えている
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: リザードをリザードンに進化させるとりゅうのいぶきとブラストバーンを覚えている
 
@@ -19133,6 +19139,9 @@ TEXT: トゲチックをトゲキッスに進化させるとはどうだんを�
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: アリゲイツをオーダイルに進化させるとハイドロカノンを覚えている
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: ジュプトルをジュカインに進化させるとハードプラントを覚えている
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: シビビールをシビルドンに進化させるとボルトチェンジを覚えている
@@ -26014,6 +26023,24 @@ TEXT: 自分のコードを変える
 RESOURCE ID: change_your_code_message
 TEXT: トレーナーコードの変更を続けますか？変更前のトレーナーコードは使用できなくなりますが、すでにリストに加えられているフレンドへの影響はありません。
 
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: カルボウコミュニティ・デイチケット
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: 現地時間2027年1月16日2:00PMからカルボウコミュニティ・デイのスペシャルリサーチを行うためのチケット。
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: このチケットは自動的に発動し1月16日に「ひのこポケモンを解明せよ！」スペシャルリサーチが行えるようになります。
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>もらえるもの：</b>
+・カルボウ（スペシャル背景つき）との出会い
+・プレミアムバトルパス、わざマシンスペシャル、ふしぎなアメ
+・その他
+
+RESOURCE ID: charcadet_website_link
+TEXT: 詳細は<a href="https://pokemongo.com/news/communityday-january-2027-charcadet">ウェブサイト</a>でご確認ください
+
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: Charged TMs can’t be used on Shadow Pokémon.
 
@@ -30666,6 +30693,9 @@ TEXT: コミュニティ・デイ復刻：ヒノアラシ
 RESOURCE ID: community_day_chansey_event_name
 TEXT: ラッキーコミュニティ・デイ
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: コミュニティ・デイ：カルボウ
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: コミュニティ・デイ：ヒトカゲ
 
@@ -30977,6 +31007,9 @@ TEXT: トゲチック限定リサーチ
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: コミュニティ・デイ復刻：ワニノコ
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: コミュニティ・デイ復刻：キモリ
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: コミュニティ・デイ：シビシラス
@@ -41838,6 +41871,9 @@ TEXT: ラルトスコミュニティ・デイ復刻チケット
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: ワニノココミュニティ・デイ復刻チケット
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: キモリコミュニティ・デイ復刻チケット
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: ピィふかの日プレミアムタイムチャレンジチケット
@@ -55928,6 +55964,9 @@ TEXT: 現地時間2025年1月25日2:00PMからラルトスコミュニティ・�
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: 現地時間2025年3月22日2:00PMからワニノココミュニティ・デイ復刻のスペシャルリサーチを行うためのチケット。
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: 現地時間2027年1月2日2:00PMからキモリコミュニティ・デイ復刻のスペシャルリサーチを行うためのチケット。
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: 現地時間2024年2月4日2:00PM～5:00PMにラッキーコミュニティ・デイのスペシャルリサーチを行うためのチケット。
 
@@ -56326,6 +56365,9 @@ TEXT: このチケットは自動的に発動し1月25日にラルトスコミ�
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: このチケットは自動的に発動し3月22日にワニノココミュニティ・デイ復刻のスペシャルリサーチが行えるようになります。
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: このチケットは自動的に発動し1月2日にキモリコミュニティ・デイ復刻のスペシャルリサーチが行えるようになります。
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: このチケットは自動的に発動し8月2日にカセキリサーチデイのプレミアムタイムチャレンジが行えるようになります。
@@ -57437,6 +57479,9 @@ TEXT: PokémonGOワイルドエリアイベント開催中にのみ使える特�
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: GOサファリボール
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: タタッコとの出会い
 
 RESOURCE ID: item_x_attack_desc
 TEXT: 未定義
@@ -60956,6 +61001,15 @@ TEXT: GOパスデラックス：熱帯楽園＋6ランク
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: GOパスデラックス：熱帯楽園
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: GOパス：冬の遠足
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: GOパスデラックス：冬の遠足＋6ランク
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: GOパスデラックス：冬の遠足
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: 5x　ヤドランを最低1回メガシンカさせた後、ヤドン・ヤドラン・ヤドキングを相棒にして探索するときのメガエナジー
 
@@ -61019,6 +61073,23 @@ TEXT: GOパスデラックス：コラボセレブレーションイベントを
 ・ガオガエンとの出会い
 ・イベントテーマのポケモンとの出会い
 ・すごいわざマシンスペシャル
+・ふしぎなアメXL
+・その他
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: 詳細は<a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">ウェブサイト</a>でご確認ください
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: 1月5日～11日
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: 追加リワードを入手でき、ランク30で<b>タタッコとの出会い</b>をアンロック！
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: GOパスデラックス：冬の遠足を購入すると以下のリワードがアンロックできます！
+
+・スーパーふかそうち
+・イベントテーマのポケモンとの出会い
 ・ふしぎなアメXL
 ・その他
 
@@ -63811,10 +63882,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for ja-JP
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for ja-JP
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星群
@@ -65745,6 +65816,12 @@ TEXT: ドゲザン
 
 RESOURCE ID: move_name_0616
 TEXT: みずびたし
+
+RESOURCE ID: move_name_0617
+TEXT: アーマーキャノン
+
+RESOURCE ID: move_name_0618
+TEXT: むねんのつるぎ
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -71578,6 +71655,9 @@ TEXT: GOスナップショットでフシギダネのサプライズ5回
 RESOURCE ID: photobomb_five_chansey
 TEXT: GOスナップショットでラッキーのサプライズ5回
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: GOスナップショットでカルボウのサプライズ5回
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: GOスナップショットでヒトカゲのサプライズ5回
 
@@ -71778,6 +71858,9 @@ TEXT: GOスナップショットでトゲチックのサプライズ5回
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: GOスナップショットでワニノコのサプライズ5回
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: GOスナップショットでキモリのサプライズ5回
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: GOスナップショットでシビシラスのサプライズ5回
@@ -80559,6 +80642,9 @@ TEXT: ぼうぎょの変化
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: このポケモンはスペシャルアタックを使うとブレードフォルムになり、シールドを使うとシールドフォルムになります。
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: HPが25％以上のとき群れて力を結集
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: HPが半分以上あるとき外殻がコアを包み込み、ぼうぎょが上がる。
 
@@ -80573,6 +80659,9 @@ TEXT: このポケモンがスペシャルアタックを使うとき姿が変�
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: ブレードフォルム
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: むれたすがた
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: りゅうせいのすがた
@@ -88079,6 +88168,9 @@ TEXT: ラッキーを進化させる
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: ラッキーのGOスナップショット写真を{0}枚撮る
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: カルボウを{0}匹捕まえる
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: チーム参加中スペシャルアタックを{0}回使ってバトルする
@@ -103802,6 +103894,9 @@ TEXT: 時を越えるポケモンを追え！
 RESOURCE ID: quest_title_chansey
 TEXT: たまごポケモンを解明せよ！
 
+RESOURCE ID: quest_title_charcadet
+TEXT: ひのこポケモンを解明せよ！
+
 RESOURCE ID: quest_title_charmander
 TEXT: ヒトカゲコミュニティ・デイ復刻
 
@@ -104122,6 +104217,9 @@ RESOURCE ID: quest_title_totodile
 TEXT: コミュニティ・デイ復刻：
 ワニノコ
 
+RESOURCE ID: quest_title_treecko
+TEXT: コミュニティ・デイ復刻：キモリ
+
 RESOURCE ID: quest_title_tynamo
 TEXT: でんきうおポケモンを解明せよ！
 
@@ -104358,6 +104456,15 @@ TEXT: たまごポケモンを解明せよ！(3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: たまごポケモンを解明せよ！(4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: ひのこポケモンを解明せよ！(1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: ひのこポケモンを解明せよ！(2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: ひのこポケモンを解明せよ！(3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: ヒトカゲコミュニティ・デイ復刻(1/5)
@@ -107452,6 +107559,15 @@ RESOURCE ID: quest_title_totodile_2
 TEXT: コミュニティ・デイ復刻：
 ワニノコ(3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: コミュニティ・デイ復刻：キモリ(1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: コミュニティ・デイ復刻：キモリ(2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: コミュニティ・デイ復刻：キモリ(3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: でんきうおポケモンを解明せよ！(1/4)
 
@@ -107889,6 +108005,9 @@ TEXT: ルートで{0}km歩く
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: ルートで{0}メートル歩く
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: キモリを{0}匹捕まえる
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: シビシラスを{0}匹捕まえる
@@ -124207,6 +124326,9 @@ TEXT: フシギダネがより多く野生で出現
 RESOURCE ID: spawn_chansey
 TEXT: ラッキーがより多く野生で出現
 
+RESOURCE ID: spawn_charcadet
+TEXT: カルボウがより多く野生で出現
+
 RESOURCE ID: spawn_charmander
 TEXT: ヒトカゲがより多く野生で出現
 
@@ -124410,6 +124532,9 @@ TEXT: トゲチックがより多く野生で出現
 
 RESOURCE ID: spawn_totodile
 TEXT: ワニノコがより多く野生で出現
+
+RESOURCE ID: spawn_treecko
+TEXT: キモリがより多く野生で出現
 
 RESOURCE ID: spawn_tynamo
 TEXT: シビシラスがより多く野生で出現
@@ -131060,6 +131185,12 @@ TEXT: <b>もらえるもの：</b>
 ・プレミアムバトルパス、わざマシンスペシャル、ふしぎなアメ
 ・その他
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>もらえるもの：</b>
+・キモリ（スペシャル背景つき）との出会い
+・プレミアムバトルパス、わざマシンスペシャル、ふしぎなアメ
+・その他
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>もらえるもの：</b>
 ・ノコッチとの出会い
@@ -131585,6 +131716,9 @@ TEXT: 「ビーチパーティー」タイムチャレンジチケットがシ�
 RESOURCE ID: ticket_beldum_cdc
 TEXT: ダンバルコミュニティ・デイ復刻スペシャルリサーチのチケットがショップに登場
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: カルボウコミュニティ・デイスペシャルリサーチのチケットがショップに登場
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: 「ヒトカゲコミュニティ・デイ復刻スペシャルリサーチ」チケットがショップに登場
 
@@ -131715,6 +131849,9 @@ TEXT: カヌチャンコミュニティ・デイスペシャルリサーチの�
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: ワニノココミュニティ・デイ復刻スペシャルリサーチのチケットがショップに登場
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: キモリコミュニティ・デイ復刻スペシャルリサーチのチケットがショップに登場
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: ウルトラスペースワンダータイムチャレンジチケットがショップに登場
@@ -136593,6 +136730,9 @@ TEXT: メガシンカしたポケモンは転送できません
 RESOURCE ID: trash_cloak
 TEXT: ゴミのミノ
 
+RESOURCE ID: treecko_website_link
+TEXT: 詳細は<a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">ウェブサイト</a>でご確認ください
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: トリッキーなポケモンイベント
 
@@ -139910,6 +140050,12 @@ TEXT: 年末ホリデーパート1(3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: 年末ホリデーパート2
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: 冬の遠足タイムチャレンジ
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: 冬の遠足：ウォーミングアップ
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: 冬イベント

@@ -1261,6 +1261,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: Zum Spielen in Pokémon GO sind Standortberechtigungen erforderlich. Gehe zu den Einstellungen deines Geräts, um die Standortberechtigungen zu aktivieren.
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: Bitte erstelle ein Kinderkonto über den Anmeldeanbieter.
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: Pokémon, die aufgrund von angetippten Äpfeln erscheinen, haben die erhöhte Chance, Knapfel-Entwicklungs-Items zu halten
 
@@ -19285,6 +19288,9 @@ TEXT: Entwickle Frubaila, um ein Fruyal zu erhalten, das die Lade-Attacke Turmki
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: Entwickle Chaneira, um ein Heiteira zu erhalten, das die Lade-Attacke Stromstoß beherrscht!
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: Entwickle Knarbon, um ein Crimanzo zu erhalten, das die Lade-Attacke Rüstungskanone beherrscht, oder ein Azugladis, das die Lade-Attacke Reueschwert beherrscht!
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: Entwickle Glutexo, um ein Glurak zu erhalten, das die Sofort-Attacke Feuerodem und die Lade-Attacke Lohekanonade beherrscht.
 
@@ -19428,6 +19434,9 @@ TEXT: Entwickle Togetic, um ein Togekiss zu erhalten, das die Lade-Attacke Auras
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: Entwickle Tyracroc, um ein Impergator zu erhalten, das die Lade-Attacke Aquahaubitze beherrscht!
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: Entwickle Reptain, um ein Gewaldro zu erhalten, das die Lade-Attacke Flora-Statue beherrscht!
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: Entwickle Zapplalek, um ein Zapplarang zu erhalten, das die Sofort-Attacke Voltwechsel beherrscht!
@@ -20968,7 +20977,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Erhalte bis zu 2 kostenlose Raid-Pässe durch das Drehen von Fotoscheiben auf Arenen
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: Erhalte bis zu 2 Raid-Pässe für das Drehen von Fotoscheiben auf Arenen
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2× Sternenstaub für gewonnene Ultrabestien-Raids
@@ -26298,6 +26307,24 @@ TEXT: MEINEN CODE ÄNDERN
 RESOURCE ID: change_your_code_message
 TEXT: Bist du sicher, dass du deinen Trainercode ändern möchtest? Danach kannst du mit deinem bisherigen Trainercode keine Freundschaftsanfragen mehr erhalten. Die Änderung wirkt sich nicht auf deine aktuellen Freunde aus.
 
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: Ticket: Community Day mit Knarbon
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: Ein Ticket zur Teilnahme an der Spezialforschung „Geschichte zweier Flammen“ zum Community Day mit Knarbon am 16. Januar 2027 um 14:00 Uhr Ortszeit (wo immer du dich befindest).
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: Dieses Ticket aktiviert sich am 16. Januar automatisch und gewährt dir Zugang zur Spezialforschung „Geschichte zweier Flammen“ (wo immer du dich befindest).
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>Enthaltene Belohnungen:</b>
+• Hochwertige In-Game-Items wie 1 Premium-Kampf-Pass, 1 Lade-TM und Sonderbonbons
+• Begegnungen mit Knarbon mit Spezialhintergrund
+• Und mehr!
+
+RESOURCE ID: charcadet_website_link
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/communityday-january-2027-charcadet">Website</a>.
+
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: Charged TMs can’t be used on Shadow Pokémon.
 
@@ -30946,6 +30973,9 @@ TEXT: Community Day Classic mit Feurigel
 RESOURCE ID: community_day_chansey_event_name
 TEXT: Community Day mit Chaneira
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: Community Day: Knarbon
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: Community Day mit Glumanda
 
@@ -31254,6 +31284,9 @@ TEXT: Begrenzte Forschung mit Togetic
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: Community Day Classic mit Karnimani
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: Community Day Classic mit Geckarbor
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: Community Day mit Zapplardin
@@ -42235,6 +42268,9 @@ TEXT: Ticket: Community Day Classic mit Trasla
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: Ticket: Community Day Classic mit Karnimani
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: Ticket: Community Day Classic mit Geckarbor
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: Ticket für die Befristete Premium-Forschung am Pii-Schlüpftag
@@ -56283,6 +56319,9 @@ TEXT: Ein Ticket zur Teilnahme an der Spezialforschung zum Community Day Classic
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: Ein Ticket zur Teilnahme an der Spezialforschung zum Community Day mit Karnimani am 22. März um 14:00 Uhr Ortszeit (wo immer du dich befindest).
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: Ein Ticket zur Teilnahme an der Spezialforschung zum Community Day Classic mit Geckarbor am 2. Januar um 14:00 Uhr Ortszeit (wo immer du dich befindest).
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: Ein Ticket zur Teilnahme an der Spezialforschung zum Community Day mit Chaneira am 4. Februar 2024 von 14:00 bis 17:00 Uhr Ortszeit (wo immer du dich befindest).
 
@@ -56681,6 +56720,9 @@ TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zur Spezi
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zur Spezialforschung des Community Day Classic mit Karnimani am 22. März (wo immer du dich befindest).
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: Dieses Ticket aktiviert sich am 2. Januar automatisch und gewährt dir Zugang zur Spezialforschung des Community Day Classic mit Geckarbor (wo immer du dich befindest).
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zur Befristeten Premium-Forschung zum Fossil-Forschungstag am 2. August (wo immer du dich befindest).
@@ -57792,6 +57834,9 @@ TEXT: Ein Ball, der sich hervorragend zum Fangen von Pokémon eignet. Er ist nur
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: GO-Safariball
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: Begegnung mit Klopptopus
 
 RESOURCE ID: item_x_attack_desc
 TEXT: Nicht definiert
@@ -61303,6 +61348,15 @@ TEXT: GO-Pass-Deluxe: Tropisches Paradies + 6 Stufen
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: GO-Pass-Deluxe: Tropisches Paradies
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: GO-Pass: Winter-Marathon
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: GO-Pass-Deluxe: Winter-Marathon + 6 Stufen
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: GO-Pass-Deluxe: Winter-Marathon
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: 5× Mega-Energie beim Erkunden mit Flegmon, Lahmus oder Laschoking als Kumpel, nachdem bei Lahmus mindestens einmal die Mega-Entwicklung durchgeführt wurde
 
@@ -61366,6 +61420,23 @@ TEXT: Schnapp dir den GO-Pass-Deluxe: Event zur Feier der Kollaboration, um die 
 • Begegnungen mit Fuegro
 • Begegnungen mit Event-Pokémon
 • Top-Lade-TM
+• Sonderbonbons XL
+• Und vieles mehr!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">Website</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: 5.–11. Januar
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: Verdiene zusätzliche Belohnungen und schalte auf Stufe 30 eine <b>Begegnung mit Klopptopus</b> frei!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: Schnapp dir den GO-Pass-Deluxe: Winter-Marathon, um die folgenden Belohnungen freizuschalten:
+
+• Super-Brutmaschinen
+• Begegnungen mit Event-Pokémon
 • Sonderbonbons XL
 • Und vieles mehr!
 
@@ -64158,10 +64229,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for de-DE
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for de-DE
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -66092,6 +66163,12 @@ TEXT: Kniefallspalter
 
 RESOURCE ID: move_name_0616
 TEXT: Überflutung
+
+RESOURCE ID: move_name_0617
+TEXT: Rüstungskanone
+
+RESOURCE ID: move_name_0618
+TEXT: Reueschwert
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -71777,6 +71854,9 @@ TEXT: 5 überraschende Begegnungen mit Bisasam in GO-Schnappschuss
 RESOURCE ID: photobomb_five_chansey
 TEXT: 5 überraschende Begegnungen mit Chaneira in GO-Schnappschuss
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: 5 überraschende Begegnungen mit Knarbon in GO-Schnappschuss
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: 5 überraschende Begegnungen mit Glumanda in GO-Schnappschuss
 
@@ -71977,6 +72057,9 @@ TEXT: 5 überraschende Begegnungen mit Togetic in GO-Schnappschuss
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: 5 überraschende Begegnungen mit Karnimani in GO-Schnappschuss
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: 5 überraschende Begegnungen mit Geckarbor in GO-Schnappschuss
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: 5 überraschende Begegnungen mit Zapplardin in GO-Schnappschuss
@@ -80760,6 +80843,9 @@ TEXT: VERTEIDIGUNGSWECHSEL
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: Das Pokémon nimmt die Klingenform an, wenn es eine Lade-Attacke einsetzt und wechselt zur Schildform, wenn es einen Schutzschild einsetzt.
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: Wenn seine KP bei mindestens 25 % liegen, schließt sich dieses Pokémon zu einem Schwarm zusammen, um seine Kraft zu bündeln.
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: Wenn dieses Pokémon mindestens noch die Hälfte seiner KP hat, umhüllt die äußere Schicht seinen Körper und erhöht seinen Verteidigungs-Wert.
 
@@ -80774,6 +80860,9 @@ TEXT: Dieses Pokémon verwandelt sich, wenn es eine Lade-Attacke einsetzt. Im Ko
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: Klingenform
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: Schwarmform
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: Meteorform
@@ -88275,6 +88364,9 @@ TEXT: Entwickle ein Chaneira.
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: Mache einen Schnappschuss von {0} Chaneira.
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: Fange {0} Knarbon.
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: Setze {0} Lade-Attacken mit einem Team ein.
@@ -104088,6 +104180,9 @@ TEXT: Ein Sprung in der Zeit
 RESOURCE ID: quest_title_chansey
 TEXT: Jubel, Trubel, Heiterkeit
 
+RESOURCE ID: quest_title_charcadet
+TEXT: Geschichte zweier Flammen
+
 RESOURCE ID: quest_title_charmander
 TEXT: Community Day Classic mit Glumanda
 
@@ -104406,6 +104501,9 @@ TEXT: Freude Verbreiten
 RESOURCE ID: quest_title_totodile
 TEXT: Community Day Classic mit Karnimani
 
+RESOURCE ID: quest_title_treecko
+TEXT: Community Day Classic mit Geckarbor
+
 RESOURCE ID: quest_title_tynamo
 TEXT: Watt geht ab!
 
@@ -104642,6 +104740,15 @@ TEXT: Jubel, Trubel, Heiterkeit (3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: Jubel, Trubel, Heiterkeit (4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: Geschichte zweier Flammen (1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: Geschichte zweier Flammen (2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: Geschichte zweier Flammen (3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: Community Day Classic mit Glumanda (1/5)
@@ -107724,6 +107831,15 @@ TEXT: Community Day Classic mit Karnimani (2/3)
 RESOURCE ID: quest_title_totodile_2
 TEXT: Community Day Classic mit Karnimani (3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: Community Day Classic mit Geckarbor (1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: Community Day Classic mit Geckarbor (2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: Community Day Classic mit Geckarbor (3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: Watt geht ab! (1/4)
 
@@ -108161,6 +108277,9 @@ TEXT: Laufe {0} km beim Folgen von Routen.
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: Laufe {0} m beim Folgen von Routen.
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: Fange {0} Geckarbor.
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: Fange {0} Zapplardin.
@@ -124444,6 +124563,9 @@ TEXT: Wilde Bisasam erscheinen mit vermehrter Häufigkeit.
 RESOURCE ID: spawn_chansey
 TEXT: Wilde Chaneira erscheinen mit vermehrter Häufigkeit!
 
+RESOURCE ID: spawn_charcadet
+TEXT: Wilde Knarbon erscheinen mit vermehrter Häufigkeit!
+
 RESOURCE ID: spawn_charmander
 TEXT: Wilde Glumanda erscheinen mit vermehrter Häufigkeit.
 
@@ -124647,6 +124769,9 @@ TEXT: Wilde Togetic erscheinen mit vermehrter Häufigkeit!
 
 RESOURCE ID: spawn_totodile
 TEXT: Wilde Karnimani erscheinen mit vermehrter Häufigkeit!
+
+RESOURCE ID: spawn_treecko
+TEXT: Geckarbor erscheinen mit vermehrter Häufigkeit!
 
 RESOURCE ID: spawn_tynamo
 TEXT: Wilde Zapplardin erscheinen mit vermehrter Häufigkeit!
@@ -131284,6 +131409,12 @@ TEXT: <b>Enthaltene Belohnungen:</b>
 • Begegnungen mit Karnimani mit Spezialhintergrund
 • Und mehr!
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>Enthaltene Belohnungen:</b>
+• Hochwertige In-Game-Items wie 1 Premium-Kampf-Pass, 1 Lade-TM und Sonderbonbons
+• Begegnungen mit Geckarbor mit Spezialhintergrund
+• Und mehr!
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>Enthaltene Belohnungen:</b>
 • Begegnungen mit Dummisel
@@ -131809,6 +131940,9 @@ TEXT: Ticket für die Befristete Forschung „Strandrandale“ im Shop erhältli
 RESOURCE ID: ticket_beldum_cdc
 TEXT: Ticket für die Spezialforschung zum Community Day Classic mit Tanhel im Shop erhältlich
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: Ticket für die Spezialforschung zum Community Day mit Knarbon im Shop erhältlich
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: Ticket für das Spezialforschungs-Abenteuer „Community Day Classic mit Glumanda“ im Shop erhältlich
 
@@ -131939,6 +132073,9 @@ TEXT: Ticket für die Spezialforschung zum Community Day mit Forgita im Shop erh
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: Ticket für die Spezialforschung zum Community Day Classic mit Karnimani im Shop erhältlich
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: Ticket für die Spezialforschung zum Community Day Classic mit Geckarbor im Shop erhältlich
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: Ticket für die Befristete Forschung „Ultradimensions-Wunder“ im Shop erhältlich
@@ -136649,6 +136786,9 @@ TEXT: Du kannst keine Mega-Entwicklungs-Pokémon übertragen.
 RESOURCE ID: trash_cloak
 TEXT: Lumpenumhang
 
+RESOURCE ID: treecko_website_link
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">Website</a>.
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: Tricky Pokémon
 
@@ -139958,6 +140098,12 @@ TEXT: Festtage: Teil 1 (3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: Festtage: Teil 2
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: Befristete Forschung: Winter-Marathon
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: Winter-Marathon: Aufwärmen
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: Wintersonnenwende

@@ -1258,6 +1258,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GO membutuhkan izin lokasi agar dapat dimainkan. Buka pengaturan perangkat untuk mengaktifkan izin lokasi.
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: Silakan buat akun untuk anak melalui penyedia layanan login.
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: Pokémon yang muncul dari apel yang diketuk kemungkinan besar memiliki Item Evolusi Applin
 
@@ -18680,6 +18683,9 @@ TEXT: Evolusikan Steenee untuk mendapatkan Tsareena yang mempelajari Tendangan L
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: Evolusikan Chansey untuk mendapatkan Blissey yang mempelajari Serangan Spesial Wild Volt!
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: Evolusikan Charcadet untuk mendapatkan Armarouge yang mempelajari Meriam Zirah atau Ceruledge yang mempelajari Bilah Penyesalan!
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: Evolusikan Charmeleon untuk mendapatkan Charizard yang mempelajari Serangan Cepat Napas Naga dan Serangan Spesial Blast Burn!
 
@@ -18823,6 +18829,9 @@ TEXT: Evolusikan Togetic menjadi Togekiss yang mempelajari Serangan Spesial Bola
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: Evolusikan Croconaw untuk mendapatkan Feraligatr yang mempelajari Hydro Cannon!
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: Evolusikan Grovyle untuk mendapatkan Sceptile yang mempelajari Hard Plant!
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: Evolusikan Eelektrik untuk mendapatkan Eelektross yang mempelajari Volt Change!
@@ -20362,7 +20371,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: Dapatkan hingga 2 Tiket Raid gratis dengan memutar Disk Foto di Gym
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: Dapatkan hingga 2 Tiket Raid dengan memutar Disk Foto di Gym
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: Debu Bintang ×2 dari memenangkan Raid Ultra Beast
@@ -23508,6 +23517,24 @@ TEXT: GANTI KODEKU
 
 RESOURCE ID: change_your_code_message
 TEXT: Yakin ingin mengubah Kode Pelatih? Kamu tidak dapat menerima Permintaan Berteman lagi dengan Kode Pelatih saat ini. Perubahan ini tidak akan memengaruhi Daftar Teman yang sekarang.
+
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: Tiket Hari Komunitas Charcadet
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: Tiket untuk mengakses Penelitian Spesial: Hari Komunitas Charcadet Kisah Dua Nyala Api mulai 16 Januari 2027, pukul 14.00 waktu setempat, di mana pun kamu berada.
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: Tiket ini akan aktif secara otomatis pada 16 Januari dan memberimu akses ke Penelitian Spesial Kisah Dua Nyala Api, di mana pun kamu berada.
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>Termasuk Hadiah:</b>
+• Item Premium dalam game seperti Tiket Pertarungan Premium, MJ Super, dan Permen Langka
+• Pertemuan dengan Charcadet dengan Latar Belakang Spesial
+• Dan banyak lagi!
+
+RESOURCE ID: charcadet_website_link
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/communityday-january-2027-charcadet">situs web</a>.
 
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: TM Super tidak dapat digunakan pada Pokémon Bayangan.
@@ -28155,6 +28182,9 @@ TEXT: Hari Komunitas Klasik: Cyndaquil
 RESOURCE ID: community_day_chansey_event_name
 TEXT: Hari Komunitas: Chansey
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: Hari Komunitas: Charcadet
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: Hari Komunitas: Charmander
 
@@ -28463,6 +28493,9 @@ TEXT: Penelitian Terbatas Togetic
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: Hari Komunitas Klasik: Totodile
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: Hari Komunitas Klasik: Treecko
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: Hari Komunitas: Tynamo
@@ -39331,6 +39364,9 @@ TEXT: Tiket Hari Komunitas Klasik Ralts
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: Tiket Hari Komunitas Klasik Totodile
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: Tiket Hari Komunitas Klasik Treecko
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: Tiket Penelitian Berwaktu Premium: Hari Penetasan Cleffa
@@ -53367,6 +53403,9 @@ TEXT: Tiket untuk mengakses Penelitian Spesial Hari Komunitas Klasik Ralts mulai
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: Tiket untuk mengakses Penelitian Spesial Hari Komunitas Klasik: Totodile pada 22 Maret, mulai pukul 14.00 waktu setempat, di mana pun kamu berada.
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: Tiket untuk mengakses Penelitian Spesial Hari Komunitas Klasik Treecko mulai 2 Januari, mulai pukul 14.00 waktu setempat, di mana pun kamu berada.
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: Tiket untuk mengakses Penelitian Spesial Hari Komunitas: Chansey pada 4 Februari 2024, mulai pukul 14.00 hingga 17.00 waktu setempat, di mana pun kamu berada.
 
@@ -53765,6 +53804,9 @@ TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke Penelitian Spe
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke Penelitian Spesial Hari Komunitas Klasik Totodile pada 22 Maret, di mana pun kamu berada.
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: Tiket ini akan aktif secara otomatis pada 2 Januari dan memberimu akses ke Penelitian Spesial Hari Komunitas Klasik Treecko, di mana pun kamu berada.
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke Penelitian Berwaktu Premium Hari Penelitian Fosil pada 2 Agustus, di mana pun kamu berada.
@@ -54873,6 +54915,9 @@ TEXT: Bola yang sangat efektif untuk menangkap Pokémon. Bola ini hanya tersedia
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: Bola Safari GO
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: Pertemuan dengan Clobbopus
 
 RESOURCE ID: item_x_attack_desc
 TEXT: TAK TERDEFINISI
@@ -58385,6 +58430,15 @@ TEXT: Tiket GO Luks: Surga Tropis + 6 Rank
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: Tiket GO Luks: Surga Tropis
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: Tiket GO: Maraton Musim Dingin
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: Tiket GO Luks: Maraton Musim Dingin + 6 Rank
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: Tiket GO Luks: Maraton Musim Dingin
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: Energi Mega ×5 saat menjelajah bersama Slowpoke, Slowbro, atau Slowking sebagai partnermu setelah melakukan Evolusi Mega pada Slowbro setidaknya satu kali
 
@@ -58448,6 +58502,23 @@ TEXT: Beli Tiket GO Luks: Event Selebrasi Kolaborasi untuk membuka hadiah beriku
 • Pertemuan dengan Incineroar
 • Pertemuan dengan Pokémon bertema event
 • MJ Super Elite
+• Permen Langka XL
+• Dan masih banyak lagi!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">situs web</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: 5 Januari – 11 Januari
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: Dapatkan hadiah tambahan dan buka <b>Pertemuan dengan Clobbopus</b> di Rank 30!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: Beli Tiket GO Luks: Maraton Musim Dingin untuk membuka hadiah berikut!
+
+• Mesin Penetas Super
+• Pertemuan dengan Pokémon bertema event
 • Permen Langka XL
 • Dan masih banyak lagi!
 
@@ -61201,10 +61272,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for id-ID
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for id-ID
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR
@@ -63134,6 +63205,12 @@ TEXT: Tebasan Bersujud
 
 RESOURCE ID: move_name_0616
 TEXT: Rendam
+
+RESOURCE ID: move_name_0617
+TEXT: Meriam Zirah
+
+RESOURCE ID: move_name_0618
+TEXT: Bilah Penyesalan
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -66946,7 +67023,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: Label harus diberi nama.
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: TIDAK, KEMBALI KE PENGATURAN
 
 RESOURCE ID: no_usable_items_error
 TEXT: Tidak ada alat yang bisa digunakan
@@ -68868,6 +68945,9 @@ TEXT: 5 pertemuan kejutan dengan Bulbasaur di Potret GO
 RESOURCE ID: photobomb_five_chansey
 TEXT: 5 pertemuan kejutan dengan Chansey di Foto GO
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: 5 pertemuan kejutan dengan Charcadet di Foto GO
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: 5 pertemuan kejutan dengan Charmander di Potret GO
 
@@ -69068,6 +69148,9 @@ TEXT: 5 pertemuan kejutan dengan Togetic di Foto GO
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: 5 pertemuan kejutan dengan Totodile di Foto GO
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: 5 pertemuan kejutan dengan Treecko di Foto GO
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: 5 pertemuan kejutan dengan Tynamo di Foto GO
@@ -77802,6 +77885,9 @@ TEXT: PERTAHANAN BERUBAH
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: Pokémon ini berubah menjadi Bentuk Pedang ketika ia menggunakan Jurus Super dan berubah menjadi Bentuk Perisai ketika ia menggunakan Perisai.
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: Saat HP-nya 25% atau lebih, Pokémon ini akan berkumpul dan menyatukan kekuatannya.
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: Saat HP-nya setengah atau lebih, cangkang luar Pokémon ini melapisi intinya dan meningkatkan Pertahanannya.
 
@@ -77816,6 +77902,9 @@ TEXT: Pokémon ini akan berganti wujud saat menggunakan Jurus Super. Dalam Pola 
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: Bentuk Pedang
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: Wujud Menggerombol
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: Wujud Meteor
@@ -85306,6 +85395,9 @@ TEXT: Evolusikan Chansey
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: Ambil {0} foto Chansey
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: Tangkap {0} Charcadet
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: Gunakan {0} Serangan Spesial saat tergabung di Grup
@@ -101035,6 +101127,9 @@ TEXT: Riak dalam Waktu
 RESOURCE ID: quest_title_chansey
 TEXT: Wujud Kebahagiaan
 
+RESOURCE ID: quest_title_charcadet
+TEXT: Kisah Dua Nyala Api
+
 RESOURCE ID: quest_title_charmander
 TEXT: Hari Komunitas Klasik: Charmander
 
@@ -101353,6 +101448,9 @@ TEXT: Sebarkan Kebahagiaan
 RESOURCE ID: quest_title_totodile
 TEXT: Hari Komunitas Klasik: Totodile
 
+RESOURCE ID: quest_title_treecko
+TEXT: Hari Komunitas Klasik: Treecko
+
 RESOURCE ID: quest_title_tynamo
 TEXT: Kabar Listerik
 
@@ -101589,6 +101687,15 @@ TEXT: Wujud Kebahagiaan (3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: Wujud Kebahagiaan (4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: Kisah Dua Nyala Api (1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: Kisah Dua Nyala Api (2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: Kisah Dua Nyala Api (3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: Hari Komunitas Klasik: Charmander (1/4)
@@ -104671,6 +104778,15 @@ TEXT: Hari Komunitas Klasik: Totodile (2/3)
 RESOURCE ID: quest_title_totodile_2
 TEXT: Hari Komunitas Klasik: Totodile (3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: Hari Komunitas Klasik: Treecko (1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: Hari Komunitas Klasik: Treecko (2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: Hari Komunitas Klasik: Treecko (3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: Kabar Listerik (1/4)
 
@@ -105108,6 +105224,9 @@ TEXT: Jalan {0} km saat menjelajahi Rute
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: Jalan {0} m saat menjelajahi Rute
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: Tangkap {0} Treecko
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: Tangkap {0} Tynamo
@@ -121324,6 +121443,9 @@ TEXT: Lebih banyak Bulbasaur yang muncul di alam liar
 RESOURCE ID: spawn_chansey
 TEXT: Lebih banyak Chansey yang muncul di alam liar!
 
+RESOURCE ID: spawn_charcadet
+TEXT: Lebih banyak Charcadet yang muncul di alam liar!
+
 RESOURCE ID: spawn_charmander
 TEXT: Lebih banyak Charmander yang muncul di alam liar
 
@@ -121527,6 +121649,9 @@ TEXT: Lebih banyak Togetic yang muncul di alam liar!
 
 RESOURCE ID: spawn_totodile
 TEXT: Lebih banyak Totodile yang muncul di alam liar!
+
+RESOURCE ID: spawn_treecko
+TEXT: Lebih banyak Treecko muncul di alam liar!
 
 RESOURCE ID: spawn_tynamo
 TEXT: Lebih banyak Tynamo yang muncul di alam liar!
@@ -128154,6 +128279,12 @@ TEXT: <b>Termasuk Hadiah:</b>
 • Pertemuan dengan Totodile, dengan Latar Belakang Spesial
 • Dan banyak lagi!
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>Termasuk Hadiah:</b>
+• Item Premium dalam game seperti Tiket Pertarungan Premium, MJ Super, dan Permen Langka
+• Pertemuan dengan Treecko dengan Latar Belakang Spesial
+• Dan banyak lagi!
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>Termasuk hadiah:</b>
 • Pertemuan dengan Dunsparce
@@ -128678,6 +128809,9 @@ TEXT: Tiket untuk Penelitian Berwaktu: Pesta Pantai tersedia di toko
 RESOURCE ID: ticket_beldum_cdc
 TEXT: Tiket untuk cerita Penelitian Spesial Hari Komunitas Klasik Beldum tersedia di toko
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: Tiket untuk Penelitian Spesial Hari Komunitas Charcadet tersedia di toko
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: Tiket untuk cerita Penelitian Spesial: Hari Komunitas Klasik Charmander tersedia di toko
 
@@ -128808,6 +128942,9 @@ TEXT: Tiket untuk Penelitian Spesial Hari Komunitas Tinkatink tersedia di toko
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: Tiket untuk Penelitian Spesial Hari Komunitas Klasik Totodile tersedia di toko
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: Tiket untuk Penelitian Spesial Hari Komunitas Klasik Treecko tersedia di toko
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: Tiket untuk Penelitian Berwaktu Keajaiban Ruang Ultra tersedia di toko
@@ -133490,6 +133627,9 @@ TEXT: Tidak dapat mengirim Pokémon Evolusi Mega.
 RESOURCE ID: trash_cloak
 TEXT: Jubah Sampah
 
+RESOURCE ID: treecko_website_link
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">situs web</a>.
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: Pokémon Penuh Trik
 
@@ -136784,6 +136924,12 @@ TEXT: Liburan Bag. 1 (3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: Liburan Bag. 2
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: Penelitian Berwaktu Maraton Musim Dingin
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: Maraton Musim Dingin: Pemanasan
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: Solstis Musim Dingin

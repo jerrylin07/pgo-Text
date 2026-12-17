@@ -1298,6 +1298,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: โปเกมอนโกจำเป็นต้องได้รับการยินยอมในการเข้าถึงพิกัดของคุณสำหรับการเล่นเกม ไปที่การตั้งค่าอุปกรณ์ของคุณเพื่อเปิดการเข้าถึงพิกัด
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: กรุณาสร้างบัญชีเด็กโดยใช้วิธีล็อกอินที่ต้องการ
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: โปเกมอนที่ปรากฏตัวหลังแตะแอปเปิลมีโอกาสที่จะถือแอปเปิลสำหรับวิวัฒนาการคาจิชชูเพิ่มขึ้น
 
@@ -3156,7 +3159,7 @@ RESOURCE ID: avatar_f_gloves_acetrainersm_0_bundle_icon
 TEXT: ถุงมือมือโปร
 
 RESOURCE ID: avatar_f_gloves_battlegirl_bundle_icon
-TEXT: ถุงมือแบตเทิลเกิร์ล
+TEXT: ถุงมือสาวน้อยนักสู้
 
 RESOURCE ID: avatar_f_gloves_bea_00_bundle_icon
 TEXT: ถุงมือสไตล์ไซโต
@@ -3811,7 +3814,7 @@ RESOURCE ID: avatar_f_pants_backpacker_0_bundle_icon
 TEXT: กางเกงสามส่วนแบ็กแพ็กเกอร์
 
 RESOURCE ID: avatar_f_pants_battlegirl_bundle_icon
-TEXT: กางเกงขาสั้นแบตเทิลเกิร์ล
+TEXT: กางเกงขาสั้นสาวน้อยนักสู้
 
 RESOURCE ID: avatar_f_pants_bounsweetitems_00_bundle_icon
 TEXT: ท่อนล่างอมาโจ
@@ -4081,7 +4084,7 @@ RESOURCE ID: avatar_f_shirt_ballguy_00_bundle_icon
 TEXT: เซ็ตบอลกาย
 
 RESOURCE ID: avatar_f_shirt_battlegirl_bundle_icon
-TEXT: เสื้อกล้ามแบตเทิลเกิร์ล
+TEXT: เสื้อกล้ามสาวน้อยนักสู้
 
 RESOURCE ID: avatar_f_shirt_bea_00_bundle_icon
 TEXT: ชุดสไตล์ไซโต
@@ -4858,7 +4861,7 @@ RESOURCE ID: avatar_f_shoes_backpacker_0_bundle_icon
 TEXT: รองเท้าแบ็กแพ็กเกอร์
 
 RESOURCE ID: avatar_f_shoes_battlegirl_bundle_icon
-TEXT: รองเท้าแบตเทิลเกิร์ล
+TEXT: รองเท้าสาวน้อยนักสู้
 
 RESOURCE ID: avatar_f_shoes_bwn_00_bundle_icon
 TEXT: รองเท้าสไตล์เอ็น
@@ -8544,7 +8547,7 @@ RESOURCE ID: badge_battle_attack_won
 TEXT: ชนะยิมแบตเทิล {0} ครั้ง
 
 RESOURCE ID: badge_battle_attack_won_title
-TEXT: แบตเทิลเกิร์ล
+TEXT: สาวน้อยนักสู้
 
 RESOURCE ID: badge_battle_attack_won_value_format
 TEXT: N0
@@ -13095,7 +13098,7 @@ RESOURCE ID: badge_legendary_battle_won
 TEXT: ชนะการตีบอสในตำนาน {0} ครั้ง
 
 RESOURCE ID: badge_legendary_battle_won_title
-TEXT: แบตเทิลเลเจนด์
+TEXT: นักสู้ในตำนาน
 
 RESOURCE ID: badge_legendary_battle_won_value_format
 TEXT: N0
@@ -15351,7 +15354,7 @@ RESOURCE ID: badge_type_water
 TEXT: จับโปเกมอนประเภทน้ำ {0} ตัว
 
 RESOURCE ID: badge_type_bug_title
-TEXT: นักจับแมลง
+TEXT: เด็กหนุ่มจับแมลง
 
 RESOURCE ID: badge_type_bug_value_format
 TEXT: N0
@@ -15363,7 +15366,7 @@ RESOURCE ID: badge_type_dark_value_format
 TEXT: N0
 
 RESOURCE ID: badge_type_dragon_title
-TEXT: ผู้สยบมังกร
+TEXT: ผู้ใช้มังกร
 
 RESOURCE ID: badge_type_dragon_value_format
 TEXT: N0
@@ -18696,7 +18699,7 @@ TEXT: ไม่ว่าผลของการต่อสู้ในคร�
 RESOURCE ID: blanche_incident_combat_quote__male_speaker
 TEXT: ไม่ว่าผลของการต่อสู้ในครั้งนี้จะเป็นอย่างไร
 ก็จะเป็นประโยชน์ในภายหลัง
-หวังว่าพวกเราทั้งคู่จะได้สู้กันอย่างเต็มที่ มาเร่ิมกันเลย
+หวังว่าพวกเราทั้งคู่จะได้สู้กันอย่างเต็มที่ มาเริ่มกันเลย
 
 RESOURCE ID: blanche_incident_defeat__female_speaker
 TEXT: อืม
@@ -18998,6 +19001,9 @@ TEXT: วิวัฒนาการอมามาอิโกะเป็น�
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: วิวัฒนาการลัคกีเป็นแฮปปีนาสที่รู้ท่าโจมตีชาร์จ "ไวลด์โวลต์"
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: วิวัฒนาการคาร์โบเป็นกุเร็นอาร์มาที่รู้ท่าโจมตีชาร์จ "ปืนใหญ่เกราะ" หรือโซเบลดส์ที่รู้ท่าโจมตีชาร์จ "ดาบแห่งอาลัย"
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: วิวัฒนาการลิซาร์โดะเป็นลิซาร์ดอนที่รู้ท่าโจมตีเร็ว "ลมหายใจมังกร" และท่าโจมตีชาร์จ "บลาสท์เบิร์น"
 
@@ -19141,6 +19147,9 @@ TEXT: วิวัฒนาการโทเกชิกเป็นโทเ�
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: วิวัฒนาการอัลลิเกตเป็นออไดล์ที่รู้ท่าโจมตีชาร์จ "ไฮโดรแคนนอน"
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: วิวัฒนาการจุปไทล์เป็นจูไคน์ที่รู้ท่าโจมตีชาร์จ "ฮาร์ดแพลนท์"
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: วิวัฒนาการชิบิบีลเป็นชิบิรูดอนที่รู้ท่าโจมตีเร็ว "โวลต์เชนจ์"
@@ -20687,7 +20696,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: รับบัตรตีบอสฟรีสูงสุด 2 ใบด้วยการหมุนแผ่นภาพที่ยิม
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: รับบัตรตีบอสสูงสุด 2 ใบด้วยการหมุนแผ่นภาพที่ยิม
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2× สตาร์ดัสต์จากการชนะตีบอสอัลตร้าบีสต์
@@ -26234,6 +26243,31 @@ TEXT: คุณแน่ใจหรือไม่ว่าจะเปลี�
 การเปลี่ยนแปลงนี้จะไม่มีผลกับรายชื่อ
 เพื่อนที่มีอยู่แล้ว
 
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: ตั๋วคาร์โบคอมมิวนิตี้เดย์
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ "ตำนานแห่งสองเปลวเพลิง"
+คาร์โบคอมมิวนิตี้เดย์
+ในวันที่ 16 มกราคม เวลา 14:00 น.
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ "ตำนานแห่งสองเปลวเพลิง"
+ในวันที่ 16 มกราคม
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>รางวัลที่จะได้รับ:</b>
+- ไอเท็มภายในเกม เช่น บัตรแบตเทิลพรีเมียม
+TM ท่าชาร์จ และลูกอมประหลาด
+- การเผชิญหน้ากับคาร์โบที่มีพื้นหลังพิเศษ
+และอื่น ๆ
+
+RESOURCE ID: charcadet_website_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/communityday-january-2027-charcadet">เว็บไซต์</a>นี้
+
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: TM ท่าชาร์จไม่สามารถใช้กับโปเกมอนชาโดว์ได้
 
@@ -30897,6 +30931,9 @@ TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): 
 RESOURCE ID: community_day_chansey_event_name
 TEXT: คอมมิวนิตี้เดย์: ลัคกี
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: คอมมิวนิตี้เดย์: คาร์โบ
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: คอมมิวนิตี้เดย์ : ฮิโตคาเงะ
 
@@ -31205,6 +31242,9 @@ TEXT: งานวิจัยแบบจำกัดเวลาของโ�
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): วานิโนโกะ
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): คิโมริ
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: คอมมิวนิตี้เดย์: ชิบิชิราซึ
@@ -37082,7 +37122,7 @@ RESOURCE ID: f_glasses_lv40glasses_00_bundle_icon
 TEXT: แว่นตาเลเวล 41
 
 RESOURCE ID: f_gloves_battlegirl_bundle_icon
-TEXT: ถุงมือแบตเทิลเกิร์ล
+TEXT: ถุงมือสาวน้อยนักสู้
 
 RESOURCE ID: f_hat_gyaradoscap_00_bundle_icon
 TEXT: หมวกเกียราดอส
@@ -37100,13 +37140,13 @@ RESOURCE ID: f_hat_ultra_bundle_icon
 TEXT: หมวกอัลตร้ามูน
 
 RESOURCE ID: f_pants_battlegirl_bundle_icon
-TEXT: กางเกงขาสั้นแบตเทิลเกิร์ล
+TEXT: กางเกงขาสั้นสาวน้อยนักสู้
 
 RESOURCE ID: f_pants_ultra_bundle_icon
 TEXT: กางเกงขาสั้นอัลตร้ามูน
 
 RESOURCE ID: f_shirt_battlegirl_bundle_icon
-TEXT: เสื้อกล้ามแบตเทิลเกิร์ล
+TEXT: เสื้อกล้ามสาวน้อยนักสู้
 
 RESOURCE ID: f_shirt_holifestival2021black_00_bundle_icon
 TEXT: Festival of Colors T-Shirt
@@ -37154,7 +37194,7 @@ RESOURCE ID: f_shirt_wcs2024championshipshirt-white_00_bundle_icon
 TEXT: เสื้อยืด WCS 2024 (สีขาว)
 
 RESOURCE ID: f_shoes_battlegirl_bundle_icon
-TEXT: รองเท้าแบตเทิลเกิร์ล
+TEXT: รองเท้าสาวน้อยนักสู้
 
 RESOURCE ID: f_shoes_coolboots_0
 TEXT: รองเท้าบู๊ตเลเวล 49
@@ -42750,6 +42790,9 @@ TEXT: ตั๋ว "ราลทซ์คอมมิวนิตี้เดย
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: ตั๋ว "วานิโนโกะคอมมิวนิตี้เดย์ (รีเทิร์น)"
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: ตั๋ว "คิโมริคอมมิวนิตี้เดย์ (รีเทิร์น)"
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: ตั๋วงานวิจัยแบบจำกัดเวลาพรีเมียม: วันฟักไข่ปี
@@ -59695,6 +59738,12 @@ TEXT: ตั๋วสำหรับเข้าร่วมงานวิจ�
 ในวันที่ 22 มีนาคม 2025 14:00 น.
 ตามเวลาท้องถิ่นทั่วโลก
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ
+คิโมริคอมมิวนิตี้เดย์ (รีเทิร์น)
+ในวันที่ 2 มกราคม 2027 14:00 น.
+ตามเวลาท้องถิ่นทั่วโลก
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ
 ลัคกีคอมมิวนิตี้เดย์
@@ -60424,6 +60473,13 @@ RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ
 วานิโนโกะคอมมิวนิตี้เดย์ (รีเทิร์น)
 ในวันที่ 22 มีนาคม
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: ตั๋วสำหรับเข้าร่วมงานวิจัยพิเศษ
+คิโมริคอมมิวนิตี้เดย์ (รีเทิร์น)
+ในวันที่ 2 มกราคม
 คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
 ตามเวลาท้องถิ่นทั่วโลก
 
@@ -61851,6 +61907,9 @@ TEXT: บอลสำหรับจับโปเกมอนที่มี�
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: ซาฟารีบอล GO
 
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: เผชิญหน้ากับทาทักโกะ
+
 RESOURCE ID: item_x_attack_desc
 TEXT: UNDEFINED
 
@@ -63212,7 +63271,7 @@ RESOURCE ID: limited_research_accelgor
 TEXT: งานวิจัยแบบจำกัดเวลาของอกิลดา
 
 RESOURCE ID: limited_research_aegislash
-TEXT: Aegislash Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของกิลการ์ด
 
 RESOURCE ID: limited_research_aerodactyl
 TEXT: งานวิจัยแบบจำกัดเวลาของพเทอรา
@@ -63233,7 +63292,7 @@ RESOURCE ID: limited_research_altaria
 TEXT: งานวิจัยแบบจำกัดเวลาของทิลทาลิส
 
 RESOURCE ID: limited_research_amaura
-TEXT: Amaura Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของอมารุส
 
 RESOURCE ID: limited_research_ambipom
 TEXT: งานวิจัยแบบจำกัดเวลาของเอเทโบธ
@@ -63269,7 +63328,7 @@ RESOURCE ID: limited_research_armaldo
 TEXT: งานวิจัยแบบจำกัดเวลาของอามัลโด
 
 RESOURCE ID: limited_research_aromatisse
-TEXT: Aromatisse Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเฟรฟุวัน
 
 RESOURCE ID: limited_research_aron
 TEXT: งานวิจัยแบบจำกัดเวลาของโคโคโดรา
@@ -63281,10 +63340,10 @@ RESOURCE ID: limited_research_audino
 TEXT: งานวิจัยแบบจำกัดเวลาของทาบุนเนะ
 
 RESOURCE ID: limited_research_aurorus
-TEXT: Aurorus Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของอมารูรูกา
 
 RESOURCE ID: limited_research_avalugg
-TEXT: Avalugg Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเครเบส
 
 RESOURCE ID: limited_research_axew
 TEXT: งานวิจัยแบบจำกัดเวลาของคิบาโกะ
@@ -63308,7 +63367,7 @@ RESOURCE ID: limited_research_banette
 TEXT: งานวิจัยแบบจำกัดเวลาของจุปเป็ตตะ
 
 RESOURCE ID: limited_research_barbaracle
-TEXT: Barbaracle Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของกาเมโนเดส
 
 RESOURCE ID: limited_research_barboach
 TEXT: งานวิจัยแบบจำกัดเวลาของโดโจทช์
@@ -63344,7 +63403,7 @@ RESOURCE ID: limited_research_bellsprout
 TEXT: งานวิจัยแบบจำกัดเวลาของมาดาซึโบมิ
 
 RESOURCE ID: limited_research_bergmite
-TEXT: Bergmite Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของคาจิคอล
 
 RESOURCE ID: limited_research_bibarel
 TEXT: งานวิจัยแบบจำกัดเวลาของบีดารุ
@@ -63353,7 +63412,7 @@ RESOURCE ID: limited_research_bidoof
 TEXT: งานวิจัยแบบจำกัดเวลาของบิปปา
 
 RESOURCE ID: limited_research_binacle
-TEXT: Binacle Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของคาเมเทเทะ
 
 RESOURCE ID: limited_research_bisharp
 TEXT: งานวิจัยแบบจำกัดเวลาของคิริคิซัน
@@ -63425,7 +63484,7 @@ RESOURCE ID: limited_research_camerupt
 TEXT: งานวิจัยแบบจำกัดเวลาของบาคูดา
 
 RESOURCE ID: limited_research_carbink
-TEXT: Carbink Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเมเลซี
 
 RESOURCE ID: limited_research_carnivine
 TEXT: งานวิจัยแบบจำกัดเวลาของมัสคิปปา
@@ -63500,10 +63559,10 @@ RESOURCE ID: limited_research_clamperl
 TEXT: งานวิจัยแบบจำกัดเวลาของปาลูลุ
 
 RESOURCE ID: limited_research_clauncher
-TEXT: Clauncher Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของอุเด็ปโป
 
 RESOURCE ID: limited_research_clawitzer
-TEXT: Clawitzer Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของบลอสเตอร์
 
 RESOURCE ID: limited_research_claydol
 TEXT: งานวิจัยแบบจำกัดเวลาของเนนดอลล์
@@ -63620,7 +63679,7 @@ RESOURCE ID: limited_research_dialga
 TEXT: งานวิจัยแบบจำกัดเวลาของดีอัลกา
 
 RESOURCE ID: limited_research_diancie
-TEXT: Diancie Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของดีแอนซี
 
 RESOURCE ID: limited_research_diggersby
 TEXT: งานวิจัยแบบจำกัดเวลาของโฮรุโด
@@ -63641,10 +63700,10 @@ RESOURCE ID: limited_research_donphan
 TEXT: งานวิจัยแบบจำกัดเวลาของดอนแฟน
 
 RESOURCE ID: limited_research_doublade
-TEXT: Doublade Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของนิดังกิล
 
 RESOURCE ID: limited_research_dragalge
-TEXT: Dragalge Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของดรามิโดโร
 
 RESOURCE ID: limited_research_dragonair
 TEXT: งานวิจัยแบบจำกัดเวลาของฮาคุริว
@@ -63809,10 +63868,10 @@ RESOURCE ID: limited_research_floatzel
 TEXT: งานวิจัยแบบจำกัดเวลาของโฟลเซล
 
 RESOURCE ID: limited_research_floette
-TEXT: Floette Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของฟลาเอตเต
 
 RESOURCE ID: limited_research_florges
-TEXT: Florges Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของฟลาเจส
 
 RESOURCE ID: limited_research_flygon
 TEXT: งานวิจัยแบบจำกัดเวลาของฟลายกอน
@@ -63839,7 +63898,7 @@ RESOURCE ID: limited_research_froslass
 TEXT: งานวิจัยแบบจำกัดเวลาของยูกิเมโนโกะ
 
 RESOURCE ID: limited_research_furfrou
-TEXT: Furfrou Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของทริมเมียน
 
 RESOURCE ID: limited_research_furret
 TEXT: งานวิจัยแบบจำกัดเวลาของโอโอทาจิ
@@ -63908,7 +63967,7 @@ RESOURCE ID: limited_research_gloom
 TEXT: งานวิจัยแบบจำกัดเวลาของคุไซฮานะ
 
 RESOURCE ID: limited_research_gogoat
-TEXT: Gogoat Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของโกโกท
 
 RESOURCE ID: limited_research_golbat
 TEXT: งานวิจัยแบบจำกัดเวลาของโกลแบท
@@ -63929,7 +63988,7 @@ RESOURCE ID: limited_research_golurk
 TEXT: งานวิจัยแบบจำกัดเวลาของโกลูก
 
 RESOURCE ID: limited_research_goodra
-TEXT: Goodra Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของนูเมลกอน
 
 RESOURCE ID: limited_research_goomy
 TEXT: งานวิจัยแบบจำกัดเวลาของนูเมรา
@@ -63947,7 +64006,7 @@ RESOURCE ID: limited_research_gothorita
 TEXT: งานวิจัยแบบจำกัดเวลาของโกธิมิรุ
 
 RESOURCE ID: limited_research_gourgeist
-TEXT: Gourgeist Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของพัมพ์จิน
 
 RESOURCE ID: limited_research_granbull
 TEXT: งานวิจัยแบบจำกัดเวลาของแกรนบูล
@@ -63995,7 +64054,7 @@ RESOURCE ID: limited_research_haunter
 TEXT: งานวิจัยแบบจำกัดเวลาของโกสท์
 
 RESOURCE ID: limited_research_hawlucha
-TEXT: Hawlucha Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของลูจาบูล
 
 RESOURCE ID: limited_research_haxorus
 TEXT: งานวิจัยแบบจำกัดเวลาของโอโนโนคุส
@@ -64007,10 +64066,10 @@ RESOURCE ID: limited_research_heatran
 TEXT: งานวิจัยแบบจำกัดเวลาของฮีดราน
 
 RESOURCE ID: limited_research_heliolisk
-TEXT: Heliolisk Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเอเลซาร์ด
 
 RESOURCE ID: limited_research_helioptile
-TEXT: Helioptile Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเอลิคิเทล
 
 RESOURCE ID: limited_research_heracross
 TEXT: งานวิจัยแบบจำกัดเวลาของเฮราครอส
@@ -64040,10 +64099,10 @@ RESOURCE ID: limited_research_honchkrow
 TEXT: งานวิจัยแบบจำกัดเวลาของดอนคาราซึ
 
 RESOURCE ID: limited_research_honedge
-TEXT: Honedge Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของฮิโตทซึกิ
 
 RESOURCE ID: limited_research_hoopa
-TEXT: Hoopa Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของฮูปา
 
 RESOURCE ID: limited_research_hoothoot
 TEXT: งานวิจัยแบบจำกัดเวลาของโฮโฮ
@@ -64313,7 +64372,7 @@ RESOURCE ID: limited_research_makuhita
 TEXT: งานวิจัยแบบจำกัดเวลาของมาคุโนชิตะ
 
 RESOURCE ID: limited_research_malamar
-TEXT: Malamar Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของคาลามาเนโร
 
 RESOURCE ID: limited_research_mamoswine
 TEXT: งานวิจัยแบบจำกัดเวลาของแมมมู
@@ -64532,10 +64591,10 @@ RESOURCE ID: limited_research_palpitoad
 TEXT: งานวิจัยแบบจำกัดเวลาของกามาการุ
 
 RESOURCE ID: limited_research_pancham
-TEXT: Pancham Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของยันชัม
 
 RESOURCE ID: limited_research_pangoro
-TEXT: Pangoro Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของโกรอนดะ
 
 RESOURCE ID: limited_research_panpour
 TEXT: งานวิจัยแบบจำกัดเวลาของฮิยัปปุ
@@ -64571,7 +64630,7 @@ RESOURCE ID: limited_research_phanpy
 TEXT: งานวิจัยแบบจำกัดเวลาของโกมาโซ
 
 RESOURCE ID: limited_research_phantump
-TEXT: Phantump Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของโบคุเร
 
 RESOURCE ID: limited_research_phione
 TEXT: งานวิจัยแบบจำกัดเวลาของฟีโอเน
@@ -64652,7 +64711,7 @@ RESOURCE ID: limited_research_psyduck
 TEXT: งานวิจัยแบบจำกัดเวลาของโคดัก
 
 RESOURCE ID: limited_research_pumpkaboo
-TEXT: Pumpkaboo Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของบาเค็จจะ
 
 RESOURCE ID: limited_research_pupitar
 TEXT: งานวิจัยแบบจำกัดเวลาของซานากิราส
@@ -64889,7 +64948,7 @@ RESOURCE ID: limited_research_skarmory
 TEXT: งานวิจัยแบบจำกัดเวลาของแอร์มุโด
 
 RESOURCE ID: limited_research_skiddo
-TEXT: Skiddo Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเมเคิล
 
 RESOURCE ID: limited_research_skiploom
 TEXT: งานวิจัยแบบจำกัดเวลาของโพพ็อกโกะ
@@ -64901,7 +64960,7 @@ RESOURCE ID: limited_research_skorupi
 TEXT: งานวิจัยแบบจำกัดเวลาของสกอร์ปี
 
 RESOURCE ID: limited_research_skrelp
-TEXT: Skrelp Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของคูซูโม
 
 RESOURCE ID: limited_research_skuntank
 TEXT: งานวิจัยแบบจำกัดเวลาของสกาแทงค์
@@ -64913,7 +64972,7 @@ RESOURCE ID: limited_research_slakoth
 TEXT: งานวิจัยแบบจำกัดเวลาของนามาเคโร
 
 RESOURCE ID: limited_research_sliggoo
-TEXT: Sliggoo Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของนูเมล
 
 RESOURCE ID: limited_research_slowbro
 TEXT: งานวิจัยแบบจำกัดเวลาของยาโดรัน
@@ -64928,7 +64987,7 @@ RESOURCE ID: limited_research_slugma
 TEXT: งานวิจัยแบบจำกัดเวลาของมักแม็ก
 
 RESOURCE ID: limited_research_slurpuff
-TEXT: Slurpuff Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเพโรรีม
 
 RESOURCE ID: limited_research_smeargle
 TEXT: งานวิจัยแบบจำกัดเวลาของโดเบิล
@@ -64964,7 +65023,7 @@ RESOURCE ID: limited_research_spearow
 TEXT: งานวิจัยแบบจำกัดเวลาของโอนิสึซึเมะ
 
 RESOURCE ID: limited_research_spewpa
-TEXT: Spewpa Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของโคฟูไร
 
 RESOURCE ID: limited_research_spheal
 TEXT: งานวิจัยแบบจำกัดเวลาของทามาซาราชิ
@@ -64982,7 +65041,7 @@ RESOURCE ID: limited_research_spoink
 TEXT: งานวิจัยแบบจำกัดเวลาของบาเนบู
 
 RESOURCE ID: limited_research_spritzee
-TEXT: Spritzee Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของชูชูป
 
 RESOURCE ID: limited_research_squirtle
 TEXT: งานวิจัยแบบจำกัดเวลาของเซนิกาเมะ
@@ -65054,13 +65113,13 @@ RESOURCE ID: limited_research_swinub
 TEXT: งานวิจัยแบบจำกัดเวลาของอุริมู
 
 RESOURCE ID: limited_research_swirlix
-TEXT: Swirlix Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเพร็อพพัฟ
 
 RESOURCE ID: limited_research_swoobat
 TEXT: งานวิจัยแบบจำกัดเวลาของโคโคโรโมริ
 
 RESOURCE ID: limited_research_sylveon
-TEXT: Sylveon Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของนิมเฟีย
 
 RESOURCE ID: limited_research_taillow
 TEXT: งานวิจัยแบบจำกัดเวลาของสึบาเมะ
@@ -65141,7 +65200,7 @@ RESOURCE ID: limited_research_treecko
 TEXT: งานวิจัยแบบจำกัดเวลาของคิโมริ
 
 RESOURCE ID: limited_research_trevenant
-TEXT: Trevenant Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของโอร็อต
 
 RESOURCE ID: limited_research_tropius
 TEXT: งานวิจัยแบบจำกัดเวลาของโทรพิอุส
@@ -65165,13 +65224,13 @@ RESOURCE ID: limited_research_tyranitar
 TEXT: งานวิจัยแบบจำกัดเวลาของบันกิราส
 
 RESOURCE ID: limited_research_tyrantrum
-TEXT: Tyrantrum Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของกาจิโกรัส
 
 RESOURCE ID: limited_research_tyrogue
 TEXT: งานวิจัยแบบจำกัดเวลาของบัลกี
 
 RESOURCE ID: limited_research_tyrunt
-TEXT: Tyrunt Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของจิโกรัส
 
 RESOURCE ID: limited_research_umbreon
 TEXT: งานวิจัยแบบจำกัดเวลาของแบล็กกี
@@ -65234,13 +65293,13 @@ RESOURCE ID: limited_research_virizion
 TEXT: งานวิจัยแบบจำกัดเวลาของวิริซิออน
 
 RESOURCE ID: limited_research_vivillon
-TEXT: Vivillon Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของวิวิญอง
 
 RESOURCE ID: limited_research_volbeat
 TEXT: งานวิจัยแบบจำกัดเวลาของบารูบีท
 
 RESOURCE ID: limited_research_volcanion
-TEXT: Volcanion Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของโวลเคเนียน
 
 RESOURCE ID: limited_research_volcarona
 TEXT: งานวิจัยแบบจำกัดเวลาของอุลกามอธ
@@ -65321,7 +65380,7 @@ RESOURCE ID: limited_research_xatu
 TEXT: งานวิจัยแบบจำกัดเวลาของเนทิโอ
 
 RESOURCE ID: limited_research_xerneas
-TEXT: Xerneas Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของเซอเนียส
 
 RESOURCE ID: limited_research_yamask
 TEXT: งานวิจัยแบบจำกัดเวลาของเดซึมาซึ
@@ -65333,7 +65392,7 @@ RESOURCE ID: limited_research_yanmega
 TEXT: งานวิจัยแบบจำกัดเวลาของเมกกะยันมะ
 
 RESOURCE ID: limited_research_yveltal
-TEXT: Yveltal Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของอีเวลทอล
 
 RESOURCE ID: limited_research_zangoose
 TEXT: งานวิจัยแบบจำกัดเวลาของแซงกูส
@@ -65363,7 +65422,7 @@ RESOURCE ID: limited_research_zweilous
 TEXT: งานวิจัยแบบจำกัดเวลาของจิเฮด
 
 RESOURCE ID: limited_research_zygarde
-TEXT: Zygarde Limited Research
+TEXT: งานวิจัยแบบจำกัดเวลาของซีการ์ด
 
 RESOURCE ID: link_account_failed
 TEXT: ไม่สามารถเชื่อมต่อกับบัญชีนี้
@@ -65425,6 +65484,15 @@ TEXT: บัตรผ่าน GO Deluxe: สรวงสวรรค์เข�
 
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: บัตรผ่าน GO Deluxe: สรวงสวรรค์เขตร้อน
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: บัตรผ่าน GO: การเดินทางไกลช่วงฤดูหนาว
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: บัตรผ่าน GO Deluxe: การเดินทางไกลช่วงฤดูหนาว + 6 ระดับ
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: บัตรผ่าน GO Deluxe: การเดินทางไกลช่วงฤดูหนาว
 
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: 5× พลังงานเมก้าเมื่อสำรวจโดยมียาดง, ยาโดรัน หรือยาโดคิงเป็นคู่หู หลังจากวิวัฒนาการเมก้ายาโดรันอย่างน้อย 1 ครั้ง
@@ -65489,6 +65557,23 @@ TEXT: ซื้อบัตรผ่าน GO Deluxe: อีเวนต์ฉ�
 - การเผชิญหน้ากับกาโอกาเอ็น
 - การเผชิญหน้ากับโปเกมอนธีมอีเวนต์
 - TM ท่าชาร์จชั้นเลิศ
+- ลูกอมประหลาด XL
+- และอื่น ๆ
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">เว็บไซต์</a>นี้
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: 5 ถึง 11 มกราคม
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: รับรางวัลเพิ่มเติมและปลดล็อก<b>การเผชิญหน้ากับทาทักโกะ</b>ที่ระดับ 30!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: ซื้อบัตรผ่าน GO Deluxe: การเดินทางไกลช่วงฤดูหนาว เพื่อปลดล็อกรางวัลต่อไปนี้!
+
+- เครื่องฟักไข่ชั้นเยี่ยม
+- การเผชิญหน้ากับโปเกมอนธีมอีเวนต์
 - ลูกอมประหลาด XL
 - และอื่น ๆ
 
@@ -68544,10 +68629,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for th-TH
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for th-TH
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -70509,6 +70594,12 @@ TEXT: ขอขมาฟาดฟัน
 RESOURCE ID: move_name_0616
 TEXT: แช่น้ำ
 
+RESOURCE ID: move_name_0617
+TEXT: ปืนใหญ่เกราะ
+
+RESOURCE ID: move_name_0618
+TEXT: ดาบแห่งอาลัย
+
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
 
@@ -71265,7 +71356,7 @@ RESOURCE ID: n_gloves_acetrainersm_0_display_name
 TEXT: ถุงมือมือโปร
 
 RESOURCE ID: n_gloves_battlegirl_0_display_name
-TEXT: ถุงมือแบตเทิลเกิร์ล
+TEXT: ถุงมือสาวน้อยนักสู้
 
 RESOURCE ID: n_gloves_bea_0_display_name
 TEXT: ถุงมือสไตล์ไซโต
@@ -71947,7 +72038,7 @@ RESOURCE ID: n_pants_backpacker_b_0_display_name
 TEXT: กางเกงสามส่วนแบ็กแพ็กเกอร์ (2)
 
 RESOURCE ID: n_pants_battlegirl_0_display_name
-TEXT: กางเกงขาสั้นแบตเทิลเกิร์ล
+TEXT: กางเกงขาสั้นสาวน้อยนักสู้
 
 RESOURCE ID: n_pants_bounsweetitems_0_display_name
 TEXT: ท่อนล่างอมาโจ
@@ -72515,7 +72606,7 @@ RESOURCE ID: n_shirt_ballguy_0_display_name
 TEXT: เซ็ตบอลกาย
 
 RESOURCE ID: n_shirt_battlegirl_0_display_name
-TEXT: เสื้อกล้ามแบตเทิลเกิร์ล
+TEXT: เสื้อกล้ามสาวน้อยนักสู้
 
 RESOURCE ID: n_shirt_bea_a_0_display_name
 TEXT: ชุดสไตล์ไซโต (1)
@@ -73491,7 +73582,7 @@ RESOURCE ID: n_shoes_backpacker_b_0_display_name
 TEXT: รองเท้าแบ็กแพ็กเกอร์ (2)
 
 RESOURCE ID: n_shoes_battlegirl_0_display_name
-TEXT: รองเท้าแบตเทิลเกิร์ล
+TEXT: รองเท้าสาวน้อยนักสู้
 
 RESOURCE ID: n_shoes_brock_0_display_name
 TEXT: รองเท้าทาเคชิ
@@ -74378,7 +74469,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: แท็กต้องมีชื่อ
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: ไม่ ตั้งค่าปิดรับ
 
 RESOURCE ID: no_usable_items_error
 TEXT: ไม่มีไอเท็มที่ใช้ได้
@@ -76344,6 +76435,9 @@ TEXT: ฟุชิกิดาเนะแย่งซีนถ่ายรู�
 RESOURCE ID: photobomb_five_chansey
 TEXT: ลัคกีแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: คาร์โบแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: ฮิโตคาเงะแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
 
@@ -76544,6 +76638,9 @@ TEXT: โทเกชิกแย่งซีนถ่ายรูป 5 คร�
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: วานิโนโกะแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: คิโมริแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: ชิบิชิราซึแย่งซีนถ่ายรูปในโกสแนปช็อต 5 ครั้ง
@@ -87614,6 +87711,9 @@ TEXT: โปเกมอนตัวนี้จะเปลี่ยนเป�
 และเปลี่ยนเป็นฟอร์มโล่เมื่อใช้
 โล่ป้องกัน
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: เมื่อมี HP มากกว่าหรือเท่ากับ 25% จะรวมตัวกันเป็นฝูงเพื่อรวมพลังกัน
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: เมื่อมี HP ครึ่งนึงขึ้นไป เปลือกภายนอกจะห่อหุ้มแกนกลาง และพลังป้องกันจะเพิ่มขึ้น
 
@@ -87628,6 +87728,9 @@ TEXT: โปเกมอนตัวนี้จะมีรูปร่าง�
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: ฟอร์มดาบ
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: ร่างรวมฝูง
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: ร่างดาวตก
@@ -95335,6 +95438,9 @@ TEXT: วิวัฒนาการลัคกี
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: ถ่ายภาพลัคกี {0} ภาพ
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: จับคาร์โบ {0} ตัว
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: ใช้ท่าโจมตีชาร์จ {0} ครั้ง ระหว่างเล่นแบบปาร์ตี้
@@ -114194,6 +114300,9 @@ TEXT: ระลอกคลื่นในห้วงเวลา
 RESOURCE ID: quest_title_chansey
 TEXT: รูปร่างของความสุข
 
+RESOURCE ID: quest_title_charcadet
+TEXT: ตำนานแห่งสองเปลวเพลิง
+
 RESOURCE ID: quest_title_charmander
 TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): ฮิโตคาเงะ
 
@@ -114512,6 +114621,9 @@ TEXT: เผื่อแผ่ความสุข
 RESOURCE ID: quest_title_totodile
 TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): วานิโนโกะ
 
+RESOURCE ID: quest_title_treecko
+TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): คิโมริ
+
 RESOURCE ID: quest_title_tynamo
 TEXT: เต็มแรงวัตต์
 
@@ -114748,6 +114860,15 @@ TEXT: รูปร่างของความสุข (3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: รูปร่างของความสุข (4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: ตำนานแห่งสองเปลวเพลิง (1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: ตำนานแห่งสองเปลวเพลิง (2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: ตำนานแห่งสองเปลวเพลิง (3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): ฮิโตคาเงะ (1/5)
@@ -118145,6 +118266,15 @@ TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): 
 RESOURCE ID: quest_title_totodile_2
 TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): วานิโนโกะ (3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): คิโมริ (1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): คิโมริ (2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: คอมมิวนิตี้เดย์ (รีเทิร์น): คิโมริ (3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: เต็มแรงวัตต์ (1/4)
 
@@ -118582,6 +118712,9 @@ TEXT: เดินตาม "เส้นทาง" {0} กม.
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: เดินตาม "เส้นทาง" {0} ม.
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: จับคิโมริ {0} ตัว
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: จับชิบิชิราซึ {0} ตัว
@@ -122068,7 +122201,7 @@ RESOURCE ID: raid_weekend_accelgor
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อกิลดา
 
 RESOURCE ID: raid_weekend_aegislash
-TEXT: Special Raid Weekend: Aegislash
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : กิลการ์ด
 
 RESOURCE ID: raid_weekend_aerodactyl
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : พเทอรา
@@ -122089,7 +122222,7 @@ RESOURCE ID: raid_weekend_altaria
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ทิลทาลิส
 
 RESOURCE ID: raid_weekend_amaura
-TEXT: Special Raid Weekend: Amaura
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อมารุส
 
 RESOURCE ID: raid_weekend_ambipom
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เอเทโบธ
@@ -122125,7 +122258,7 @@ RESOURCE ID: raid_weekend_armaldo
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อามัลโด
 
 RESOURCE ID: raid_weekend_aromatisse
-TEXT: Special Raid Weekend: Aromatisse
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เฟรฟุวัน
 
 RESOURCE ID: raid_weekend_aron
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โคโคโดรา
@@ -122137,10 +122270,10 @@ RESOURCE ID: raid_weekend_audino
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ทาบุนเนะ
 
 RESOURCE ID: raid_weekend_aurorus
-TEXT: Special Raid Weekend: Aurorus
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อมารูรูกา
 
 RESOURCE ID: raid_weekend_avalugg
-TEXT: Special Raid Weekend: Avalugg
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เครเบส
 
 RESOURCE ID: raid_weekend_axew
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คิบาโกะ
@@ -122164,7 +122297,7 @@ RESOURCE ID: raid_weekend_banette
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : จุปเป็ตตะ
 
 RESOURCE ID: raid_weekend_barbaracle
-TEXT: Special Raid Weekend: Barbaracle
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : กาเมโนเดส
 
 RESOURCE ID: raid_weekend_barboach
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โดโจทช์
@@ -122200,7 +122333,7 @@ RESOURCE ID: raid_weekend_bellsprout
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : มาดาซึโบมิ
 
 RESOURCE ID: raid_weekend_bergmite
-TEXT: Special Raid Weekend: Bergmite
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คาจิคอล
 
 RESOURCE ID: raid_weekend_bibarel
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บีดารุ
@@ -122209,7 +122342,7 @@ RESOURCE ID: raid_weekend_bidoof
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บิปปา
 
 RESOURCE ID: raid_weekend_binacle
-TEXT: Special Raid Weekend: Binacle
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คาเมเทเทะ
 
 RESOURCE ID: raid_weekend_bisharp
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คิริคิซัน
@@ -122281,7 +122414,7 @@ RESOURCE ID: raid_weekend_camerupt
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บาคูดา
 
 RESOURCE ID: raid_weekend_carbink
-TEXT: Special Raid Weekend: Carbink
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เมเลซี
 
 RESOURCE ID: raid_weekend_carnivine
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : มัสคิปปา
@@ -122356,10 +122489,10 @@ RESOURCE ID: raid_weekend_clamperl
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ปาลูลุ
 
 RESOURCE ID: raid_weekend_clauncher
-TEXT: Special Raid Weekend: Clauncher
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อุเด็ปโป
 
 RESOURCE ID: raid_weekend_clawitzer
-TEXT: Special Raid Weekend: Clawitzer
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บลอสเตอร์
 
 RESOURCE ID: raid_weekend_claydol
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เนนดอลล์
@@ -122476,7 +122609,7 @@ RESOURCE ID: raid_weekend_dialga
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ดีอัลกา
 
 RESOURCE ID: raid_weekend_diancie
-TEXT: Special Raid Weekend: Diancie
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ดีแอนซี
 
 RESOURCE ID: raid_weekend_diggersby
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โฮรุโด
@@ -122497,10 +122630,10 @@ RESOURCE ID: raid_weekend_donphan
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ดอนแฟน
 
 RESOURCE ID: raid_weekend_doublade
-TEXT: Special Raid Weekend: Doublade
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : นิดังกิล
 
 RESOURCE ID: raid_weekend_dragalge
-TEXT: Special Raid Weekend: Dragalge
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ดรามิโดโร
 
 RESOURCE ID: raid_weekend_dragonair
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฮาคุริว
@@ -122665,10 +122798,10 @@ RESOURCE ID: raid_weekend_floatzel
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โฟลเซล
 
 RESOURCE ID: raid_weekend_floette
-TEXT: Special Raid Weekend: Floette
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฟลาเอตเต
 
 RESOURCE ID: raid_weekend_florges
-TEXT: Special Raid Weekend: Florges
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฟลาเจส
 
 RESOURCE ID: raid_weekend_flygon
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฟลายกอน
@@ -122695,7 +122828,7 @@ RESOURCE ID: raid_weekend_froslass
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ยูกิเมโนโกะ
 
 RESOURCE ID: raid_weekend_furfrou
-TEXT: Special Raid Weekend: Furfrou
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ทริมเมียน
 
 RESOURCE ID: raid_weekend_furret
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โอโอทาจิ
@@ -122764,7 +122897,7 @@ RESOURCE ID: raid_weekend_gloom
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คุไซฮานะ
 
 RESOURCE ID: raid_weekend_gogoat
-TEXT: Special Raid Weekend: Gogoat
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกโกท
 
 RESOURCE ID: raid_weekend_golbat
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกลแบท
@@ -122785,7 +122918,7 @@ RESOURCE ID: raid_weekend_golurk
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกลูก
 
 RESOURCE ID: raid_weekend_goodra
-TEXT: Special Raid Weekend: Goodra
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : นูเมลกอน
 
 RESOURCE ID: raid_weekend_goomy
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : นูเมรา
@@ -122803,7 +122936,7 @@ RESOURCE ID: raid_weekend_gothorita
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกธิมิรุ
 
 RESOURCE ID: raid_weekend_gourgeist
-TEXT: Special Raid Weekend: Gourgeist
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : พัมพ์จิน
 
 RESOURCE ID: raid_weekend_granbull
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : แกรนบูล
@@ -122851,7 +122984,7 @@ RESOURCE ID: raid_weekend_haunter
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกสท์
 
 RESOURCE ID: raid_weekend_hawlucha
-TEXT: Special Raid Weekend: Hawlucha
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ลูจาบูล
 
 RESOURCE ID: raid_weekend_haxorus
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โอโนโนคุส
@@ -122863,10 +122996,10 @@ RESOURCE ID: raid_weekend_heatran
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฮีดราน
 
 RESOURCE ID: raid_weekend_heliolisk
-TEXT: Special Raid Weekend: Heliolisk
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เอเลซาร์ด
 
 RESOURCE ID: raid_weekend_helioptile
-TEXT: Special Raid Weekend: Helioptile
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เอลิคิเทล
 
 RESOURCE ID: raid_weekend_heracross
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เฮราครอส
@@ -122896,10 +123029,10 @@ RESOURCE ID: raid_weekend_honchkrow
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ดอนคาราซึ
 
 RESOURCE ID: raid_weekend_honedge
-TEXT: Special Raid Weekend: Honedge
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฮิโตทซึกิ
 
 RESOURCE ID: raid_weekend_hoopa
-TEXT: Special Raid Weekend: Hoopa
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฮูปา
 
 RESOURCE ID: raid_weekend_hoothoot
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โฮโฮ
@@ -122935,7 +123068,7 @@ RESOURCE ID: raid_weekend_infernape
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกคาซารุ
 
 RESOURCE ID: raid_weekend_inkay
-TEXT: Special Raid Weekend: Inkay
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : มาอีกะ
 
 RESOURCE ID: raid_weekend_ivysaur
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฟุชิกิโซ
@@ -123169,7 +123302,7 @@ RESOURCE ID: raid_weekend_makuhita
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : มาคุโนชิตะ
 
 RESOURCE ID: raid_weekend_malamar
-TEXT: Special Raid Weekend: Malamar
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คาลามาเนโร
 
 RESOURCE ID: raid_weekend_mamoswine
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : แมมมู
@@ -123385,10 +123518,10 @@ RESOURCE ID: raid_weekend_palpitoad
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : กามาการุ
 
 RESOURCE ID: raid_weekend_pancham
-TEXT: Special Raid Weekend: Pancham
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ยันชัม
 
 RESOURCE ID: raid_weekend_pangoro
-TEXT: Special Raid Weekend: Pangoro
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกรอนดะ
 
 RESOURCE ID: raid_weekend_panpour
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฮิยัปปุ
@@ -123424,7 +123557,7 @@ RESOURCE ID: raid_weekend_phanpy
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โกมาโซ
 
 RESOURCE ID: raid_weekend_phantump
-TEXT: Special Raid Weekend: Phantump
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โบคุเร
 
 RESOURCE ID: raid_weekend_phione
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ฟีโอเน
@@ -123505,7 +123638,7 @@ RESOURCE ID: raid_weekend_psyduck
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โคดัก
 
 RESOURCE ID: raid_weekend_pumpkaboo
-TEXT: Special Raid Weekend: Pumpkaboo
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บาเค็จจะ
 
 RESOURCE ID: raid_weekend_pupitar
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ซานากิราส
@@ -123631,7 +123764,7 @@ RESOURCE ID: raid_weekend_sawsbuck
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เมบูคิจิกะ
 
 RESOURCE ID: raid_weekend_scatterbug
-TEXT: Special Raid Weekend: Scatterbug
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โคฟูคิมูชิ
 
 RESOURCE ID: raid_weekend_sceptile
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : จูไคน
@@ -123742,7 +123875,7 @@ RESOURCE ID: raid_weekend_skarmory
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : แอร์มุโด
 
 RESOURCE ID: raid_weekend_skiddo
-TEXT: Special Raid Weekend: Skiddo
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เมเคิล
 
 RESOURCE ID: raid_weekend_skiploom
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โพพ็อกโกะ
@@ -123754,7 +123887,7 @@ RESOURCE ID: raid_weekend_skorupi
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : สกอร์ปี
 
 RESOURCE ID: raid_weekend_skrelp
-TEXT: Special Raid Weekend: Skrelp
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คูซูโม
 
 RESOURCE ID: raid_weekend_skuntank
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : สกาแทงค์
@@ -123766,7 +123899,7 @@ RESOURCE ID: raid_weekend_slakoth
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : นามาเคโร
 
 RESOURCE ID: raid_weekend_sliggoo
-TEXT: Special Raid Weekend: Sliggoo
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : นูเมล
 
 RESOURCE ID: raid_weekend_slowbro
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ยาโดรัน
@@ -123781,7 +123914,7 @@ RESOURCE ID: raid_weekend_slugma
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : มักแม็ก
 
 RESOURCE ID: raid_weekend_slurpuff
-TEXT: Special Raid Weekend: Slurpuff
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เพโรรีม
 
 RESOURCE ID: raid_weekend_smeargle
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โดเบิล
@@ -123817,7 +123950,7 @@ RESOURCE ID: raid_weekend_spearow
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โอนิสึซึเมะ
 
 RESOURCE ID: raid_weekend_spewpa
-TEXT: Special Raid Weekend: Spewpa
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โคฟูไร
 
 RESOURCE ID: raid_weekend_spheal
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ทามาซาราชิ
@@ -123835,7 +123968,7 @@ RESOURCE ID: raid_weekend_spoink
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บาเนบู
 
 RESOURCE ID: raid_weekend_spritzee
-TEXT: Special Raid Weekend: Spritzee
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ชูชูป
 
 RESOURCE ID: raid_weekend_squirtle
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เซนิกาเมะ
@@ -123907,13 +124040,13 @@ RESOURCE ID: raid_weekend_swinub
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อุริมู
 
 RESOURCE ID: raid_weekend_swirlix
-TEXT: Special Raid Weekend: Swirlix
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เพร็อพพัฟ
 
 RESOURCE ID: raid_weekend_swoobat
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โคโคโรโมริ
 
 RESOURCE ID: raid_weekend_sylveon
-TEXT: Special Raid Weekend: Sylveon
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : นิมเฟีย
 
 RESOURCE ID: raid_weekend_taillow
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : สึบาเมะ
@@ -123994,7 +124127,7 @@ RESOURCE ID: raid_weekend_treecko
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : คิโมริ
 
 RESOURCE ID: raid_weekend_trevenant
-TEXT: Special Raid Weekend: Trevenant
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โอร็อต
 
 RESOURCE ID: raid_weekend_tropius
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โทรพิอุส
@@ -124018,13 +124151,13 @@ RESOURCE ID: raid_weekend_tyranitar
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บันกิราส
 
 RESOURCE ID: raid_weekend_tyrantrum
-TEXT: Special Raid Weekend: Tyrantrum
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : กาจิโกรัส
 
 RESOURCE ID: raid_weekend_tyrogue
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บัลกี
 
 RESOURCE ID: raid_weekend_tyrunt
-TEXT: Special Raid Weekend: Tyrunt
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : จิโกรัส
 
 RESOURCE ID: raid_weekend_umbreon
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : แบล็กกี
@@ -124087,13 +124220,13 @@ RESOURCE ID: raid_weekend_virizion
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : วิริซิออน
 
 RESOURCE ID: raid_weekend_vivillon
-TEXT: Special Raid Weekend: Vivillon
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : วิวิญอง
 
 RESOURCE ID: raid_weekend_volbeat
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : บารูบีท
 
 RESOURCE ID: raid_weekend_volcanion
-TEXT: Special Raid Weekend: Volcanion
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : โวลเคเนียน
 
 RESOURCE ID: raid_weekend_volcarona
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อุลกามอธ
@@ -124174,7 +124307,7 @@ RESOURCE ID: raid_weekend_xatu
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เนทิโอ
 
 RESOURCE ID: raid_weekend_xerneas
-TEXT: Special Raid Weekend: Xerneas
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เซอเนียส
 
 RESOURCE ID: raid_weekend_yamask
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เดซึมาซึ
@@ -124186,7 +124319,7 @@ RESOURCE ID: raid_weekend_yanmega
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : เมกกะยันมะ
 
 RESOURCE ID: raid_weekend_yveltal
-TEXT: Special Raid Weekend: Yveltal
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : อีเวลทอล
 
 RESOURCE ID: raid_weekend_zangoose
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : แซงกูส
@@ -124216,7 +124349,7 @@ RESOURCE ID: raid_weekend_zweilous
 TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : จิเฮด
 
 RESOURCE ID: raid_weekend_zygarde
-TEXT: Special Raid Weekend: Zygarde
+TEXT: สุดสัปดาห์ตีบอสรอบพิเศษ : ซีการ์ด
 
 RESOURCE ID: raid_weekend_bonus_candy
 TEXT: โบนัสสุดสัปดาห์ตีบอส: ลูกอม
@@ -135104,7 +135237,8 @@ TEXT: ใหม่!
 เครื่องมือนักสำรวจ
 
 RESOURCE ID: soft_sfida_item_bag_switch_title
-TEXT: สลับเปลี่ยนเป็นเครื่องมือนักสำรวจหรือไม่?
+TEXT: สลับเปลี่ยนเป็นเครื่องมือ
+นักสำรวจหรือไม่?
 
 RESOURCE ID: soft_sfida_item_bag_switch_desc
 TEXT: สามารถเชื่อมต่อใหม่อีกครั้งได้ทุกเมื่อจาก "อุปกรณ์เสริม" ในหน้าตั้งค่า
@@ -135416,6 +135550,9 @@ TEXT: ฟุชิกิดาเนะปรากฏตัวออกมา�
 RESOURCE ID: spawn_chansey
 TEXT: ลัคกีปรากฏตัวออกมามากขึ้น!
 
+RESOURCE ID: spawn_charcadet
+TEXT: คาร์โบปรากฏตัวมากขึ้นในธรรมชาติ
+
 RESOURCE ID: spawn_charmander
 TEXT: ฮิโตคาเงะปรากฏตัวมากขึ้นในธรรมชาติ
 
@@ -135619,6 +135756,9 @@ TEXT: โทเกชิกปรากฏตัวออกมามากข�
 
 RESOURCE ID: spawn_totodile
 TEXT: วานิโนโกะปรากฏตัวออกมามากขึ้น!
+
+RESOURCE ID: spawn_treecko
+TEXT: คิโมริปรากฏตัวออกมามากขึ้น!
 
 RESOURCE ID: spawn_tynamo
 TEXT: ชิบิชิราซึปรากฏตัวออกมามากขึ้น!
@@ -143367,6 +143507,13 @@ TM ท่าชาร์จ และลูกอมประหลาด
 - การเผชิญหน้ากับวานิโนโกะที่มีพื้นหลังพิเศษ
 และอื่น ๆ
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>รางวัลที่จะได้รับ:</b>
+- ไอเท็มภายในเกม เช่น บัตรแบตเทิลพรีเมียม
+TM ท่าชาร์จ และลูกอมประหลาด
+- การเผชิญหน้ากับคิโมริที่มีพื้นหลังพิเศษ
+และอื่น ๆ
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>รางวัลที่จะได้รับ:</b>
 - การเผชิญหน้ากับโนก็อจจิ
@@ -143898,6 +144045,9 @@ TEXT: สามารถซื้อตั๋วสำหรับงานว�
 RESOURCE ID: ticket_beldum_cdc
 TEXT: สามารถซื้อตั๋วสำหรับงานวิจัยพิเศษ "ดันบัลคอมมิวนิตี้เดย์ (รีเทิร์น)" ได้ที่ร้านค้า
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: สามารถซื้อตั๋วสำหรับงานวิจัยพิเศษ "คาร์โบคอมมิวนิตี้เดย์" ได้ที่ร้านค้า
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: สามารถซื้อตั๋วสำหรับเนื้อเรื่องงานวิจัยพิเศษ "ฮิโตคาเงะคอมมิวนิตี้เดย์ (รีเทิร์น)" ได้ที่ร้านค้า
 
@@ -144029,6 +144179,9 @@ TEXT: สามารถซื้อตั๋วสำหรับงานว�
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: สามารถซื้อตั๋วสำหรับงานวิจัยพิเศษ "วานิโนโกะคอมมิวนิตี้เดย์ (รีเทิร์น)" ได้ที่ร้านค้า
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: สามารถซื้อตั๋วสำหรับงานวิจัยพิเศษ "คิโมริคอมมิวนิตี้เดย์ (รีเทิร์น)" ได้ที่ร้านค้า
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: สามารถซื้อตั๋วสำหรับงานวิจัยแบบจำกัดเวลา "อัลตร้าสเปซพิศวง" ได้ที่ร้านค้า
@@ -149294,6 +149447,9 @@ TEXT: คุณไม่สามารถส่งโปเกมอนร่�
 RESOURCE ID: trash_cloak
 TEXT: ปลอกขยะ
 
+RESOURCE ID: treecko_website_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">เว็บไซต์</a>นี้
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: โปเกมอนที่แสนซุกซน
 
@@ -152679,7 +152835,7 @@ RESOURCE ID: winter_holiday_event_title
 TEXT: วินเทอร์ฮอลิเดย์
 
 RESOURCE ID: winter_holiday_event_name
-TEXT: ฉลองวันหยุดกับโปเกมอนโก
+TEXT: ฉลองวันหยุดกับ Pokémon GO
 
 RESOURCE ID: winter_holiday_event_name_part1
 TEXT: ฉลองวันหยุดกับ Pokémon GO: ส่วนที่ 1
@@ -152743,6 +152899,12 @@ TEXT: วันหยุดสิ้นปี ส่วนที่ 1 (3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: วันหยุดสิ้นปี ส่วนที่ 2
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: งานวิจัยแบบจำกัดเวลาการเดินทางไกลช่วงฤดูหนาว
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: การเดินทางไกลช่วงฤดูหนาว: วอร์มมิงอัป
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: เหมายัน

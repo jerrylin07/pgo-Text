@@ -1261,6 +1261,9 @@ TEXT: https://pokemongolive.com/launchapp
 RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GO는 위치정보를 사용합니다. 단말기 설정에서 위치정보 사용 승인을 해주세요.
 
+RESOURCE ID: app_store_age_level_mismatch
+TEXT: Please create a child account with the login provider.
+
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: 사과를 탭해서 만나는 포켓몬이 과사삭벌레 진화에 필요한 사과를 가지고 있을 확률 증가
 
@@ -18599,6 +18602,9 @@ TEXT: 달무리나를 달코퀸으로 진화시키면 무릎차기를 배운다
 RESOURCE ID: bonus_cd_move_chansey
 TEXT: 럭키를 해피너스로 진화시키면 와일드볼트를 배운다
 
+RESOURCE ID: bonus_cd_move_charcadet
+TEXT: 카르본을 카디나르마로 진화시키면 아머캐논을 배우고 파라블레이즈로 진화시키면 원념의칼을 배우고 있다
+
 RESOURCE ID: bonus_cd_move_charmander
 TEXT: 리자드를 리자몽으로 진화하면 용의숨결과 블라스트번을 배운다
 
@@ -18742,6 +18748,9 @@ TEXT: 토게틱을 토게키스로 진화시키면 파동탄을 배운다!
 
 RESOURCE ID: bonus_cd_move_totodile
 TEXT: 엘리게이를 장크로다일로 진화시키면 스페셜 어택 하이드로캐논을 배운다!
+
+RESOURCE ID: bonus_cd_move_treecko
+TEXT: 나무돌이를 나무킹으로 진화시키면 하드플랜트를 배운다!
 
 RESOURCE ID: bonus_cd_move_tynamo
 TEXT: 저리릴을 저리더프로 진화하면 볼트체인지를 배운다
@@ -20281,7 +20290,7 @@ RESOURCE ID: bonus_two_free_raid_passes
 TEXT: 체육관의 포토디스크를 돌려 레이드패스 2장까지 입수
 
 RESOURCE ID: bonus_two_free_raid_passes_paid
-TEXT: Receive up to 2 Raid Passes by spinning Photo Discs at Gyms
+TEXT: 체육관의 포토디스크를 돌려 레이드패스 2개까지 입수
 
 RESOURCE ID: bonus_ub_raid_double_stardust
 TEXT: 2× 울트라비스트 레이드에 이겨서 받을 수 있는 별의모래
@@ -25608,6 +25617,24 @@ TEXT: 자신의 코드를 바꾼다
 RESOURCE ID: change_your_code_message
 TEXT: 트레이너 코드 변경을 계속하겠습니까? 변경 전 트레이너 코드는 사용할 수 없게 되지만 이미 리스트에 추가된 친구에게 영향은 없습니다.
 
+RESOURCE ID: charcadet_cd_2027_ticket_title
+TEXT: 카르본 커뮤니티 데이 티켓
+
+RESOURCE ID: charcadet_cd_2027_ticket_description
+TEXT: 현지시간 2027년 1월 16일 14시부터 카르본 커뮤니티 데이 스페셜리서치를 진행하기 위한 티켓.
+
+RESOURCE ID: charcadet_cd_2027_ticket_details
+TEXT: 이 티켓은 자동으로 활성화되어 현지시간 2027년 1월 16일에 '불의아이포켓몬의 수수께끼를 풀어라!' 스페셜리서치를 손에 넣을 수 있습니다.
+
+RESOURCE ID: charcadet_cd_2027_ticket_rewards
+TEXT: <b>받을 수 있는 리워드:</b>
+- 카르본(스페셜 배경 있음)와의 만남
+- 프리미엄 배틀패스, 기술머신스페셜, 이상한사탕 
+- 기타
+
+RESOURCE ID: charcadet_website_link
+TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/communityday-january-2027-charcadet">웹사이트</a>에서 확인해 주세요.
+
 RESOURCE ID: charge_tm_used_on_shadow_pokemon
 TEXT: 그림자포켓몬의 「화풀이」는 잊게 할 수 없습니다
 
@@ -30256,6 +30283,9 @@ TEXT: 커뮤니티 데이(복각): 브케인
 RESOURCE ID: community_day_chansey_event_name
 TEXT: 커뮤니티 데이: 럭키
 
+RESOURCE ID: community_day_charcadet_event_name
+TEXT: 커뮤니티 데이: 카르본
+
 RESOURCE ID: community_day_charmander_event_name
 TEXT: 커뮤니티 데이: 파이리
 
@@ -30564,6 +30594,9 @@ TEXT: 토게틱 기간 한정 리서치
 
 RESOURCE ID: community_day_totodile_event_name_cdc
 TEXT: 커뮤니티 데이(복각): 리아코
+
+RESOURCE ID: community_day_treecko_event_name_cdc
+TEXT: 커뮤니티 데이(복각): 나무지기
 
 RESOURCE ID: community_day_tynamo_event_name
 TEXT: 커뮤니티 데이: 저리어
@@ -41372,6 +41405,9 @@ TEXT: 랄토스 커뮤니티 데이(복각) 티켓
 
 RESOURCE ID: general1.ticket_cdc_totodile25_title
 TEXT: 리아코 커뮤니티 데이(복각) 티켓
+
+RESOURCE ID: general1.ticket_cdc_treecko27_title
+TEXT: 나무지기 커뮤니티 데이(복각) 티켓
 
 RESOURCE ID: general1.ticket_cleffahatchday2024_title
 TEXT: 삐 부화데이 프리미엄 시간제한 리서치
@@ -55402,6 +55438,9 @@ TEXT: 현지시간 2025년 1월 25일 14시부터 랄토스 커뮤니티 데이(
 RESOURCE ID: item_event_ticket_pink_desc_cdc_totodile25
 TEXT: 현지시간 2025년 3월 22일 14시부터 리아코 커뮤니티 데이(복각) 스페셜리서치를 진행하기 위한 티켓.
 
+RESOURCE ID: item_event_ticket_pink_desc_cdc_treecko27
+TEXT: 현지시간 2027년 1월 2일 14시부터 나무지기 커뮤니티 데이(복각) 스페셜리서치를 진행하기 위한 티켓.
+
 RESOURCE ID: item_event_ticket_pink_desc_chansey
 TEXT: 현지시간 2024년 2월 4일 14:00~17:00까지 럭키 커뮤니티 데이 스페셜리서치를 진행하기 위한 티켓.
 
@@ -55800,6 +55839,9 @@ TEXT: 이 티켓은 자동으로 활성화되어 현지시간 1월 25일 랄토�
 
 RESOURCE ID: item_event_ticket_pink_details_cdc_totodile25
 TEXT: 이 티켓은 자동으로 활성화되어 현지시간 3월 22일 리아코 커뮤니티 데이(복각) 스페셜리서치가 진행됩니다.
+
+RESOURCE ID: item_event_ticket_pink_details_cdc_treecko27
+TEXT: 이 티켓은 자동으로 활성화되어 현지시간 1월 2일에 나무지기 커뮤니티 데이(복각) 스페셜리서치가 진행됩니다.
 
 RESOURCE ID: item_event_ticket_pink_details_fossil_researchtr2025
 TEXT: 이 티켓은 자동으로 활성화되어 현지시간 8월 2일에 화석 리서치데이 프리미엄 시간제한 리서치가 진행됩니다.
@@ -56911,6 +56953,9 @@ TEXT: Pokémon GO 와일드 에리어 이벤트 개최 중에만 사용할 수 �
 
 RESOURCE ID: item_wild_ball_premier_name
 TEXT: GO사파리볼
+
+RESOURCE ID: item_winter_marathon_2027_milestone_name
+TEXT: 때때무노와의 만남
 
 RESOURCE ID: item_x_attack_desc
 TEXT: UNDEFINED
@@ -60423,6 +60468,15 @@ TEXT: GO패스 디럭스: 열대낙원 + 6랭크
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: GO패스 디럭스: 열대낙원
 
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
+TEXT: GO패스: 겨울 마라톤
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_plus_6_ranks_title
+TEXT: GO패스 디럭스: 겨울 마라톤 + 6랭크
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_deluxe_track_title
+TEXT: GO패스 디럭스: 겨울 마라톤
+
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_buddy_mega_energy_five
 TEXT: 5× 야도란을 최소 1회 메가진화 후 야돈, 야도란, 야도킹을 파트너 포켓몬으로 하고 탐색했을 때 메가 에너지
 
@@ -60486,6 +60540,23 @@ TEXT: GO패스 디럭스: 콜라보 이벤트를 구매하면 다음 리워드�
 - 어흥염과의 만남
 - 이벤트와 어울리는 포켓몬과의 만남
 - 대단한 기술머신스페셜
+- 이상한사탕XL
+- 기타
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_details_link
+TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/winter-marathon-warming-up-2027">웹사이트</a>에서 확인해 주세요.
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_event_duration
+TEXT: 1월 5일~1월 11일
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_track_upgrade_header_description
+TEXT: 프리미엄 리워드를 손에 넣을 수 있고 레벨 30에서 <b>때때무노</b>와 만날 수 있습니다!
+
+RESOURCE ID: live_ops_event_pass_2027_winter_marathon_upgrade_description
+TEXT: GO패스 디럭스: 겨울 마라톤을 구매하면 다음 리워드를 받을 수 있습니다!
+
+- 슈퍼 부화장치
+- 이벤트와 어울리는 포켓몬과의 만남
 - 이상한사탕XL
 - 기타
 
@@ -63250,10 +63321,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-11T00:17:31.513357+00:00 for ko-KR
-at SHA 9818839000a
-Pipeline 4194053, job 61804403
-Patch from: 0.441.0-SHA-dd29e615-RC4, 0.443.0-SHA-30655bb9-RC1
+TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for ko-KR
+at SHA a3313a8a652
+Pipeline 4213132, job 62061509
+Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 유성군
@@ -65183,6 +65254,12 @@ TEXT: 도각참
 
 RESOURCE ID: move_name_0616
 TEXT: 물붓기
+
+RESOURCE ID: move_name_0617
+TEXT: 아머캐논
+
+RESOURCE ID: move_name_0618
+TEXT: 원념의칼
 
 RESOURCE ID: move_name_0619
 TEXT: <<move_name_0064>>+
@@ -68969,7 +69046,7 @@ RESOURCE ID: no_pokemon_tag_name_warning
 TEXT: 태그명을 입력해 주세요.
 
 RESOURCE ID: no_take_me_to_settings
-TEXT: NO, TAKE ME TO SETTINGS
+TEXT: 아니요, 설정을 끕니다
 
 RESOURCE ID: no_usable_items_error
 TEXT: 사용할 수 있는 도구가 없습니다
@@ -70889,6 +70966,9 @@ TEXT: GO스냅샷에서 이상해씨의 서프라이즈 5회
 RESOURCE ID: photobomb_five_chansey
 TEXT: GO스냅샷으로 럭키의 서프라이즈 5회
 
+RESOURCE ID: photobomb_five_charcadet
+TEXT: GO스냅샷으로 카르본의 서프라이즈 5회
+
 RESOURCE ID: photobomb_five_charmander
 TEXT: GO스냅샷으로 파이리의 서프라이즈 5회
 
@@ -71089,6 +71169,9 @@ TEXT: GO스냅샷으로 토게틱의 서프라이즈 5회
 
 RESOURCE ID: photobomb_five_totodile
 TEXT: GO스냅샷으로 리아코의 서프라이즈 5회
+
+RESOURCE ID: photobomb_five_treecko
+TEXT: GO스냅샷으로 나무지기의 서프라이즈 5회
 
 RESOURCE ID: photobomb_five_tynamo
 TEXT: GO스냅샷으로 저리어의 서프라이즈 5회
@@ -79870,6 +79953,9 @@ TEXT: 방어의 변화
 RESOURCE ID: pokemon_ibfc_desc_0681
 TEXT: 이 포켓몬은 스페셜 어택을 사용하면 블레이드폼이 되고 실드를 사용하면 실드폼이 됩니다.
 
+RESOURCE ID: pokemon_ibfc_desc_0746
+TEXT: HP 25%이상일 때 군집이 되어 힘을 집결
+
 RESOURCE ID: pokemon_ibfc_desc_0774
 TEXT: HP가 반 이상 남아 있으면 겉껍질이 코어를 감싸 방어가 올라간다.
 
@@ -79884,6 +79970,9 @@ TEXT: 이 포켓몬이 스페셜 어택을 사용할 때 모습이 변합니다.
 
 RESOURCE ID: pokemon_ibfc_name_0681
 TEXT: 블레이드폼
+
+RESOURCE ID: pokemon_ibfc_name_0746
+TEXT: 군집의 모습
 
 RESOURCE ID: pokemon_ibfc_name_0774
 TEXT: 유성의 모습
@@ -87382,6 +87471,9 @@ TEXT: 럭키를 1마리 진화시킨다
 
 RESOURCE ID: quest_chansey_snapshot_b
 TEXT: 럭키의 GO스냅샷을 {0}장 찍는다
+
+RESOURCE ID: quest_charcadet_catch_plural
+TEXT: 카르본을 {0}마리 잡는다
 
 RESOURCE ID: quest_charge_attack_party_plural
 TEXT: 팀 참가 중 스페셜 어택을 {0}번 사용하며 배틀한다
@@ -103107,6 +103199,9 @@ TEXT: 시간을 초월하는 포켓몬을 쫓아라!
 RESOURCE ID: quest_title_chansey
 TEXT: 알포켓몬의 수수께끼를 풀어라!
 
+RESOURCE ID: quest_title_charcadet
+TEXT: 불의아이포켓몬의 수수께끼를 풀어라!
+
 RESOURCE ID: quest_title_charmander
 TEXT: 커뮤니티 데이 복각: 파이리
 
@@ -103425,6 +103520,9 @@ TEXT: 행복포켓몬의 수수께끼를 풀어라!
 RESOURCE ID: quest_title_totodile
 TEXT: 커뮤니티 데이(복각): 리아코
 
+RESOURCE ID: quest_title_treecko
+TEXT: 커뮤니티 데이(복각): 나무지기
+
 RESOURCE ID: quest_title_tynamo
 TEXT: 전기물고기포켓몬의 수수께끼를 풀어라!
 
@@ -103661,6 +103759,15 @@ TEXT: 알포켓몬의 수수께끼를 풀어라!(3/4)
 
 RESOURCE ID: quest_title_chansey_3
 TEXT: 알포켓몬의 수수께끼를 풀어라!(4/4)
+
+RESOURCE ID: quest_title_charcadet_0
+TEXT: 불의아이포켓몬의 수수께끼를 풀어라!(1/3)
+
+RESOURCE ID: quest_title_charcadet_1
+TEXT: 불의아이포켓몬의 수수께끼를 풀어라!(2/3)
+
+RESOURCE ID: quest_title_charcadet_2
+TEXT: 불의아이포켓몬의 수수께끼를 풀어라!(3/3)
 
 RESOURCE ID: quest_title_charmander_0
 TEXT: 커뮤니티 데이 복각: 파이리(1/5)
@@ -106743,6 +106850,15 @@ TEXT: 커뮤니티 데이(복각): 리아코(2/3)
 RESOURCE ID: quest_title_totodile_2
 TEXT: 커뮤니티 데이(복각): 리아코(3/3)
 
+RESOURCE ID: quest_title_treecko_0
+TEXT: 커뮤니티 데이(복각): 나무지기(1/3)
+
+RESOURCE ID: quest_title_treecko_1
+TEXT: 커뮤니티 데이(복각): 나무지기(2/3)
+
+RESOURCE ID: quest_title_treecko_2
+TEXT: 커뮤니티 데이(복각): 나무지기(3/3)
+
 RESOURCE ID: quest_title_tynamo_0
 TEXT: 전기물고기포켓몬의 수수께끼를 풀어라!(1/4)
 
@@ -107180,6 +107296,9 @@ TEXT: 루트에서 {0}km 걷는다
 
 RESOURCE ID: quest_travel_routes_meters_plural
 TEXT: 루트에서 {0}m 걷는다
+
+RESOURCE ID: quest_treecko_catch_b
+TEXT: 나무지기를 {0}마리 잡는다
 
 RESOURCE ID: quest_tynamo_catch_b
 TEXT: 저리어를을 {0}마리 잡는다
@@ -123456,6 +123575,9 @@ TEXT: 이상해씨가 야생에서 많이 출현
 RESOURCE ID: spawn_chansey
 TEXT: 럭키가 야생에서 많이 출현!
 
+RESOURCE ID: spawn_charcadet
+TEXT: 카르본이 야생에서 많이 출현!
+
 RESOURCE ID: spawn_charmander
 TEXT: 파이리기 야생에서 많이 출현
 
@@ -123659,6 +123781,9 @@ TEXT: 토게틱이 야생에서 많이 출현!
 
 RESOURCE ID: spawn_totodile
 TEXT: 리아코가 야생에서 많이 출현!
+
+RESOURCE ID: spawn_treecko
+TEXT: 나무지기가 야생에서 많이 출현!
 
 RESOURCE ID: spawn_tynamo
 TEXT: 저리어가 야생에서 많이 출현!
@@ -130275,6 +130400,12 @@ TEXT: <b>받을 수 있는 리워드:</b>
 - 프리미엄 배틀패스, 기술머신스페셜, 이상한사탕 
 - 기타
 
+RESOURCE ID: text_rewards_key_cdc_treecko27
+TEXT: <b>받을 수 있는 리워드:</b>
+- 나무지기(스페셜 배경 있음)와의 만남
+- 프리미엄 배틀패스, 기술머신스페셜, 이상한사탕 
+- 기타
+
 RESOURCE ID: text_rewards_key_completelynormal_sep25
 TEXT: <b>받을 수 있는 리워드:</b>
 - 노고치와의 만남
@@ -130799,6 +130930,9 @@ TEXT: 비치 파티 시간제한 리서치 티켓이 숍에 등장
 RESOURCE ID: ticket_beldum_cdc
 TEXT: 메탕 커뮤니티 데이(복각) 스페셜리서치 티켓이 숍에 등장
 
+RESOURCE ID: ticket_charcadet_cd
+TEXT: 카르본 커뮤니티 데이 스페셜리서치 티켓이 숍에 등장
+
 RESOURCE ID: ticket_charmander_cdc
 TEXT: 파이리 커뮤니티 데이(복각) 스페셜리서치' 티켓이 숍에 등장
 
@@ -130929,6 +131063,9 @@ TEXT: 어리짱 커뮤니티 데이 스페셜리서치 티켓이 숍에 등장
 
 RESOURCE ID: ticket_totodile_cdc
 TEXT: 리아코 커뮤니티 데이(복각) 스페셜리서치 티켓이 숍에 등장
+
+RESOURCE ID: ticket_treecko_cdc
+TEXT: 나무지기 커뮤니티 데이(복각) 스페셜리서치 티켓이 숍에 등장
 
 RESOURCE ID: ticket_ultra_space_wonders
 TEXT: 울트라스페이스 원더 시간제한 리서치 티켓이 숍에 등장
@@ -135639,6 +135776,9 @@ TEXT: 메가진화한 포켓몬은 전송할 수 없습니다.
 RESOURCE ID: trash_cloak
 TEXT: 슈레도롱
 
+RESOURCE ID: treecko_website_link
+TEXT: 자세한 내용은 <a href="https://pokemongo.com/news/communitydayclassic-treecko-jan-2027">웹사이트</a>에서 확인해 주세요.
+
 RESOURCE ID: tricky_pokemon_event_name
 TEXT: 장난끼 많은 포켓몬
 
@@ -138943,6 +139083,12 @@ TEXT: 연말 홀리데이 파트1(3/3)
 
 RESOURCE ID: winter_holidays_part_2_event_name
 TEXT: 연말 홀리데이 파트2
+
+RESOURCE ID: winter_marathon_2027_timed_research_title
+TEXT: 겨울 마라톤 시간제한 리서치
+
+RESOURCE ID: winter_marathon_2027_event_name
+TEXT: 겨울 마라톤: 워밍업
 
 RESOURCE ID: winter_solstice_event_name
 TEXT: 겨울 이벤트
