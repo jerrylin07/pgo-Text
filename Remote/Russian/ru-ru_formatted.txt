@@ -787,7 +787,7 @@ RESOURCE ID: adventure_sync_enable_modal_title
 TEXT: Enable Adventure Sync
 
 RESOURCE ID: adventure_sync_enable_modal_message
-TEXT: Находи новых Покемонов и вынашивай яйца Покемонов, даже когда приложение Pokémon GO закрыто!
+TEXT: Находи новых Покемонов и вынашивай Яйца Покемонов, даже когда приложение <i>Pokémon GO</i> закрыто!
 
 RESOURCE ID: adventure_sync_enable_modal_failure_title
 TEXT: Adventure Sync not enabled
@@ -1262,7 +1262,7 @@ RESOURCE ID: app_requires_location_message
 TEXT: Для игры в <i>Pokémon GO</i> требуются права доступа к твоему местоположению. Перейди в настройки своего устройства, чтобы включить разрешения на местоположение.
 
 RESOURCE ID: app_store_age_level_mismatch
-TEXT: Please create a child account with the login provider.
+TEXT: Создай учётную запись ребёнка, используя провайдера данных для входа.
 
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: У Покемонов, которые появляются из яблок после нажатия, с большей вероятностью могут быть предметы Эволюции для Апплина
@@ -5144,6 +5144,9 @@ TEXT: Ободок Апплин
 RESOURCE ID: avatar_hat_captainpikachu
 TEXT: Фуражка Капитан Пикачу
 
+RESOURCE ID: avatar_hat_clodsiresanta
+TEXT: Праздничный Ободок
+
 RESOURCE ID: avatar_hat_duraludon
 TEXT: Шлем Дюралюдон
 
@@ -7941,6 +7944,12 @@ TEXT: Комбинезон Морпеко (Злоголодный Режим)
 RESOURCE ID: avatar_shirt_mustard
 TEXT: Куртка в стиле Мустарда
 
+RESOURCE ID: avatar_shirt_newyearsblazer2027
+TEXT: Новогодний Укороченный Пиджак 2027
+
+RESOURCE ID: avatar_shirt_newyearsjacket2027
+TEXT: Новогодний Пиджак 2027
+
 RESOURCE ID: avatar_shirt_nightout
 TEXT: Бейсбольная Футболка
 Pokémon Night Out
@@ -7966,6 +7975,9 @@ TEXT: Футболка Сияющая Мелоэтта
 RESOURCE ID: avatar_shirt_staryusweater
 TEXT: Свитер Старью
 
+RESOURCE ID: avatar_shirt_stunfiskcardigan
+TEXT: Кардиган Станфиск
+
 RESOURCE ID: avatar_shirt_suitblue
 TEXT: Пиджак Фестиваль GO 2025 (синий)
 
@@ -7983,6 +7995,9 @@ TEXT: Майка Команды Крикуны (укороченная)
 
 RESOURCE ID: avatar_shirt_teamyellshirt
 TEXT: Майка Команды Крикуны
+
+RESOURCE ID: avatar_shirt_uglysweatertangrowth
+TEXT: Свитер Тэнгроут
 
 RESOURCE ID: avatar_shirt_volcanion
 TEXT: Футболка Вулканион
@@ -19345,7 +19360,7 @@ RESOURCE ID: bonus_go_tour_2023_add_on_raid_04
 TEXT: 3 дополнительных Конфеты XL за поимку Покемонов в пятизвёздочных рейдах и Проторейдах
 
 RESOURCE ID: bonus_go_tour_2024_basculin_routes
-TEXT: Баскулин Белой полосатой формы может появиться, когда ты проходишь маршрут
+TEXT: Баскулин Белой Полосатой Формы может появиться, когда ты проходишь Маршруты
 
 RESOURCE ID: bonus_go_tour_2024_photobomb
 TEXT: До 12 неожиданных встреч с Покемонами в костюмах в Стоп-кадре GO
@@ -20017,7 +20032,7 @@ RESOURCE ID: bonus_routes_flabebe
 TEXT: Больше шансов появления Флабебе на Маршрутах
 
 RESOURCE ID: bonus_routes_basculin_red_blue
-TEXT: Больше шансов встретить Баскулинов Красной Полосатой Формы и  Голубой Полосатой Формы во время прохождения маршрутов
+TEXT: Больше шансов встретить Баскулинов Красной Полосатой Формы и Голубой Полосатой Формы во время прохождения Маршрутов
 
 RESOURCE ID: bonus_routes_encounter_basculin
 TEXT: Во время прохождения маршрутов могут появляться Баскулины
@@ -29075,19 +29090,19 @@ RESOURCE ID: city_manhole_493
 TEXT: Ино
 
 RESOURCE ID: city_manhole_494
-TEXT: Kunigami
+TEXT: Кунигами
 
 RESOURCE ID: city_manhole_495
-TEXT: Tatebayashi
+TEXT: Татебаяси
 
 RESOURCE ID: city_manhole_496
-TEXT: shimonita
+TEXT: Симонита
 
 RESOURCE ID: city_manhole_497
-TEXT: Kitadaito
+TEXT: Китадайто
 
 RESOURCE ID: city_manhole_498
-TEXT: Ogimi
+TEXT: Огими
 
 RESOURCE ID: city_manhole_4(ibusuki)_d64e
 TEXT: Ибусуки
@@ -31988,6 +32003,9 @@ TEXT: Чтобы узнать больше, посети <a href="https://pokemo
 
 RESOURCE ID: details_link_key_mega_falinks_raid_day
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/falinks-super-mega-raid-day-2026">этот сайт</a>.
+
+RESOURCE ID: details_link_key_mega_froslass_raid_day_2027jan9
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/froslass-super-mega-raid-day-2027">этот сайт</a>.
 
 RESOURCE ID: details_link_key_mega_rayquaza_research
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/ozone-ascent-2026">этот сайт</a>.
@@ -34972,6 +34990,9 @@ TEXT: День Супер-Мегарейдов Фалинкс
 RESOURCE ID: event_mega_falinks_raid_day_timed_research
 TEXT: Квест на Время День Супер-Мегарейдов Фалинкс
 
+RESOURCE ID: event_mega_froslass_raid_day_timed_research
+TEXT: Квест на Время День Супер-Мегарейдов Фросласс
+
 RESOURCE ID: event_mega_raichu_raid_day_timed_research
 TEXT: Квест на Время День Супер-Мегарейдов Райчу
 
@@ -35616,6 +35637,9 @@ TEXT: Получено в Ранге 1
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_generic_rank
 TEXT: Получено в ранге {0}
+
+RESOURCE ID: event_pass_premium_reward_banner_bottom_text_gone_fishing_2027
+TEXT: Получено в Ранге 15
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_rank_15_reward
 TEXT: Получено в Ранге 15
@@ -48694,6 +48718,9 @@ TEXT: Глобальный Фестиваль GO – Победи в Гим-би
 RESOURCE ID: gold_box_title
 TEXT: Золотая коробка
 
+RESOURCE ID: gone_fishing_2027_event_title
+TEXT: На Рыбалке
+
 RESOURCE ID: google_auth_failed
 TEXT: Не удалось выполнить проверку подлинности. Попробуй ещё раз.
 
@@ -53786,7 +53813,7 @@ RESOURCE ID: increased_xp_pokestop_streak_bonus
 TEXT: Больше XP в наградах за прокрутку Покестопов семь дней подряд
 
 RESOURCE ID: increased_xp_route_completion_bonus
-TEXT: Больше XP за завершение маршрутов
+TEXT: Больше XP за завершение Маршрутов
 
 RESOURCE ID: increased_xp_stardust_pokemon_streak_bonus
 TEXT: Больше XP и звёздной пыли в наградах за поимку Покемонов семь дней подряд
@@ -55598,6 +55625,9 @@ TEXT: Этот билет активируется автоматически, �
 RESOURCE ID: item_event_ticket_gray_details_megafalinksraidday
 TEXT: Этот билет активируется автоматически 23 мая, чтобы дать тебе доступ к специальным бонусам, вне зависимости от твоего местонахождения.
 
+RESOURCE ID: item_event_ticket_gray_details_megafroslassraidday
+TEXT: Этот билет активируется автоматически 9 января, чтобы дать тебе доступ к специальным бонусам, вне зависимости от твоего местонахождения.
+
 RESOURCE ID: item_event_ticket_gray_details_megagalladeraidday
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам 11 января, вне зависимости от твоего местонахождения.
 
@@ -56681,6 +56711,9 @@ TEXT: Покорми этой ягодой Покемона, чтобы его �
 
 RESOURCE ID: item_golden_razz_berry_name
 TEXT: Golden Razz Berry
+
+RESOURCE ID: item_gone_fishing_2027_milestone_name
+TEXT: Поза с Удочкой
 
 RESOURCE ID: item_gotour2023_event_ticket_details_no_version_selected
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам и контенту Тура Pokémon GO: Хоэнн.
@@ -60860,6 +60893,15 @@ TEXT: Делюкс-Пропуск GO: Тропический Рай + 6 Ранг
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: Делюкс-Пропуск GO: Тропический Рай
 
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_base_track_title
+TEXT: Пропуск GO: На Рыбалке
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_plus_6_ranks_title
+TEXT: Делюкс-Пропуск GO: На Рыбалке + 6 Рангов
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_track_title
+TEXT: Делюкс-Пропуск GO: На Рыбалке
+
 RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
 TEXT: Пропуск GO: Зимний Марафон
 
@@ -60911,6 +60953,26 @@ TEXT: Приобрети Делюкс-Пропуск GO: Зимний Празд
 • Встречи с тематическими Ивент-Покемонами
 • Боевой Премиум-Пропуск
 • 1000 Мегаэнергии Глейли
+• Редкие Конфеты XL
+• И многим другим!
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_details_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/gone-fishing-2027">этот сайт</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_event_duration
+TEXT: 19 января – 25 января
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_01_free_bonus
+TEXT: 2× действие Дождевой Приманки
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_20_free_bonus
+TEXT: 2× XP за Хорошие, Отличные и Прекрасные Броски
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_upgrade_description
+TEXT: Приобрети Делюкс-Пропуск GO: На Рыбалке, чтобы получить доступ к следующим наградам!
+
+• Поза с Удочкой
+• Встречи с тематическими Покемонами
 • Редкие Конфеты XL
 • И многим другим!
 
@@ -63334,6 +63396,31 @@ TEXT: После того как ты впервые мегаэволюцион�
 RESOURCE ID: mega_evolve_prompt_title
 TEXT: Мегаэволюционировать Покемона: {0}
 
+RESOURCE ID: mega_froslass_global_challenge
+TEXT: Глобальное Испытание День Супер-Мегарейдов Фросласс
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_title
+TEXT: Билет: День Супер-Мегарейдов Фросласс
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_description
+TEXT: Билет, дающий доступ к специальным бонусам в субботу, 9 января 2027 с 14:00 до 17:00 по местному времени, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_rewards
+TEXT: <b>Включает следующие бонусы:</b>
+• 8 дополнительных Пропусков на Рейды за прокрутку Фотодисков в Гимах
+• Больше шансов получить Редкие Конфеты XL в рейдах
+• Дополнительные 5000 Звёздной Пыли за успешное прохождение Супер-Мегарейдов
+• Дополнительные 5000 XP за успешное прохождение Супер-Мегарейдов
+
+RESOURCE ID: mega_froslass_raid_day_event_name
+TEXT: День Супер-Мегарейдов Фросласс
+
+RESOURCE ID: mega_froslass_raid_day_level_4_cp_boost_bonus
+TEXT: У Мега-Фросласс Супер-Максимального Уровня будет усилена её БC с 12:00 PST 11 января до 12:00 PST 24 января 2027.
+
+RESOURCE ID: mega_froslass_raid_day_weather_ball_ice_power_boost_bonus
+TEXT: Атака типа Лёд Шар Стихии+ будет усилена с 12:00 PST 11 января до 12:00 PST 24 января 2027.
+
 RESOURCE ID: mega_gallade_raid_day_event_name
 TEXT: Рейдовый день: Мега-Галлейд
 
@@ -63737,10 +63824,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for ru-RU
-at SHA a3313a8a652
-Pipeline 4213132, job 62061509
-Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
+TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for ru-RU
+at SHA b332b518703
+Pipeline 4221262, job 62165142
+Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -69781,7 +69868,7 @@ RESOURCE ID: one_or_more_pokemon_exceed_this_leagues_cp_limit
 TEXT: Один или более Покемонов превышают максимальную БС этой лиги.
 
 RESOURCE ID: one_route_nearby_label
-TEXT: 1 route
+TEXT: 1 Маршрут
 
 RESOURCE ID: oneyearanniversary.1_title
 TEXT: Юбилейная коробка
@@ -85713,7 +85800,7 @@ RESOURCE ID: profile_no_gymbadges
 TEXT: У тебя нет Гим-Значков.
 
 RESOURCE ID: profile_no_routemedals
-TEXT: You don't have any route medals!
+TEXT: У тебя пока нет Значков Маршрута.
 
 RESOURCE ID: profile_player_level
 TEXT: Уровень
@@ -88083,7 +88170,7 @@ RESOURCE ID: quest_complete_spiritomb_2019
 TEXT: Жуткое сообщение 2019
 
 RESOURCE ID: quest_complete_unique_routes
-TEXT: Travel to the end of {0} unique Routes
+TEXT: Пройди до конца по разным Маршрутам: {0}
 
 RESOURCE ID: quest_crocalor_evolve_b
 TEXT: Эволюционируй Крокалора
@@ -88141,6 +88228,9 @@ TEXT: Победи Рейдового Босса типа Летающий
 
 RESOURCE ID: quest_defeat_ghost_fire_type_raid_singular
 TEXT: Победи Рейдового Босса типов Огонь или Привидение
+
+RESOURCE ID: quest_defeat_ice_ghost_type_raid_singular
+TEXT: Победи Рейдового Босса типов Лёд или Привидение
 
 RESOURCE ID: quest_defeat_jessie_james_plural
 TEXT: Победи Джесси или Джеймса ×{0}
@@ -107748,10 +107838,10 @@ RESOURCE ID: quest_transfer_type_water_plural
 TEXT: Передай {0} водных Покемонов
 
 RESOURCE ID: quest_travel_routes_km_plural
-TEXT: Пройди {0} км по маршрутам
+TEXT: Пройди {0} км по Маршрутам
 
 RESOURCE ID: quest_travel_routes_meters_plural
-TEXT: Пройди {0} м по маршрутам
+TEXT: Пройди {0} м по Маршрутам
 
 RESOURCE ID: quest_treecko_catch_b
 TEXT: Поймай Трико ×{0}
@@ -115019,10 +115109,10 @@ TEXT: Об этом маршруте уже была отправлена жал
 Ты можешь пожаловаться снова через {0} д.
 
 RESOURCE ID: report_route_error_issue_type_max
-TEXT: You already reported this Route for this type of issue. You can report it again in {0} days.
+TEXT: Твоя жалоба по поводу этой проблемы уже была отправлена. Ты можешь снова пожаловаться на этот Маршрут через {0} д.
 
 RESOURCE ID: report_route_error_issue_type_max_singular
-TEXT: You already reported this Route for this type of issue. You can report it again in 1 day.
+TEXT: Твоя жалоба по поводу этой проблемы уже была отправлена. Ты можешь снова пожаловаться на этот Маршрут через 1 день.
 
 RESOURCE ID: report_route_error_max_reasons
 TEXT: You have already selected the maximum number of reasons.
@@ -115040,7 +115130,7 @@ RESOURCE ID: report_route_header_1
 TEXT: Маршрут проходит через:
 
 RESOURCE ID: report_route_header_1_b
-TEXT: This Route violates <a href="route_guidelines_link">Routes Guidelines</a> by traveling through:
+TEXT: Этот Маршрут нарушает <a href="route_guidelines_link">Правила Маршрутов</a>, так как он проходит через:
 
 RESOURCE ID: report_route_header_2
 TEXT: Название или описание маршрута содержит:
@@ -115613,19 +115703,19 @@ RESOURCE ID: route_archived_modal_description
 TEXT: Твой маршрут был архивирован из-за того, что точка старта или точка финиша были перенесены или удалены. Ты можешь найти архивированные маршруты на странице созданных маршрутов, но по ним нельзя пройти, и они недоступны другим игрокам.
 
 RESOURCE ID: route_cancel_title
-TEXT: Do you want to start a new route?
+TEXT: Хочешь начать новый Маршрут?
 
 RESOURCE ID: route_cancel_description
-TEXT: If you start this route, you will lose your current progress on {0}, and you will have to wait {1} minutes to play it again.
+TEXT: Если ты начнёшь новый Маршрут, то потеряешь свой текущий прогресс по маршруту {0}.
 
 RESOURCE ID: route_cancel_description_same_route
-TEXT: If you restart this route, you will lose your current progress on {0}.
+TEXT: Если ты начнёшь этот Маршрут заново, то потеряешь свой текущий прогресс.
 
 RESOURCE ID: route_cancel_start_new_button
 TEXT: Start new route
 
 RESOURCE ID: route_cancel_title_same_route
-TEXT: Do you want to restart this route?
+TEXT: Хочешь начать этот Маршрут заново?
 
 RESOURCE ID: route_cannot_delete_route_in_review_title
 TEXT: CANNOT DELETE THIS ROUTE
@@ -115664,15 +115754,13 @@ RESOURCE ID: route_completion_repeat
 TEXT: {0} completed {1} times
 
 RESOURCE ID: route_completion_toast
-TEXT: Open the Route menu when you are ready to complete your Route.
+TEXT: Чтобы завершить Маршрут, открой меню Маршрут.
 
 RESOURCE ID: route_completion_explored_count_plural
-TEXT: You explored this Route
-{0} times!
+TEXT: Количество прохождений этого Маршрута: {0}!
 
 RESOURCE ID: route_completion_explored_count_singular
-TEXT: You explored this Route
-one time!
+TEXT: Количество прохождений этого Маршрута: 1!
 
 RESOURCE ID: route_completion_get_medal
 TEXT: You got a {0} medal!
@@ -115705,7 +115793,7 @@ RESOURCE ID: route_cooldown_toast_minutes
 TEXT: You must wait {0} minutes to play this route.
 
 RESOURCE ID: route_cooldown_toast_already_walking_this_route
-TEXT: You are already playing this route!
+TEXT: Ты уже находишься на этом Маршруте!
 
 RESOURCE ID: route_cooldown_toast_hour_and_minute
 TEXT: You must wait 1 hour and 1 minute to play this route.
@@ -115774,22 +115862,22 @@ RESOURCE ID: route_creation_action_menu_select_endpoint
 TEXT: Выбрать точку финиша
 
 RESOURCE ID: route_creation_adsync_breadcrumb_notification
-TEXT: Route creation in progress. 
+TEXT: Идёт создание Маршрута.
 
 RESOURCE ID: route_creation_ask_submit
-TEXT: Ты находишься рядом с выбранной точкой финиша. Закончить запись?
+TEXT: Закончить запись Маршрута?
 
 RESOURCE ID: route_creation_ask_start_title
-TEXT: Ты находишься близко к выбранной точке старта. Начать запись маршрута?
+TEXT: Начать запись Маршрута?
 
 RESOURCE ID: route_creation_ask_start_description
-TEXT: При необходимости ты можешь приостановить создание маршрута и продолжить позже, войдя в раздел маршрутов твоего профиля.
+TEXT: Ты находишься близко к точке старта и можешь начать запись маршрута. При необходимости ты можешь приостановить создание Маршрута и продолжить позже, войдя в раздел Маршрутов твоего профиля.
 
 RESOURCE ID: route_creation_ask_start_pause_button
 TEXT: Приостановить создание маршрута
 
 RESOURCE ID: route_creation_ask_submit_description
-TEXT: Если ты хочешь продлить свой маршрут, продолжи запись и вернись к этому Покестопу позже.
+TEXT: Ты находишься близко к точке финиша и можешь остановить запись Маршрута. Если ты хочешь продлить свой Маршрут, продолжи запись и вернись к этой точке финиша позже.
 
 RESOURCE ID: route_creation_ask_submit_cancel
 TEXT: CONTINUE RECORDING
@@ -115798,7 +115886,7 @@ RESOURCE ID: route_creation_ask_submit_confirm
 TEXT: YES, I’M DONE
 
 RESOURCE ID: route_creation_autoexit_toast
-TEXT: Route creation has ended. 
+TEXT: Создание Маршрута завершилось.
 
 RESOURCE ID: route_creation_choose_end_body
 TEXT: Подойди к этому Покестопу, чтобы закончить запись своего маршрута. Ты можешь изменить точку финиша во время записи.
@@ -115852,7 +115940,7 @@ RESOURCE ID: route_creation_edit_error
 TEXT: Отправленный маршрут уже был отредактирован. Отправленный маршрут можно отредактировать только один раз.
 
 RESOURCE ID: route_creation_edit_error_plural
-TEXT: You edited this Route submission already. Route submissions can only be edited {0} times.
+TEXT: Отправленный Маршрут уже был отредактирован. Максимальное количество правок для отправленных Маршрутов: {0}.
 
 RESOURCE ID: route_creation_error_conflicting_tags
 TEXT: Можно выбрать только один тег, относящийся к этой категории.
@@ -115867,10 +115955,10 @@ RESOURCE ID: route_creation_error_start_failed
 TEXT: Не удалось начать создание маршрута.
 
 RESOURCE ID: route_creation_error_submission_max
-TEXT: You have the created the maximum  number of Routes this week.
+TEXT: В данный момент нет возможности отправлять Маршруты. Повтори попытку позже.
 
 RESOURCE ID: route_creation_exit_editing_max_error
-TEXT: You have tried to edit this Route submission the maximum number of times.
+TEXT: Достигнуто максимальное количество правок отправленного Маршрута.
 
 RESOURCE ID: route_creation_generic_distance_warning_error
 TEXT: Cannot perform requested action.
@@ -115882,22 +115970,22 @@ RESOURCE ID: route_creation_header_label
 TEXT: СОЗДАННЫЕ
 
 RESOURCE ID: route_creation_max_distance_exceeded_title
-TEXT: Route creation has ended.
+TEXT: Создание Маршрута завершилось.
 
 RESOURCE ID: route_creation_max_distance_exceeded_description
-TEXT: Your Route has exceeded the maximum length, so Route creation has ended.
+TEXT: Твой Маршрут превысил максимальную длину, поэтому создание Маршрута завершилось.
 
 RESOURCE ID: route_creation_max_distance_warning_title
-TEXT: Your Route is nearing the maximum length.
+TEXT: Твой Маршрут почти достиг максимальной длины.
 
 RESOURCE ID: route_creation_max_distance_warning_description
-TEXT: Route creation will automatically stop if your Route exceeds the maximum length. 
+TEXT: Создание Маршрута автоматически остановится, если твой Маршрут превысит максимальную длину.
 
 RESOURCE ID: route_creation_max_distance_warning_button
 TEXT: SEE OPTIONS
 
 RESOURCE ID: route_creation_max_distance_warning_instructions
-TEXT: End your Route soon, or you may lose your current progress.
+TEXT: Закончи создание Маршрута в ближайшее время, иначе ты можешь потерять свой прогресс.
 
 RESOURCE ID: route_creation_max_distance_warning_values
 TEXT: Maximum length: {0} km
@@ -115926,7 +116014,7 @@ RESOURCE ID: route_creation_not_at_start_point_error_toast
 TEXT: Cannot start path recording because you are not at the start point.
 
 RESOURCE ID: route_creation_onboarding_title_1
-TEXT: Creating a Route
+TEXT: Как Создать Маршрут
 
 RESOURCE ID: route_creation_onboarding_title_2
 TEXT: Focus on a Theme
@@ -115944,11 +116032,10 @@ RESOURCE ID: route_creation_onboarding_loop_page_desc
 TEXT: Точкой старта и финиша был выбран один и тот же Покестоп, поэтому будет создан кольцевой маршрут. Чтобы завершить кольцевой маршрут и остановить запись, вернись в точку старта.
 
 RESOURCE ID: route_creation_onboarding_page_1
-TEXT: Create a Route in three easy steps!
-
-1. Plan your Route.
-2. Travel to each PokéStop or Gym along your Route and verify each one. This ensures your Route is safe for others!
-3. Add information about your Route, and submit it.
+TEXT: Создай Маршрут за три простых шага!
+1. Выбери точки старта и финиша.
+2. Пройди от одной точки к другой.
+3. Добавь название и описание Маршрута!
 
 RESOURCE ID: route_creation_onboarding_page_2
 TEXT: Routes are interesting journeys that you believe others should experience for themselves! Pick a theme for your Route—such as history, art, or nature—and share it with others.
@@ -115956,7 +116043,11 @@ TEXT: Routes are interesting journeys that you believe others should experience 
 Please avoid adding Pokémon-specific descriptions or splitting your Route into multiple entries. Doing so may delay Route approval.
 
 RESOURCE ID: route_creation_onboarding_page_3
-TEXT: Routes must include five or more PokéStops or Gyms. An average Route should be 400–800 meters from start to finish and take 10–15 minutes to explore.
+TEXT: Добавляй метки вдоль Маршрута, чтобы отмечать интересные места!
+
+Метки должны располагаться:
+1. Не далее {0} метров от места прохождения Маршрута.
+2. Не менее чем в {1} метрах от других меток.
 
 RESOURCE ID: route_creation_onboarding_page_4
 TEXT: Созданные маршруты направляются в Scopely Explore для проверки и одобрения. Если твой маршрут был отклонён, тебе может быть предложено отредактировать его и отправить снова.
@@ -115997,10 +116088,10 @@ RESOURCE ID: route_creation_recording_controls_title_state
 TEXT: {0}
 
 RESOURCE ID: route_creation_recording_end_toast
-TEXT: You are at the Route end point. Open the path recording page to finish recording your Route path.
+TEXT: Ты находишься в точке финиша. Открой опции записи Маршрута, чтобы закончить запись.
 
 RESOURCE ID: route_creation_recording_start_toast
-TEXT: You are at the Route start point. Open the path recording page to begin recording your Route path.
+TEXT: Ты находишься в точке старта. Открой опции записи Маршрута, чтобы начать запись.
 
 RESOURCE ID: route_creation_recording_state_active
 TEXT: Active
@@ -116012,7 +116103,7 @@ RESOURCE ID: route_creation_recording_state_not_started
 TEXT: Not Started
 
 RESOURCE ID: route_creation_resubmit_error
-TEXT: This Route is not eligible for resubmission because it was rejected for a severe or location-based concern.
+TEXT: Этот Маршрут невозможно отправить на повторное рассмотрение, так как он был отклонён из-за серьёзного нарушения или проблемы с местоположением.
 
 RESOURCE ID: route_creation_resume_button
 TEXT: ПРОДОЛЖИТЬ СОЗДАНИЕ МАРШРУТА
@@ -116021,7 +116112,7 @@ RESOURCE ID: route_creation_resume_label
 TEXT: ПРОДОЛЖИТЬ ЗАПИСЬ
 
 RESOURCE ID: route_creation_resume_error_adsync
-TEXT: Enable Adventure Sync to resume Route creation. 
+TEXT: Включить Синхронизацию Приключений, чтобы продолжить создание Маршрута.
 
 RESOURCE ID: route_creation_select_new_end
 TEXT: ВЫБРАТЬ НОВУЮ ТОЧКУ ФИНИША
@@ -116289,16 +116380,16 @@ RESOURCE ID: route_enforcement_warning_context
 TEXT: Последующие нарушения могут привести к временной блокировке твоего аккаунта в Pokémon GO. Чтобы прохождение маршрутов было как можно более приятным для всех, следуй <a href="player_guidelines_link_dsa">Руководству для игроков</a>.
 
 RESOURCE ID: route_enter_description_context_page
-TEXT: Enter a description that tells other Trainers what your Route is about.
+TEXT: Добавь описание, которое расскажет другим Тренерам о твоём Маршруте.
 
 RESOURCE ID: route_enter_description_context_title
-TEXT: Route Description
+TEXT: Описание Маршрута
 
 RESOURCE ID: route_enter_title_context_title
-TEXT: Route Title
+TEXT: Название Маршрута
 
 RESOURCE ID: route_enter_title_context_page
-TEXT: Enter the title that other Trainers will see when they search for a Route.
+TEXT: Введи название, которое будет отображаться для других Тренеров во время поиска Маршрутов.
 
 RESOURCE ID: route_error_not_found
 TEXT: По этому маршруту сейчас нельзя пройти. Выбери другой маршрут.
@@ -116385,7 +116476,7 @@ RESOURCE ID: route_list_item_default_description
 TEXT: Tap to start creating a Route
 
 RESOURCE ID: route_load_timeout
-TEXT: This Route took too long to load. Please try again.
+TEXT: Загрузка этого Маршрута заняла слишком много времени. Попробуй ещё раз.
 
 RESOURCE ID: route_m_label
 TEXT: {0} м
@@ -116445,7 +116536,7 @@ RESOURCE ID: route_no_rating
 TEXT: Оценок нет
 
 RESOURCE ID: route_not_playable
-TEXT: Этот маршрут в данный момент недоступен.
+TEXT: Этот Маршрут недоступен другим игрокам в данный момент.
 
 RESOURCE ID: route_not_public_error
 TEXT: Ты не можешь пройти по этому маршруту, так как он больше не доступен игрокам.
@@ -116458,10 +116549,10 @@ RESOURCE ID: route_one_time_label
 TEXT: 1 time
 
 RESOURCE ID: route_out_of_range
-TEXT: You can’t travel this Route because it is too far away.
+TEXT: Ты не можешь пройти по этому Маршруту, потому что он слишком далеко.
 
 RESOURCE ID: route_pause_title
-TEXT: Route paused
+TEXT: Прохождение Маршрута приостановлено.
 
 RESOURCE ID: route_pause_description
 TEXT: This route paused because you moved away from the route area. If you walk close to the next location, this route will automatically resume.
@@ -116485,7 +116576,7 @@ RESOURCE ID: route_pause_stamp_cancel_less_than
 TEXT: (This route will cancel in less than {0} hour)
 
 RESOURCE ID: route_paused_title
-TEXT: Route Creation Paused
+TEXT: Создание Маршрута Приостановлено
 
 RESOURCE ID: route_paused_prompt
 TEXT: Route saved as {0}.
@@ -116591,7 +116682,7 @@ RESOURCE ID: route_play_low_rating_description
 TEXT: Если у тебя возникли проблемы, ты можешь пожаловаться на этот маршрут в Scopely Explore.
 
 RESOURCE ID: route_play_no_routes_campfire_message
-TEXT: There are no Routes nearby. Browse Campfire to find Routes that are further away.
+TEXT: Нет Маршрутов поблизости. Используй Campfire, чтобы найти более удалённые Маршруты.
 
 RESOURCE ID: route_play_no_routes_gamesite_message
 TEXT: Нет Маршрутов поблизости. Попробуй найти более удалённые Маршруты.
@@ -116618,7 +116709,7 @@ RESOURCE ID: route_play_rate_route_title
 TEXT: Оценить этот маршрут
 
 RESOURCE ID: route_play_rate_route_description
-TEXT: Твоя оценка поможет другим Тренерам находить отличные маршруты!
+TEXT: Оценки помогают Тренерам находить отличные Маршруты!
 
 RESOURCE ID: route_play_rate_route_error_no_selection
 TEXT: Пожалуйста, поставь оценку.
@@ -116772,16 +116863,18 @@ RESOURCE ID: route_rejected_deletion_success_description
 TEXT: Этот маршрут будет удалён из твоего списка созданных маршрутов.
 
 RESOURCE ID: route_rejection_title
-TEXT: This Route was rejected
+TEXT: Этот Маршрут был отклонён.
 
 RESOURCE ID: route_rejection_action
 TEXT: EDIT AND RESUBMIT
 
 RESOURCE ID: route_rejection_appeal_approved_title
-TEXT: Your appeal was approved and your Route was published!
+TEXT: Твоя апелляция была одобрена. Твой Маршрут был опубликован!
 
 RESOURCE ID: route_rejection_appeal_approved_description
-TEXT: Appeal Route Removal
+TEXT: Примечание: может пройти какое-то время, прежде чем твой Маршрут станет виден игрокам.
+
+Спасибо за помощь сообществу Pokémon GO!
 
 RESOURCE ID: route_rejection_appeal_confirmation_title
 TEXT: Are you sure you want to submit this appeal?
@@ -116793,7 +116886,7 @@ RESOURCE ID: route_rejection_appeal_denied_title
 TEXT: Your appeal was denied
 
 RESOURCE ID: route_rejection_appeal_denied_description
-TEXT: After review, your appeal was denied. This Route rejection is now final and cannot be appealed again.
+TEXT: По результатам рассмотрения твоя апелляция была отклонена. Решение об отклонении Маршрута финальное и не может быть обжаловано повторно.
 
 RESOURCE ID: route_rejection_appeal_error_already_submitted
 TEXT: You already submitted an appeal.
@@ -116835,18 +116928,18 @@ RESOURCE ID: route_rejection_appeal_submitted_title
 TEXT: Appeal submitted
 
 RESOURCE ID: route_rejection_appeal_submitted_description
-TEXT: You can check the status of your appeal via the Routes section of your Trainer profile.
+TEXT: Ты можешь проверить статус отправленной апелляции в разделе Маршрутов своего профиля Тренера.
 
-You will be notified when a decision is made. If your appeal is denied, the decision is final. 
+Когда решение будет принято, тебе придёт уведомление. Если апелляция отклоняется, это решение является финальным.
 
 RESOURCE ID: route_removal_appeal_approved_title
-TEXT: Your appeal was approved and your Route was republished!
+TEXT: Твоя апелляция была одобрена. Твой Маршрут был опубликован повторно!
 
 RESOURCE ID: route_removal_appeal_confirmation_warning
-TEXT: A Route removal can only be appealed once. Please ensure you have provided all relevant information before you submit.
+TEXT: Подать апелляцию на удаление этого Маршрута можно только один раз. Перед отправкой убедись, что была включена вся необходимая информация.
 
 RESOURCE ID: route_removal_appeal_denied_description
-TEXT: After review, your appeal was denied. The removal of this Route from publication is now final and the decision cannot be appealed again.
+TEXT: По результатам рассмотрения твоя апелляция была отклонена. Решение об удалении Маршрута финальное и не может быть обжаловано повторно.
 
 RESOURCE ID: route_removal_appeal_form_title
 TEXT: Подать апелляцию на удаление маршрута
@@ -116858,7 +116951,7 @@ RESOURCE ID: route_remove_from_route
 TEXT: Remove from Route
 
 RESOURCE ID: route_report_title
-TEXT: Report this route
+TEXT: Пожаловаться на Маршрут
 
 RESOURCE ID: route_report_description
 TEXT: What kind of issue happened?
@@ -116880,7 +116973,7 @@ RESOURCE ID: route_report_dont_know
 TEXT: I don't know
 
 RESOURCE ID: route_report_submit_title
-TEXT: Report Submitted
+TEXT: На Маршрут отправлена жалоба
 
 RESOURCE ID: route_report_submit_description
 TEXT: Thank you for sharing your report with Niantic. We are sorry for the inconvenience. Your current route has been cancelled.
@@ -116895,10 +116988,10 @@ RESOURCE ID: route_report_warning_description
 TEXT: Если ты отправишь эту жалобу, твой текущий маршрут завершится.
 
 RESOURCE ID: route_reported_result_title
-TEXT: Your Route was reported
+TEXT: На твой Маршрут была отправлена жалоба
 
 RESOURCE ID: route_reported_result_description_primary_geolocation
-TEXT: Your Route was reported because it violated our <a href="route_guidelines_link">Routes Guidelines</a>. Your Route was found to travel through:
+TEXT: Твой Маршрут был отклонён, потому что были нарушены <a href="route_guidelines_link">Правила Маршрутов</a>. Твой Маршрут проходит через:
 
 RESOURCE ID: route_reported_result_description_primary_text
 TEXT: На твой маршрут была отправлена жалоба, потому что было нарушено <a href="player_guidelines_link_dsa">Руководство для игроков</a>. Было установлено, что название или описание твоего маршрута включает:
@@ -116913,7 +117006,7 @@ RESOURCE ID: route_reported_result_description_secondary_edit
 TEXT: В результате твой маршрут был удалён. Отредактируй и отправь маршрут снова.
 
 RESOURCE ID: route_reported_result_description_secondary_final
-TEXT: As a result, your Route was removed from publication.
+TEXT: В результате твой Маршрут был удалён.
 
 RESOURCE ID: route_reported_result_description_tertiary
 TEXT: As a result, your Route was removed from publication. Please edit and resubmit your Route for republication.
@@ -116988,7 +117081,7 @@ RESOURCE ID: route_stamps_header
 TEXT: STAMPS
 
 RESOURCE ID: route_start_failed
-TEXT: Failed to start route
+TEXT: Не удалось начать Маршрут.
 
 RESOURCE ID: route_start_toast
 TEXT: {0} started!
@@ -117060,16 +117153,16 @@ RESOURCE ID: route_status_update_appeal_submitted
 TEXT: Appeal submitted
 
 RESOURCE ID: route_stop_title
-TEXT: Are you sure you want to stop this route?
+TEXT: Ты точно хочешь выйти из этого Маршрута?
 
 RESOURCE ID: route_stop_description
-TEXT: If you stop this route, its route activities will delete. You can't undo this action.
+TEXT: Если ты выйдешь из этого Маршрута, твой текущий прогресс будет потерян. Это действие нельзя отменить.
 
 RESOURCE ID: route_stop_button
 TEXT: Stop this route
 
 RESOURCE ID: route_stop_report
-TEXT: In case an error happened on this route and you can't continue to play, report from <color=#{0}>here</color>.
+TEXT: Если тебе не удалось пройти Маршрут из-за какой-либо проблемы, ты можешь сообщить об этом <color=#{0}>здесь</color>.
 
 RESOURCE ID: route_stop_toast
 TEXT: Route cancelled
@@ -117093,31 +117186,31 @@ RESOURCE ID: route_submission_path
 TEXT: Path
 
 RESOURCE ID: route_submission_reversible
-TEXT: Can this Route be followed in reverse?
+TEXT: Разрешить прохождение этого Маршрута в обратную сторону.
 
 RESOURCE ID: route_submission_abandon_body
-TEXT: Your progress will be saved. You can resume Route creation at any time from your profile.
+TEXT: Твой прогресс будет сохранён. Ты можешь продолжить создание Маршрута в любое время в своём профиле.
 
 RESOURCE ID: route_submission_abandon_header
-TEXT: Are you sure you want to exit Route creation?
+TEXT: Ты точно хочешь выйти из создания Маршрута?
 
 RESOURCE ID: route_submission_abandon_back_button
 TEXT: BACK
 
 RESOURCE ID: route_submission_add_title
-TEXT: Add Route Title
+TEXT: Добавить Название Маршрута
 
 RESOURCE ID: route_submission_add_description
-TEXT: Add Route Description
+TEXT: Добавить Описание Маршрута
 
 RESOURCE ID: route_submission_add_description_placeholder
-TEXT: Please describe the journey, history, or background of this Route.
+TEXT: Опиши сам Маршрут, его особенности или историю.
 
 RESOURCE ID: route_submission_add_tags
-TEXT: Добавь до {0} тегов маршрута (необязательно)
+TEXT: Добавь до {0} тегов Маршрута <color=#95AAAB>(необязательно)</color>
 
 RESOURCE ID: route_submission_add_info_title
-TEXT: Add Route Information
+TEXT: Добавить информацию о Маршруте
 
 RESOURCE ID: route_submission_add_name_desc_title
 TEXT: Добавь название и описание
@@ -117126,19 +117219,19 @@ RESOURCE ID: route_submission_add_tags_title
 TEXT: Добавь теги <color=#95AAAB>(необязательно)</color>
 
 RESOURCE ID: route_submission_bad_desc
-TEXT: Your description contains inappropriate or prohibited content
+TEXT: Удали все недопустимые символы из описания Маршрута.
 
 RESOURCE ID: route_submission_bad_image
-TEXT: Route image is not valid
+TEXT: Изображение Маршрута недоступно.
 
 RESOURCE ID: route_submission_bad_name
-TEXT: Your title contains inappropriate or prohibited content
+TEXT: Удали все недопустимые символы из названия Маршрута.
 
 RESOURCE ID: route_submission_badge_creation_title
 TEXT: Medal Creation
 
 RESOURCE ID: route_submission_badge_image_prompt
-TEXT: Select an image for your Route’s medal
+TEXT: Выбери изображение для Значка Маршрута:
 
 RESOURCE ID: route_submission_choose_icon
 TEXT: Please choose an icon for this Route’s medal.
@@ -117153,10 +117246,10 @@ RESOURCE ID: route_submission_edit_title
 TEXT: Ты точно хочешь отредактировать отправленный маршрут?
 
 RESOURCE ID: route_submission_edit_description
-TEXT: Рассмотрение маршрута может занять больше времени, если ты решишь сейчас внести в него изменения.
+TEXT: Рассмотрение Маршрута может занять больше времени, если ты решишь внести в него изменения. Максимальное количество отправок Маршрута на повторное рассмотрение: 1.
 
 RESOURCE ID: route_submission_edit_description_plural
-TEXT: Review time for this Route may be extended if you choose to make changes at this time. Only {0} resubmissions are allowed per Route.
+TEXT: Рассмотрение Маршрута может занять больше времени, если ты решишь внести в него изменения. Максимальное количество отправок Маршрута на повторное рассмотрение: {0}.
 
 RESOURCE ID: route_submission_medal_creation_title
 TEXT: Создание значка
@@ -117171,9 +117264,9 @@ RESOURCE ID: route_submission_name_placeholder
 TEXT: Название моего маршрута
 
 RESOURCE ID: route_submission_next_steps
-TEXT: The next step is to name and describe your Route.
+TEXT: Следующий шаг – добавить название и описание Маршрута.
 
-It might take a few minutes for you to write a description, and doing so will help speed up the approval process. Don’t worry—your progress will be saved if you exit!
+Хотя на описание Маршрута может уйти несколько минут, это поможет ускорить одобрение Маршрута. Не волнуйся: если ты выйдешь, твой прогресс будет сохранён!
 
 RESOURCE ID: route_submission_photo_tab_name
 TEXT: PHOTO
@@ -117182,13 +117275,13 @@ RESOURCE ID: route_submission_preview_title
 TEXT: Submission Preview
 
 RESOURCE ID: route_submission_resubmit_no_change_error
-TEXT: Please modify the title and/or description to resubmit this Route. 
+TEXT: Измени название и/или описание, чтобы отправить Маршрут снова.
 
 RESOURCE ID: route_submission_result_unavailiable
-TEXT: Route submission unavailable. Please try again later.
+TEXT: Отправка Маршрута недоступна. Повтори попытку позже.
 
 RESOURCE ID: route_submission_result_invalid_route
-TEXT: Route submission error. Please try again later.
+TEXT: Ошибка отправки Маршрута. Повтори попытку позже.
 
 RESOURCE ID: route_submission_result_matches_rejection
 TEXT: Маршрут совпадает с ранее отклонённым маршрутом.
@@ -117200,13 +117293,15 @@ RESOURCE ID: route_submission_result_publish_title
 TEXT: Твой маршрут был опубликован!
 
 RESOURCE ID: route_submission_result_publish_description
-TEXT: Спасибо за помощь сообществу Pokémon GO!
+TEXT: Примечание: может пройти какое-то время, прежде чем твой Маршрут станет виден игрокам.
+
+Спасибо за помощь сообществу Pokémon GO!
 
 RESOURCE ID: route_submission_result_reject_title
-TEXT: Your Route submission was rejected.
+TEXT: Твой Маршрут был отклонён.
 
 RESOURCE ID: route_submission_result_reject_description
-TEXT: Your Route was rejected because the title and/or description included inappropriate phrases or links. You will not be able to edit and resubmit this Route.
+TEXT: Твой Маршрут был отклонён из-за того, что название и/или описание содержит неприемлемые фразы или ссылки. Ты не сможешь отредактировать и отправить Маршрут снова.
 
 RESOURCE ID: route_submission_result_reject_message_bullying
 TEXT: Scopely Explore не допускает травлю, оскорбления, унижение или угрозы в отношении кого-либо.
@@ -117215,7 +117310,7 @@ RESOURCE ID: route_submission_result_reject_message_hate
 TEXT: Scopely Explore не допускает поведение, высказывания или идеологии, пропагандирующие ненависть, включая, но не ограничиваясь пропагандой ненависти на основе расы, этнической принадлежности, религии, пола или любой другой идентичности.
 
 RESOURCE ID: route_submission_result_reject_message_suicide
-TEXT: If you or someone you know has thoughts of suicide or self harm, help is available. See <a href="route_mental_health_resources_link">Mental Health Resources</a> for more information.
+TEXT: Если тебя или твоих близких посещают мысли о самоубийстве или причинении себе вреда, обратись за помощью. Посети страницу <a href="route_mental_health_resources_link">Ресурсы для Психического Здоровья</a>.
 
 RESOURCE ID: route_submission_result_reject_reasons_generic
 TEXT: контент, нарушающий правила
@@ -117227,7 +117322,7 @@ RESOURCE ID: route_submission_result_reject_reasons_secondary
 TEXT: Ты можешь отредактировать и отправить маршрут снова.
 
 RESOURCE ID: route_submission_result_reject_reasons_primary_geolocation
-TEXT: Your Route was rejected because it violated our <a href="route_guidelines_link">Routes Guidelines</a>. Your Route was found to travel through:
+TEXT: Твой Маршрут был отклонён, потому что были нарушены <a href="route_guidelines_link">Правила Маршрутов</a>. Было установлено, что твой Маршрут проходит через:
 
 RESOURCE ID: route_submission_result_reject_reasons_primary_text
 TEXT: Твой маршрут был отклонён, потому что было нарушено <a href="player_guidelines_link_dsa">Руководство для игроков</a>. Было установлено, что название или описание твоего маршрута включает:
@@ -117236,31 +117331,31 @@ RESOURCE ID: route_submission_result_reject_reasons_secondary_geolocation
 TEXT: Если ты считаешь, что произошла ошибка, ты можешь подать апелляцию.
 
 RESOURCE ID: route_submission_result_reject_reasons_secondary_text
-TEXT: Please edit and resubmit your Route for review.
+TEXT: Отредактируй и снова отправь свой Маршрут на рассмотрение.
 
 RESOURCE ID: route_submission_result_success_title
-TEXT: Your Route was successfully submitted for review!
+TEXT: Твой Маршрут был успешно отправлен на рассмотрение!
 
 RESOURCE ID: route_submission_result_success_description
-TEXT: You can check the status of your submission via the Route section of your Trainer profile at any time. You will be notified when a decision is made.
+TEXT: Ты в любое время можешь проверить статус отправленного на рассмотрение Маршрута в разделе маршрутов своего профиля Тренера. Тебе придёт уведомление, когда решение будет принято.
 
 RESOURCE ID: route_submission_result_too_many_recent
 TEXT: You’ve submitted too many Routes! Please wait and try again later.
 
 RESOURCE ID: route_submission_result_unknown_error
-TEXT: Unknown error in the Route submission process. Please try again later.
+TEXT: Произошла неизвестная ошибка в процессе отправки Маршрута. Повтори попытку позже.
 
 RESOURCE ID: route_submission_result_unvisited_fort
 TEXT: Please visit all PokéStops or Gyms along this Route.
 
 RESOURCE ID: route_submission_review_title
-TEXT: Review Route Path
+TEXT: Просмотреть Путь Маршрута
 
 RESOURCE ID: route_submission_review_adjust
 TEXT: MAKE ADJUSTMENTS
 
 RESOURCE ID: route_submission_review_instructions
-TEXT: Please review your Route’s path. If there are any issues with the path, you can make manual adjustments before you continue.
+TEXT: Просмотри путь Маршрута. Если что-то не так, ты можешь вручную внести изменения, прежде чем продолжить.
 
 RESOURCE ID: route_submission_review_keep
 TEXT: KEEP CURRENT PATH
@@ -117269,7 +117364,7 @@ RESOURCE ID: route_submission_second_page_title
 TEXT: Добавь описание маршрута
 
 RESOURCE ID: route_submission_select_color_prompt
-TEXT: Select a color for your Route’s header
+TEXT: Выбери цвет фона для Значка Маршрута:
 
 RESOURCE ID: route_submission_selected_tags_title
 TEXT: Выбранные теги: (Макс. {0})
@@ -117281,10 +117376,10 @@ RESOURCE ID: route_submission_selected_tags_label_secondary
 TEXT: Выбери из списка выше до {0} тегов, лучше всего описывающих твой маршрут.
 
 RESOURCE ID: route_submission_show_name
-TEXT: Display your Trainer Nickname on this Route? This will be visible to other players.
+TEXT: Отображать мой ник Тренера в описании этого Маршрута.
 
 RESOURCE ID: route_submission_start_title
-TEXT: Describe Your Route
+TEXT: Добавь Название Маршрута
 
 RESOURCE ID: route_submission_status_archived
 TEXT: Архивирован {0}
@@ -117539,7 +117634,7 @@ RESOURCE ID: route_validation_description
 TEXT: You will need to resolve these issues before you can submit this Route.
 
 RESOURCE ID: route_validation_description_length
-TEXT: Route descriptions cannot exceed {0} characters.
+TEXT: Максимальное количество знаков в описании Маршрута: {0}.
 
 RESOURCE ID: route_validation_celebration
 TEXT: Nice job, you've verified your route! Now you can add information to the route you've created.
@@ -117590,7 +117685,7 @@ RESOURCE ID: route_validation_pois_not_loaded
 TEXT: You are too far away from this Route’s stops to validate them
 
 RESOURCE ID: route_validation_title_length
-TEXT: Route titles cannot exceed {0} characters.
+TEXT: Максимальное количество знаков в названии Маршрута: {0}.
 
 RESOURCE ID: route_view_stamp_button
 TEXT: О маршруте:
@@ -117614,7 +117709,7 @@ RESOURCE ID: route_walking_first_poi_spin
 TEXT: This is the starting point that you selected. Please spin the Photo Disc at this PokéStop or Gym to confirm it.
 
 RESOURCE ID: route_walking_follow_path
-TEXT: Follow the path to the Route end point to complete this Route. 
+TEXT: Пройди до точки финиша Маршрута, чтобы завершить этот Маршрут.
 
 RESOURCE ID: route_walking_head_to_start
 TEXT: Подойди к точке старта, чтобы начать маршрут.
@@ -120108,6 +120203,9 @@ TEXT: Чтобы узнать больше, посети <a href="https://pokemo
 RESOURCE ID: season_pass_details_link_january2026
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/go-pass-january-2026">этот сайт</a>.
 
+RESOURCE ID: season_pass_details_link_january2027
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/go-pass">этот сайт</a>.
+
 RESOURCE ID: season_pass_details_link_july
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/post/go-pass-july-2025">этот сайт</a>.
 
@@ -120238,6 +120336,9 @@ TEXT: Приобрети Делюкс-Пропуск GO: Летающее Так
 • 3 Боевых Премиум-Пропуска
 • И многим другим!
 
+RESOURCE ID: season_pass_gone_fishing_2027_track_upgrade_header_description
+TEXT: Заработай дополнительные награды и получи доступ к <b>Позе с Удочкой</b> в ранге 15!
+
 RESOURCE ID: season_pass_halloween_2025_event_duration
 TEXT: 21 октября – 2 ноября
 
@@ -120304,6 +120405,19 @@ TEXT: Приобрети Делюкс-Пропуск GO: Январь, чтоб�
 
 • 1 Суперинкубатор
 • 1 <a href="https://scopelyexplore.helpshift.com/hc/faq/1147-what-is-the-lucky-trinket/">Удачливая Капсула</a>, которая позволит тебе моментально стать Удачливыми Друзьями с любым твоим другом на выбор
+• И многим другим!
+
+RESOURCE ID: season_pass_january2027_event_duration
+TEXT: 5 января – 2 февраля
+
+RESOURCE ID: season_pass_january2027_track_upgrade_header_description
+TEXT: Заработай дополнительные награды и получи доступ к <b>Удачливой Капсуле</b> в Ранге 100!
+
+RESOURCE ID: season_pass_january2027_upgrade_description
+TEXT: Приобрети Делюкс-Пропуск GO: Январь, чтобы получить доступ к следующим наградам!
+
+• 1 Суперинкубатор
+• 1 <a href="https://niantic.helpshift.com/hc/faq/4945-what-is-the-lucky-trinket/">Удачливая Капсула</a>, которая позволит тебе моментально стать Удачливыми Друзьями с любым твоим другом на выбор
 • И многим другим!
 
 RESOURCE ID: season_pass_july2025_event_duration
@@ -127683,7 +127797,7 @@ RESOURCE ID: story_quest_mateointro_1_2
 TEXT: А ещё это отличный способ собирать подарки и делиться ими с другими Тренерами!
 
 RESOURCE ID: story_quest_mateointro_1_3
-TEXT: И кстати о маршрутах: я вижу, ты встретил моего хорошего друга Матео! Мы уже давно знакомы. Это добрейшей души человек, и я надеюсь, что тебе доведётся узнать его поближе.
+TEXT: И кстати о Маршрутах: я вижу, тебе повезло встретиться с моим хорошим другом Матео! Мы уже давно знакомы. Это добрейшей души человек, и я надеюсь, что тебе доведётся узнать его поближе.
 
 RESOURCE ID: story_quest_mateointro_1_4
 TEXT: Кстати, тебе не бросилась в глаза рулетка на шляпе у Матео?
@@ -139591,6 +139705,9 @@ TEXT: Зимние желания
 
 RESOURCE ID: winter_wonderland_event_name
 TEXT: Зимняя сказка
+
+RESOURCE ID: wishiwashi_transform
+TEXT: Вишиваши изменил форму!
 
 RESOURCE ID: wonder_ticket
 TEXT: Билет: Чудесные приключения

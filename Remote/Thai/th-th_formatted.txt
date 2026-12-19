@@ -5231,6 +5231,9 @@ TEXT: ที่คาดผมคาจิชชู
 RESOURCE ID: avatar_hat_captainpikachu
 TEXT: หมวกกัปตันพิคาชู
 
+RESOURCE ID: avatar_hat_clodsiresanta
+TEXT: ที่คาดผมซานต้า
+
 RESOURCE ID: avatar_hat_duraludon
 TEXT: หมวกกันน็อกดิวรัลดอน
 
@@ -8050,6 +8053,12 @@ TEXT: ชุดคอสเพลย์โมรุเปโกะ (ร่าง
 RESOURCE ID: avatar_shirt_mustard
 TEXT: เสื้อสไตล์มัสตาร์ด
 
+RESOURCE ID: avatar_shirt_newyearsblazer2027
+TEXT: เสื้อปีใหม่ 2027 (แบบสั้น)
+
+RESOURCE ID: avatar_shirt_newyearsjacket2027
+TEXT: เสื้อปีใหม่ 2027 (แบบยาว)
+
 RESOURCE ID: avatar_shirt_nightout
 TEXT: เสื้อกีฬา
 Pokémon Night Out
@@ -8075,6 +8084,9 @@ TEXT: เสื้อยืดเมโลเอตตา (สีแตกต่
 RESOURCE ID: avatar_shirt_staryusweater
 TEXT: เสื้อกันหนาวฮิโตเดมัน
 
+RESOURCE ID: avatar_shirt_stunfiskcardigan
+TEXT: เสื้อคาร์ดิแกนมักเกียว
+
 RESOURCE ID: avatar_shirt_suitblue
 TEXT: เสื้อ GO Fest 2025 (สีน้ำเงิน)
 
@@ -8092,6 +8104,9 @@ TEXT: เสื้อแก๊งเยล (ทรงครอป)
 
 RESOURCE ID: avatar_shirt_teamyellshirt
 TEXT: เสื้อแก๊งเยล
+
+RESOURCE ID: avatar_shirt_uglysweatertangrowth
+TEXT: เสื้อกันหนาวโมจัมโบ
 
 RESOURCE ID: avatar_shirt_volcanion
 TEXT: เสื้อยืดโวลเคเนียน
@@ -32463,6 +32478,9 @@ TEXT: ตรวจสอบรายละเอียดได้ที่<a hr
 RESOURCE ID: details_link_key_mega_falinks_raid_day
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/falinks-super-mega-raid-day-2026">เว็บไซต์</a>นี้
 
+RESOURCE ID: details_link_key_mega_froslass_raid_day_2027jan9
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/froslass-super-mega-raid-day-2027">เว็บไซต์</a>นี้
+
 RESOURCE ID: details_link_key_mega_rayquaza_research
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/ozone-ascent-2026">เว็บไซต์</a>นี้
 
@@ -35544,6 +35562,9 @@ TEXT: วันตีบอสซูเปอร์เมก้าไทเร�
 RESOURCE ID: event_mega_falinks_raid_day_timed_research
 TEXT: งานวิจัยแบบจำกัดเวลาวันตีบอสซูเปอร์เมก้าไทเรสึ
 
+RESOURCE ID: event_mega_froslass_raid_day_timed_research
+TEXT: งานวิจัยแบบจำกัดเวลาวันตีบอสซูเปอร์เมก้ายูกิเมโนโกะ
+
 RESOURCE ID: event_mega_raichu_raid_day_timed_research
 TEXT: งานวิจัยแบบจำกัดเวลาวันตีบอสซูเปอร์เมก้าไรชู
 
@@ -36227,6 +36248,9 @@ TEXT: ได้รับเมื่อถึงระดับ 1
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_generic_rank
 TEXT: ได้รับเมื่อถึงระดับ {0}
+
+RESOURCE ID: event_pass_premium_reward_banner_bottom_text_gone_fishing_2027
+TEXT: ได้รับเมื่อถึงระดับ 15
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_rank_15_reward
 TEXT: ได้รับเมื่อถึงระดับ 15
@@ -51379,6 +51403,9 @@ TEXT: GO Fest Global : ชนะยิมแบตเทิล {0} ครั้�
 RESOURCE ID: gold_box_title
 TEXT: กล่องทอง
 
+RESOURCE ID: gone_fishing_2027_event_title
+TEXT: ออกไปตกปลาอยู่
+
 RESOURCE ID: google_auth_failed
 TEXT: ไม่สามารถตรวจสอบการเข้าสู่ระบบ โปรดลองอีกครั้ง
 
@@ -59287,6 +59314,12 @@ TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
 คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
 ตามเวลาท้องถิ่นทั่วโลก
 
+RESOURCE ID: item_event_ticket_gray_details_megafroslassraidday
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
+ในวันที่ 9 มกราคม
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
+
 RESOURCE ID: item_event_ticket_gray_details_megagalladeraidday
 TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
 ในวันที่ 11 มกราคม
@@ -61129,6 +61162,9 @@ TEXT: ให้โปเกมอนกินเพื่อทำให้จ�
 
 RESOURCE ID: item_golden_razz_berry_name
 TEXT: ผลราสทองคำ
+
+RESOURCE ID: item_gone_fishing_2027_milestone_name
+TEXT: ท่าโพสตกปลา
 
 RESOURCE ID: item_gotour2023_event_ticket_details_no_version_selected
 TEXT: ตั๋วนี้จะทำให้คุณเข้าร่วม
@@ -65485,6 +65521,15 @@ TEXT: บัตรผ่าน GO Deluxe: สรวงสวรรค์เข�
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: บัตรผ่าน GO Deluxe: สรวงสวรรค์เขตร้อน
 
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_base_track_title
+TEXT: บัตรผ่าน GO: ออกไปตกปลาอยู่
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_plus_6_ranks_title
+TEXT: บัตรผ่าน GO Deluxe: ออกไปตกปลาอยู่ + 6 ระดับ
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_track_title
+TEXT: บัตรผ่าน GO Deluxe: ออกไปตกปลาอยู่
+
 RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
 TEXT: บัตรผ่าน GO: การเดินทางไกลช่วงฤดูหนาว
 
@@ -65536,6 +65581,26 @@ TEXT: ซื้อบัตรผ่าน GO Deluxe: วินเทอร์�
 - การเผชิญหน้ากับโปเกมอนธีมอีเวนต์
 - บัตรแบตเทิลพรีเมียม
 - 1,000 พลังงานเมก้าโอนิโกริ
+- ลูกอมประหลาด XL
+- และอื่น ๆ
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_details_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/gone-fishing-2027">เว็บไซต์</a>นี้
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_event_duration
+TEXT: 19 ถึง 25 มกราคม
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_01_free_bonus
+TEXT: 2× ระยะเวลาอุปกรณ์ปล่อยลัวร์
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_20_free_bonus
+TEXT: 2× XP จากการจับโปเกมอนเมื่อขว้างได้ดีขึ้นไป
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_upgrade_description
+TEXT: ซื้อบัตรผ่าน GO Deluxe: ออกไปตกปลาอยู่ เพื่อปลดล็อกรางวัลต่อไปนี้!
+
+- ท่าโพสตกปลา
+- การเผชิญหน้ากับโปเกมอนธีมอีเวนต์
 - ลูกอมประหลาด XL
 - และอื่น ๆ
 
@@ -68151,6 +68216,36 @@ TEXT: หลังจากที่วิวัฒนาการเมก้�
 RESOURCE ID: mega_evolve_prompt_title
 TEXT: วิวัฒนาการเมก้า{0}
 
+RESOURCE ID: mega_froslass_global_challenge
+TEXT: คำท้าสำหรับทั่วโลกวันตีบอสซูเปอร์เมก้ายูกิเมโนโกะ
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_title
+TEXT: ตั๋ววันตีบอสซูเปอร์เมก้ายูกิเมโนโกะ
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_description
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษในวันที่
+9 มกราคม 2027 เวลา 14:00-17:00 น.
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_rewards
+TEXT: <b>โบนัสที่จะได้รับ:</b>
+- บัตรตีบอสเพิ่ม 8 ใบจากการหมุน
+แผ่นภาพที่ยิม
+- เพิ่มโอกาสได้รับลูกอมประหลาด XL จากตีบอส
+- +5,000 สตาร์ดัสต์ เมื่อตีบอส
+ซูเปอร์เมก้าเสร็จสิ้น
+- +5,000 XP เมื่อตีบอสซูเปอร์เมก้า
+เสร็จสิ้น
+
+RESOURCE ID: mega_froslass_raid_day_event_name
+TEXT: วันตีบอสซูเปอร์เมก้ายูกิเมโนโกะ
+
+RESOURCE ID: mega_froslass_raid_day_level_4_cp_boost_bonus
+TEXT: เพิ่ม CP ของเมก้ายูกิเมโนโกะที่ระดับซูเปอร์แมกซ์ (วันที่ 11 มกราคม เวลา 12.00 น. ถึงวันที่ 24 มกราคม 2027 เวลา 12.00 น. ตามเวลามาตรฐานแปซิฟิก)
+
+RESOURCE ID: mega_froslass_raid_day_weather_ball_ice_power_boost_bonus
+TEXT: เพิ่มความแรงของ "เวเธอร์บอล+" (วันที่ 11 มกราคม เวลา 12:00 น. ถึง วันที่ 24 มกราคม 2027 เวลา 12:00 น. ตามเวลามาตรฐานแปซิฟิก)
+
 RESOURCE ID: mega_gallade_raid_day_event_name
 TEXT: วันตีบอส: เมก้าเอรูเรโด
 
@@ -68629,10 +68724,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for th-TH
-at SHA a3313a8a652
-Pipeline 4213132, job 62061509
-Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
+TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for th-TH
+at SHA b332b518703
+Pipeline 4221262, job 62165142
+Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -95721,6 +95816,9 @@ TEXT: เอาชนะบอสโปเกมอนประเภทบิ�
 
 RESOURCE ID: quest_defeat_ghost_fire_type_raid_singular
 TEXT: เอาชนะบอสโปเกมอนประเภทไฟหรือผี
+
+RESOURCE ID: quest_defeat_ice_ghost_type_raid_singular
+TEXT: เอาชนะบอสโปเกมอนประเภทน้ำแข็งหรือผี
 
 RESOURCE ID: quest_defeat_jessie_james_plural
 TEXT: เอาชนะมุซาชิและโคจิโร {0} ครั้ง
@@ -131477,6 +131575,9 @@ TEXT: ตรวจสอบรายละเอียดได้ที่<a hr
 RESOURCE ID: season_pass_details_link_january2026
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/go-pass-january-2026">เว็บไซต์</a>นี้
 
+RESOURCE ID: season_pass_details_link_january2027
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/go-pass">เว็บไซต์</a>นี้
+
 RESOURCE ID: season_pass_details_link_july
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/post/go-pass-july-2025">เว็บไซต์</a>นี้
 
@@ -131607,6 +131708,9 @@ TEXT: ซื้อบัตรผ่าน GO Deluxe: เงาเหินฟ�
 - บัตรแบตเทิลพรีเมียม x3
 - และอื่น ๆ
 
+RESOURCE ID: season_pass_gone_fishing_2027_track_upgrade_header_description
+TEXT: รับรางวัลเพิ่มเติมและปลดล็อก<b>ท่าโพสตกปลา</b>ที่ระดับ 15!
+
 RESOURCE ID: season_pass_halloween_2025_event_duration
 TEXT: 21 ตุลาคม ถึง 2 พฤศจิกายน
 
@@ -131673,6 +131777,21 @@ TEXT: ซื้อบัตรผ่าน GO Deluxe: มกราคม เพ�
 
 - เครื่องฟักไข่ชั้นเยี่ยม 1 ชิ้น
 - <a href="https://scopelyexplore.helpshift.com/hc/faq/1147-what-is-the-lucky-trinket/">เครื่องรางนำโชค</a> 1 ชิ้น ที่จะช่วยให้คุณ
+เป็นเพื่อนนำโชคกับเทรนเนอร์ที่ต้องการ
+ได้ในทันที
+- และอื่น ๆ
+
+RESOURCE ID: season_pass_january2027_event_duration
+TEXT: 5 มกราคม ถึง 2 กุมภาพันธ์
+
+RESOURCE ID: season_pass_january2027_track_upgrade_header_description
+TEXT: รับรางวัลเพิ่มเติมและปลดล็อก<b>เครื่องรางนำโชค</b>ที่ระดับ 100!
+
+RESOURCE ID: season_pass_january2027_upgrade_description
+TEXT: ซื้อบัตรผ่าน GO Deluxe: มกราคม เพื่อปลดล็อกรางวัลต่อไปนี้!
+
+- เครื่องฟักไข่ชั้นเยี่ยม 1 ชิ้น
+- <a href="https://niantic.helpshift.com/hc/faq/4945-what-is-the-lucky-trinket/">เครื่องรางนำโชค</a> 1 ชิ้น ที่จะช่วยให้คุณ
 เป็นเพื่อนนำโชคกับเทรนเนอร์ที่ต้องการ
 ได้ในทันที
 - และอื่น ๆ
@@ -152926,6 +153045,9 @@ TEXT: คำอธิษฐานต่อเหมันตฤดู
 
 RESOURCE ID: winter_wonderland_event_name
 TEXT: วินเทอร์วันเดอร์แลนด์
+
+RESOURCE ID: wishiwashi_transform
+TEXT: โยวาชิเปลี่ยนร่าง!
 
 RESOURCE ID: wonder_ticket
 TEXT: ตั๋วพิศวง

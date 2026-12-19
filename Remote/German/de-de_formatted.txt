@@ -5389,6 +5389,9 @@ TEXT: Knapfel-Haarreif
 RESOURCE ID: avatar_hat_captainpikachu
 TEXT: Flugkapitän-Pikachu-Hut
 
+RESOURCE ID: avatar_hat_clodsiresanta
+TEXT: Feiertags-Haarreif
+
 RESOURCE ID: avatar_hat_duraludon
 TEXT: Duraludon-Helm
 
@@ -8414,6 +8417,12 @@ TEXT: Morpeko-Einteiler (Kohldampfmuster)
 RESOURCE ID: avatar_shirt_mustard
 TEXT: Jacke im Stil von Mastrich
 
+RESOURCE ID: avatar_shirt_newyearsblazer2027
+TEXT: Jackenoberteil zu Neujahr 2027
+
+RESOURCE ID: avatar_shirt_newyearsjacket2027
+TEXT: Anzugjacke zu Neujahr 2027
+
 RESOURCE ID: avatar_shirt_nightout
 TEXT: Baseball-Jersey zu
 Pokémon Elektrisierende Nacht
@@ -8440,6 +8449,9 @@ TEXT: Schillerndes-Meloetta-T-Shirt
 RESOURCE ID: avatar_shirt_staryusweater
 TEXT: Sterndu-Pullover
 
+RESOURCE ID: avatar_shirt_stunfiskcardigan
+TEXT: Flunschlik-Strickjacke
+
 RESOURCE ID: avatar_shirt_suitblue
 TEXT: Top (blau) zum GO Fest 2025
 
@@ -8457,6 +8469,9 @@ TEXT: Team Yell-Top (kurz)
 
 RESOURCE ID: avatar_shirt_teamyellshirt
 TEXT: Team Yell-Top
+
+RESOURCE ID: avatar_shirt_uglysweatertangrowth
+TEXT: Tangoloss-Pullover
 
 RESOURCE ID: avatar_shirt_volcanion
 TEXT: Volcanion-T-Shirt
@@ -21664,7 +21679,7 @@ RESOURCE ID: bread_battle_log_enrage_1
 TEXT: {0} WIRD SAUER!
 
 RESOURCE ID: bread_battle_log_enrage_2
-TEXT: {0}s ATTACKEN WERDEN STÄRKER!
+TEXT: ATTACKEN VON {0} WERDEN STÄRKER!
 
 RESOURCE ID: bread_battle_log_global_cheer_bread_meter
 TEXT: DEIN ANFEUERN HAT DAS METER DEINER VERBÜNDETEN AUFGELADEN!
@@ -32469,6 +32484,9 @@ TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/mega-
 RESOURCE ID: details_link_key_mega_falinks_raid_day
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/falinks-super-mega-raid-day-2026">Website</a>.
 
+RESOURCE ID: details_link_key_mega_froslass_raid_day_2027jan9
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/froslass-super-mega-raid-day-2027">Website</a>.
+
 RESOURCE ID: details_link_key_mega_rayquaza_research
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/ozone-ascent-2026">Website</a>.
 
@@ -35451,6 +35469,9 @@ TEXT: Super-Mega-Raid-Tag mit Legios
 RESOURCE ID: event_mega_falinks_raid_day_timed_research
 TEXT: Befristete Forschung: Super-Mega-Raid-Tag mit Legios
 
+RESOURCE ID: event_mega_froslass_raid_day_timed_research
+TEXT: Befristete Forschung: Super-Mega-Raid-Tag mit Frosdedje
+
 RESOURCE ID: event_mega_raichu_raid_day_timed_research
 TEXT: Befristete Forschung: Super-Mega-Raid-Tag mit Raichu
 
@@ -36090,6 +36111,9 @@ TEXT: Belohnung für Stufe 1
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_generic_rank
 TEXT: Belohnung für Stufe {0}
+
+RESOURCE ID: event_pass_premium_reward_banner_bottom_text_gone_fishing_2027
+TEXT: Belohnung für Stufe 15
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_rank_15_reward
 TEXT: Belohnung für Stufe 15
@@ -49182,6 +49206,9 @@ TEXT: GO Fest Global: Gewinne {0} Arenakämpfe.
 RESOURCE ID: gold_box_title
 TEXT: Goldbox
 
+RESOURCE ID: gone_fishing_2027_event_title
+TEXT: Angeltour
+
 RESOURCE ID: google_auth_failed
 TEXT: Authentifizierung fehlgeschlagen. Versuche es noch mal.
 
@@ -56086,6 +56113,9 @@ TEXT: Dieses Ticket aktiviert sich am 28. November automatisch und gewährt dir 
 RESOURCE ID: item_event_ticket_gray_details_megafalinksraidday
 TEXT: Dieses Ticket aktiviert sich am 23. Mai automatisch und gewährt dir Zugang zu besonderen Boni (wo immer du dich befindest).
 
+RESOURCE ID: item_event_ticket_gray_details_megafroslassraidday
+TEXT: Dieses Ticket aktiviert sich am 9. Januar automatisch und gewährt dir Zugang zu besonderen Boni (wo immer du dich befindest).
+
 RESOURCE ID: item_event_ticket_gray_details_megagalladeraidday
 TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zu besonderen Boni am 11. Januar (wo immer du dich befindest).
 
@@ -57169,6 +57199,9 @@ TEXT: Füttere ein Pokémon damit, um es viel einfacher zu fangen.
 
 RESOURCE ID: item_golden_razz_berry_name
 TEXT: Goldene Himmihbeere
+
+RESOURCE ID: item_gone_fishing_2027_milestone_name
+TEXT: Angel-Pose
 
 RESOURCE ID: item_gotour2023_event_ticket_details_no_version_selected
 TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zu Spezialbonussen und Inhalten der Pokémon GO Tour: Hoenn.
@@ -61348,6 +61381,15 @@ TEXT: GO-Pass-Deluxe: Tropisches Paradies + 6 Stufen
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: GO-Pass-Deluxe: Tropisches Paradies
 
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_base_track_title
+TEXT: GO-Pass: Angeltour
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_plus_6_ranks_title
+TEXT: GO-Pass-Deluxe: Angeltour + 6 Stufen
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_track_title
+TEXT: GO-Pass-Deluxe: Angeltour
+
 RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
 TEXT: GO-Pass: Winter-Marathon
 
@@ -61399,6 +61441,26 @@ TEXT: Schnapp dir den GO-Pass-Deluxe: Winter-Feiertage, um zusätzliche Belohnun
 • Begegnungen mit Event-Pokémon
 • Premium-Kampf-Pass
 • 1000 Firnontor-Mega-Energie
+• Sonderbonbons XL
+• Und vieles mehr!
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_details_link
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/gone-fishing-2027">Website</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_event_duration
+TEXT: 19. bis 25. Januar
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_01_free_bonus
+TEXT: 2× Regen-Lockmodul-Wirkungszeit
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_20_free_bonus
+TEXT: 2× EP für gute, großartige und fabelhafte Würfe
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_upgrade_description
+TEXT: Schnapp dir den GO-Pass-Deluxe: Angeltour, um die folgenden Belohnungen freizuschalten:
+
+• Angel-Pose
+• Begegnungen mit Event-Pokémon
 • Sonderbonbons XL
 • Und vieles mehr!
 
@@ -63703,7 +63765,7 @@ RESOURCE ID: mega_countdown_days_and_hours
 TEXT: {0} Tage {1} Stunden
 
 RESOURCE ID: mega_daily_limit_description
-TEXT: {0}s Mega-Level kann heute nicht weiter erhöht werden.
+TEXT: Mega-Level von {0} kann heute nicht weiter erhöht werden.
 
 RESOURCE ID: mega_daily_limit_header
 TEXT: Tägliches Level-Limit erreicht
@@ -63826,6 +63888,31 @@ TEXT: Nachdem du bei einem Pokémon zum ersten Mal die Mega-Entwicklung ausgelö
 RESOURCE ID: mega_evolve_prompt_title
 TEXT: Löse bei {0} die Mega-Entwicklung aus.
 
+RESOURCE ID: mega_froslass_global_challenge
+TEXT: Globale Herausforderung: Super-Mega-Raid-Tag mit Frosdedje
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_title
+TEXT: Ticket: Super-Mega-Raid-Tag mit Frosdedje
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_description
+TEXT: Ein Ticket für den Zugang zu besonderen Boni am Samstag, 9. Januar 2027 von 14:00 bis 17:00 Uhr Ortszeit (wo immer du dich befindest).
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_rewards
+TEXT: <b>Enthaltene Boni:</b>
+• 8 zusätzliche Raid-Pässe durch das Drehen von Fotoscheiben auf Arenen
+• Erhöhte Chance auf Sonderbonbons XL für Raids
+• Zusätzliche 5000 Sternenstaub für den erfolgreichen Abschluss von Super-Mega-Raids
+• Zusätzliche 5000 EP für den erfolgreichen Abschluss von Super-Mega-Raids
+
+RESOURCE ID: mega_froslass_raid_day_event_name
+TEXT: Super-Mega-Raid-Tag mit Frosdedje
+
+RESOURCE ID: mega_froslass_raid_day_level_4_cp_boost_bonus
+TEXT: Mega-Frosdedje mit Super-Max-Level haben vom 11. Januar um 21:00 Uhr bis zum 24. Januar 2027 um 21:00 Uhr MEZ erhöhte WP.
+
+RESOURCE ID: mega_froslass_raid_day_weather_ball_ice_power_boost_bonus
+TEXT: Die Stärke von Meteorologe+ vom Typ Eis wird vom 11. Januar um 21:00 Uhr bis zum 24. Januar 2027 um 21:00 Uhr MEZ erhöht.
+
 RESOURCE ID: mega_gallade_raid_day_event_name
 TEXT: Raid-Tag: Mega-Galagladi
 
@@ -63848,7 +63935,7 @@ RESOURCE ID: mega_level_4_ftue_title
 TEXT: Neuer Mega-Level verfügbar!
 
 RESOURCE ID: mega_level_header
-TEXT: {0}s Mega-Level
+TEXT: Mega-Level von {0}
 
 RESOURCE ID: mega_level_1
 TEXT: Basis-Level
@@ -64026,7 +64113,7 @@ RESOURCE ID: mega_level_up_instant
 TEXT: Nutze Mega-Energie, um sofort deinen Level zu erhöhen.
 
 RESOURCE ID: mega_level_up_message
-TEXT: {0}s Mega-Level wurde erhöht!
+TEXT: Mega-Level von {0} wurde erhöht!
 
 RESOURCE ID: mega_level_up_seperator
 TEXT: ODER
@@ -64229,10 +64316,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for de-DE
-at SHA a3313a8a652
-Pipeline 4213132, job 62061509
-Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
+TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for de-DE
+at SHA b332b518703
+Pipeline 4221262, job 62165142
+Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -69884,7 +69971,7 @@ RESOURCE ID: no_encounter_notification
 TEXT: {0} kann nach dem Kampf nicht gefangen werden.
 
 RESOURCE ID: no_farther_stats_improvement
-TEXT: Du kannst {0}s Werte dann nicht mehr mit Kronkorken verbessern.
+TEXT: Du kannst die Werte von {0} dann nicht mehr mit Kronkorken verbessern.
 
 RESOURCE ID: no_friend_requests
 TEXT: No friend requests
@@ -81349,7 +81436,7 @@ RESOURCE ID: pokemon_info_unlockmove3_confirmation
 TEXT: New Attack
 
 RESOURCE ID: pokemon_info_upgrade_evolution_confirmation
-TEXT: Möchtest du {0}s Form wechseln?
+TEXT: Möchtest du die Form von {0} wechseln?
 
 RESOURCE ID: pokemon_info_upgrade_evolve_button
 TEXT: Form wechseln
@@ -85831,7 +85918,7 @@ RESOURCE ID: primal_active_countdown_description
 TEXT: Verbleibende Zeit der Protomorphose
 
 RESOURCE ID: primal_daily_limit_description
-TEXT: {0}s Proto-Level kann heute nicht weiter erhöht werden.
+TEXT: Proto-Level von {0} kann heute nicht weiter erhöht werden.
 
 RESOURCE ID: primal_daily_limit_header
 TEXT: Tägliches Level-Limit erreicht
@@ -85864,7 +85951,7 @@ RESOURCE ID: primal_in_battle_msg
 TEXT: {0} ist im Kampf!
 
 RESOURCE ID: primal_level_header
-TEXT: {0}s Proto-Level
+TEXT: Proto-Level von {0}
 
 RESOURCE ID: primal_level_bottom_section
 TEXT: Löse die Protomorphose aus, um zusätzliche Bonbons zu erhalten und die WP zu erhöhen.
@@ -85908,7 +85995,7 @@ RESOURCE ID: primal_level_up_instant
 TEXT: Nutze Proto-Energie, um sofort deinen Level zu erhöhen.
 
 RESOURCE ID: primal_level_up_message
-TEXT: {0}s Proto-Level wurde erhöht!
+TEXT: Proto-Level von {0} wurde erhöht!
 
 RESOURCE ID: primal_level_up_perk_message
 TEXT: Bei deinem Pokémon kann jetzt schneller die Protomorphose ausgelöst werden – ohne Proto-Energie!
@@ -88646,6 +88733,9 @@ TEXT: Besiege einen Raid-Boss vom Typ Flug.
 
 RESOURCE ID: quest_defeat_ghost_fire_type_raid_singular
 TEXT: Besiege einen Raid-Boss vom Typ Feuer oder Geist.
+
+RESOURCE ID: quest_defeat_ice_ghost_type_raid_singular
+TEXT: Besiege einen Raid-Boss vom Typ Eis oder Geist.
 
 RESOURCE ID: quest_defeat_jessie_james_plural
 TEXT: Besiege Jessie oder James {0}-mal.
@@ -92120,7 +92210,7 @@ RESOURCE ID: quest_log_training_complete
 TEXT: {0} hat das Super-Spezialtraining abgeschlossen.
 
 RESOURCE ID: quest_log_training_expired
-TEXT: {0}s Super-Spezialtraining wurde beendet.
+TEXT: Super-Spezialtraining von {0} wurde beendet.
 
 RESOURCE ID: quest_log_training_task_complete
 TEXT: {0} hat eine Super-Spezialtrainingsaufgabe abgeschlossen: {1}
@@ -115249,10 +115339,10 @@ RESOURCE ID: remote_trade_friend_no_tagged_pokemon_message
 TEXT: Dein Freund hat keine Pokémon für den Fern-Tausch getaggt.
 
 RESOURCE ID: remote_trade_friend_pokemon_title
-TEXT: {0}s Pokémon
+TEXT: Pokémon von {0}
 
 RESOURCE ID: remote_trade_header_text
-TEXT: {0}s Pokémon
+TEXT: Pokémon von {0}
 
 RESOURCE ID: remote_trade_initiate_body
 TEXT: {0} hat einen Fern-Tausch begonnen!
@@ -120629,6 +120719,9 @@ TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/go-pa
 RESOURCE ID: season_pass_details_link_january2026
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/de/news/go-pass-january-2026">Website</a>.
 
+RESOURCE ID: season_pass_details_link_january2027
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/go-pass">Website</a>.
+
 RESOURCE ID: season_pass_details_link_july
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/post/go-pass-july-2025">Website</a>.
 
@@ -120759,6 +120852,9 @@ TEXT: Schnapp dir den GO-Pass-Deluxe: Flugtaxi, um folgende Belohnungen freizusc
 • 3 Premium-Kampfpässe
 • Und vieles mehr!
 
+RESOURCE ID: season_pass_gone_fishing_2027_track_upgrade_header_description
+TEXT: Verdiene zusätzliche Belohnungen und schalte auf Stufe 15 die <b>Angel-Pose</b> frei!
+
 RESOURCE ID: season_pass_halloween_2025_event_duration
 TEXT: 21. Oktober bis 2. November
 
@@ -120825,6 +120921,19 @@ TEXT: Schnapp dir den GO-Pass-Deluxe: Januar, um die folgenden Belohnungen freiz
 
 • Eine Super-Brutmaschine
 • Ein <a href="https://scopelyexplore.helpshift.com/hc/faq/1147-what-is-the-lucky-trinket/">Glücks-Klimbim</a>, mit dem du und ein Freund deiner Wahl sofort Glücks-Freunde werdet
+• Und vieles mehr!
+
+RESOURCE ID: season_pass_january2027_event_duration
+TEXT: 5. Januar bis 2. Februar
+
+RESOURCE ID: season_pass_january2027_track_upgrade_header_description
+TEXT: Verdiene zusätzliche Belohnungen und schalte ein <b>Glücks-Klimbim</b> bei Stufe 100 frei!
+
+RESOURCE ID: season_pass_january2027_upgrade_description
+TEXT: Schnapp dir den GO-Pass-Deluxe: Januar, um die folgenden Belohnungen freizuschalten!
+
+• 1 Super-Brutmaschine
+• 1 <a href="https://niantic.helpshift.com/hc/faq/4945-what-is-the-lucky-trinket/">Glücks-Klimbim</a>, mit dem du und ein Freund deiner Wahl sofort Glücks-Freunde werdet
 • Und vieles mehr!
 
 RESOURCE ID: season_pass_july2025_event_duration
@@ -139441,16 +139550,16 @@ RESOURCE ID: weather_alert_safety_button
 TEXT: Ich bin in Sicherheit
 
 RESOURCE ID: weather_boost_active_1
-TEXT: {0}s {1} wird durch das Wetter verstärkt!
+TEXT: {1} von {0} wird durch das Wetter verstärkt!
 
 RESOURCE ID: weather_boost_active_2
-TEXT: {0}s {1} und {2} werden durch das Wetter verstärkt!
+TEXT: {1} und {2} von {0} werden durch das Wetter verstärkt!
 
 RESOURCE ID: weather_boost_active_3
-TEXT: {0}s {1}, {2} und {3} werden durch das Wetter verstärkt!
+TEXT: {1}, {2} und {3} von {0} werden durch das Wetter verstärkt!
 
 RESOURCE ID: weather_boost_active_4
-TEXT: {0}s {1}, {2}, {3} und {4} werden durch das Wetter verstärkt!
+TEXT: {1}, {2}, {3} und {4} von {0} werden durch das Wetter verstärkt!
 
 RESOURCE ID: weather_boost_bonus_stardust
 TEXT: Erhöhter Sternenstaub für das Fangen von Pokémon mit Wetterverstärkung
@@ -140126,6 +140235,9 @@ TEXT: Winterliche Wünsche
 RESOURCE ID: winter_wonderland_event_name
 TEXT: Winterwunderland
 
+RESOURCE ID: wishiwashi_transform
+TEXT: Lusardin hat seine Form geändert!
+
 RESOURCE ID: wonder_ticket
 TEXT: Wunderticket
 
@@ -140217,7 +140329,7 @@ RESOURCE ID: you_caught_day_night_pokemon
 TEXT: Du hast ein Pokémon für dein Feldbuch gefangen!
 
 RESOURCE ID: you_completed_milestone
-TEXT: Du hast einen Meilenstein erreicht! Erhalte deine Belohnung auf {0}s Trainerseite im Freunde-Menü.
+TEXT: Du hast einen Meilenstein erreicht! Erhalte deine Belohnung auf der Trainerseite von {0} im Freunde-Menü.
 
 RESOURCE ID: you_may_see_this_later
 TEXT: Dies könnte später angezeigt werden

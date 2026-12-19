@@ -1259,7 +1259,7 @@ RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GO खेलने के लिए, जगह से जुड़ी जानकारी की अनुमति की ज़रूरत होती है। जगह से जुड़ी अनुमतियां चालू करने के लिए, डिवाइस की सेटिंग में जाएं।
 
 RESOURCE ID: app_store_age_level_mismatch
-TEXT: Please create a child account with the login provider.
+TEXT: कृपया अपने लॉगनि प्रोवाइडर पर बच्चों वाला अकाउंट बनाएँ।
 
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: टैप किए गए ऐप्पल से आने वाले पोकेमॉन के पास, फ़्रूकीरा के विकास आइटम पकड़े होने की अधिक संभावना
@@ -5074,6 +5074,9 @@ TEXT: ऐप्लिन हेयरबैंड
 RESOURCE ID: avatar_hat_captainpikachu
 TEXT: कैप्टन पिकाचू टोपी
 
+RESOURCE ID: avatar_hat_clodsiresanta
+TEXT: छुट्टयिों वाली टोपी
+
 RESOURCE ID: avatar_hat_duraludon
 TEXT: डुरैलुडॉन हेल्मेट
 
@@ -7802,6 +7805,12 @@ TEXT: मोरपेको (हंग्री मोड)
 RESOURCE ID: avatar_shirt_mustard
 TEXT: मस्टर्ड जैकेट
 
+RESOURCE ID: avatar_shirt_newyearsblazer2027
+TEXT: नव वर्ष 2027 ड्रेस
+
+RESOURCE ID: avatar_shirt_newyearsjacket2027
+TEXT: नव वर्ष 2027 सूट
+
 RESOURCE ID: avatar_shirt_nightout
 TEXT: पोकेमॉन Night Out
 बेसबॉल जर्सी
@@ -7827,6 +7836,9 @@ TEXT: शाइनी मेलोएटा टी-शर्ट
 RESOURCE ID: avatar_shirt_staryusweater
 TEXT: स्टार्यू स्वेटर
 
+RESOURCE ID: avatar_shirt_stunfiskcardigan
+TEXT: स्टनफ़स्कि कार्डगिन
+
 RESOURCE ID: avatar_shirt_suitblue
 TEXT: GO Fest 2025 टॉप (नीला)
 
@@ -7844,6 +7856,9 @@ TEXT: टीम येल टॉप (क्रॉप्ड)
 
 RESOURCE ID: avatar_shirt_teamyellshirt
 TEXT: टीम येल टॉप
+
+RESOURCE ID: avatar_shirt_uglysweatertangrowth
+TEXT: टैंग्रोथ स्वेटर
 
 RESOURCE ID: avatar_shirt_volcanion
 TEXT: वोल्केनियन टी-शर्ट
@@ -29651,6 +29666,9 @@ TEXT: अधकि जानकारी की लिए <a href="https://pokem
 RESOURCE ID: details_link_key_mega_falinks_raid_day
 TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/falinks-super-mega-raid-day-2026">वेबसाइट</a> पर जाएँ।
 
+RESOURCE ID: details_link_key_mega_froslass_raid_day_2027jan9
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/froslass-super-mega-raid-day-2027">वेबसाइट</a> पर जाएँ।
+
 RESOURCE ID: details_link_key_mega_rayquaza_research
 TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/ozone-ascent-2026">वेबसाइट</a> पर जाएँ।
 
@@ -32627,6 +32645,9 @@ TEXT: फ़ेलिंक्स सुपर मेगा रेड दवि�
 RESOURCE ID: event_mega_falinks_raid_day_timed_research
 TEXT: फ़ेलिंक्स सुपर मेगा रेड दविस सीमति समय वाली रसिर्च
 
+RESOURCE ID: event_mega_froslass_raid_day_timed_research
+TEXT: फ़्रॉस्लैस सुपर मेगा रेड दविस सीमति समय वाली रसिर्च
+
 RESOURCE ID: event_mega_raichu_raid_day_timed_research
 TEXT: राइचू सुपर मेगा रेड दविस सीमति समय वाली रसिर्च
 
@@ -33272,6 +33293,9 @@ TEXT: रैंक 1 पर प्रदान
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_generic_rank
 TEXT: रैक {0} पर मिलेगा
+
+RESOURCE ID: event_pass_premium_reward_banner_bottom_text_gone_fishing_2027
+TEXT: रैंक 15 पर प्रदान
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_rank_15_reward
 TEXT: रैंक 15 पर प्रदान
@@ -46193,6 +46217,9 @@ TEXT: GO फ़ेस्टिवल ग्लोबल: {0} जिम बैट
 RESOURCE ID: gold_box_title
 TEXT: Gold Box
 
+RESOURCE ID: gone_fishing_2027_event_title
+TEXT: मछली पकड़ने चलें
+
 RESOURCE ID: google_auth_failed
 TEXT: पुष्टि नहीं की जा सकी। कृपया फिर से कोशिश करें।
 
@@ -53101,6 +53128,9 @@ TEXT: यह टकिट 28 नवंबर को अपने आप ऐक�
 RESOURCE ID: item_event_ticket_gray_details_megafalinksraidday
 TEXT: यह टकिट 23 मई को अपने आप ऐक्टविेट होकर, आपको स्पेशल बोनस का ऐक्सेस देगी।
 
+RESOURCE ID: item_event_ticket_gray_details_megafroslassraidday
+TEXT: यह टकिट 9 जनवरी को अपने आप ऐक्टविेट होकर, आपको स्पेशल बोनस का ऐक्सेस देगी।
+
 RESOURCE ID: item_event_ticket_gray_details_megagalladeraidday
 TEXT: यह टिकट अपने आप ऐक्टिवेट होकर 11 जनवरी को मिलने वाले स्पेशल बोनस का ऐक्सेस आपको देगा।
 
@@ -54184,6 +54214,9 @@ TEXT: पोकेमॉन को पकड़ने में और भी �
 
 RESOURCE ID: item_golden_razz_berry_name
 TEXT: गोल्डन रैज़ बेरी
+
+RESOURCE ID: item_gone_fishing_2027_milestone_name
+TEXT: फ़शििंग पोज़
 
 RESOURCE ID: item_gotour2023_event_ticket_details_no_version_selected
 TEXT: यह टिकट अपने आप एक्टिवेट होकर आपको स्पेशल GO Tour का एक्सेस देगा : होएन बोनस और कॉन्टेंट।
@@ -58360,6 +58393,15 @@ TEXT: GO पास डीलक्स - ट्रॉपकिल पैराड
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: GO पास डीलक्स - ट्रॉपकिल पैराडाइस
 
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_base_track_title
+TEXT: GO पास - मछली पकड़ने चलें
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_plus_6_ranks_title
+TEXT: GO पास डीलक्स - मछली पकड़ने चलें + 6 रैंक
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_track_title
+TEXT: GO पास डीलक्स - मछली पकड़ने चलें
+
 RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
 TEXT: GO पास - विंटर मैराथन
 
@@ -58413,6 +58455,26 @@ TEXT: ये रविार्ड पाने के लिए GO पास �
 • 1,000 ग्लेली मेगा एनर्जी
 • रेयर कैंडी XL
 • और भी बहुत कुछ!
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_details_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/gone-fishing-2027">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_event_duration
+TEXT: 19 जनवरी – 25 जनवरी
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_01_free_bonus
+TEXT: 2× रेनी अट्रैक्ट मॉड्यूल का समय
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_20_free_bonus
+TEXT: बढ़यिा, बहुत बढ़यिा और बेहतरीन थ्रो के लिए 2× XP
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_upgrade_description
+TEXT: नीचे दयिे गए रविॉर्ड को अनलॉक करने के लिए GO पास डीलक्स - मछली पकड़ने चलें खरीदें!
+
+• फ़शििंग पोज़
+• इवेंट की थीम वाले पोकेमॉन से मुलाकातें
+• रेयर कैंडी XL
+• और-भी बहुत कुछ! 
 
 RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
 TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/pokemon-champions-celebration-event-2026">वेबसाइट</a> पर जाएँ।
@@ -60797,6 +60859,31 @@ TEXT: After you Mega Evolve a Pokémon for the first time, you can Mega Evolve i
 RESOURCE ID: mega_evolve_prompt_title
 TEXT: Mega Evolve {0}
 
+RESOURCE ID: mega_froslass_global_challenge
+TEXT: फ़्रॉस्लैस सुपर मेगा रेड दविस ग्लोबल चैलेंज
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_title
+TEXT: फ़्रॉस्लैस सुपर मेगा रेड दविस टकिट
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_description
+TEXT: स्थानीय समयानुसार, शनविार, 9 जनवरी 2027 को दोपहर 2:00 बजे से शाम 5:00 बजे तक स्पेशल बोनस को ऐक्सेस करने की टकिट।
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_rewards
+TEXT: <b>शामलि बोनस -</b>
+• जमि के फ़ोटो डस्कि स्पनि करने से 8 अतरिक्ति रेड पास
+• रेड से रेयर कैंडी XL प्राप्त करने की अधकि संभावना
+• सफल सुपर मेगा रेड के लिए 5,000 अतरिक्ति स्टार-डस्ट
+• सफल सुपर मेगा रेड के लिए 5,000 अतरिक्ति XP
+
+RESOURCE ID: mega_froslass_raid_day_event_name
+TEXT: फ़्रॉस्लैस सुपर मेगा रेड दविस
+
+RESOURCE ID: mega_froslass_raid_day_level_4_cp_boost_bonus
+TEXT: सुपर मैक्स लेवल वाले मेगा फ़्रॉस्लैस का CP, 12 जनवरी प्रातः 1:30 बजे से 25 जनवरी 2027 प्रातः 1:30 बजे (IST) तक बढ़ा रहेगा।
+
+RESOURCE ID: mega_froslass_raid_day_weather_ball_ice_power_boost_bonus
+TEXT: आइस टाइप वेदर बॉल+ अटैक की शक्ति, 12 जनवरी प्रातः 1:30 बजे से 25 जनवरी 2027 प्रातः 1:30 बजे (IST) तक बढ़ी रहेगी।
+
 RESOURCE ID: mega_gallade_raid_day_event_name
 TEXT: रेड दिवस - मेगा गलेड
 
@@ -61201,10 +61288,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for hi-IN
-at SHA a3313a8a652
-Pipeline 4213132, job 62061509
-Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
+TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for hi-IN
+at SHA b332b518703
+Pipeline 4221262, job 62165142
+Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -85556,6 +85643,9 @@ TEXT: फ़्लाइंग टाइप के कसिी रेड बॉ
 
 RESOURCE ID: quest_defeat_ghost_fire_type_raid_singular
 TEXT: फ़ायर या घोस्ट टाइप रेड बॉस को हराएँ
+
+RESOURCE ID: quest_defeat_ice_ghost_type_raid_singular
+TEXT: आइस या घोस्ट टाइप रेड बॉस को हराएँ
 
 RESOURCE ID: quest_defeat_jessie_james_plural
 TEXT: जेसी: हम फिर से जा रहे हैं!
@@ -117392,6 +117482,9 @@ TEXT: अधिक जानकारी की लिए <a href="https://pokem
 RESOURCE ID: season_pass_details_link_january2026
 TEXT: अधिक जानकारी की लिए <a href="https://pokemongo.com/news/go-pass-january-2026">वेबसाइट</a> पर जाएं।
 
+RESOURCE ID: season_pass_details_link_january2027
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/go-pass">वेबसाइट</a> पर जाएँ।
+
 RESOURCE ID: season_pass_details_link_july
 TEXT: अधिक जानकारी की लिए, <a href="https://pokemongo.com/post/go-pass-july-2025">वेबसाइट</a> पर जाएं।
 
@@ -117522,6 +117615,9 @@ TEXT: नीचे दयिे गए रविॉर्ड को अनलॉ
 • 3 प्रीमयिम बैटल पास
 • और-भी बहुत कुछ!
 
+RESOURCE ID: season_pass_gone_fishing_2027_track_upgrade_header_description
+TEXT: रैंक 15 पर अतरिक्ति रविॉर्ड पाएँ और <b>फ़शििंग पोज़</b> अनलॉक करें!
+
 RESOURCE ID: season_pass_halloween_2025_event_duration
 TEXT: 21 अक्तूबर – 2 नवंबर
 
@@ -117588,6 +117684,18 @@ TEXT: नीचे दयिे गए रविॉर्ड को अनलॉ
 • एक सुपर इनक्यूबेटर
 • एक  <a href="https://scopelyexplore.helpshift.com/hc/faq/1147-what-is-the-lucky-trinket/"> लकी चार्म</a>, जो आपको आपकी पसंद के एक दोस्त के साथ तुरंत लकी दोस्त बनाएगा
 • और और-भी बहुत कुछ!
+
+RESOURCE ID: season_pass_january2027_event_duration
+TEXT: 5 जनवरी – 2 फ़रवरी
+
+RESOURCE ID: season_pass_january2027_track_upgrade_header_description
+TEXT: अतरिक्ति रविॉर्ड जीतकर रैंक 100 पर एक <b>लकी चार्म</b> अनलॉक करें!
+
+RESOURCE ID: season_pass_january2027_upgrade_description
+TEXT: नीचे दयिे गए रविॉर्ड को अनलॉक करने के लिए GO पास डीलक्स - जनवरी खरीदें!
+• एक सुपर इनक्यूबेटर
+• एक  <a href="https://niantic.helpshift.com/hc/faq/4945-what-is-the-lucky-trinket/"> लकी चार्म</a>, जो आपको आपकी पसंद के एक दोस्त के साथ तुरंत लकी दोस्त बनाएगा
+• और और-भी बहुत कुछ! 
 
 RESOURCE ID: season_pass_july2025_event_duration
 TEXT: 1 जुलाई – 5 अगस्त
@@ -136838,6 +136946,9 @@ TEXT: Winter Wishes
 
 RESOURCE ID: winter_wonderland_event_name
 TEXT: विंटर वंडरलैंड
+
+RESOURCE ID: wishiwashi_transform
+TEXT: वशिीवाशी ने फ़ॉर्म बदला!
 
 RESOURCE ID: wonder_ticket
 TEXT: अजूबा टिकट

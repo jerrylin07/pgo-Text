@@ -5213,6 +5213,9 @@ TEXT: Serre-tête Verpom
 RESOURCE ID: avatar_hat_captainpikachu
 TEXT: Casquette Capitaine Pikachu
 
+RESOURCE ID: avatar_hat_clodsiresanta
+TEXT: Serre-tête fêtes de fin d’année
+
 RESOURCE ID: avatar_hat_duraludon
 TEXT: Casque Duralugon
 
@@ -8078,6 +8081,12 @@ TEXT: Combinaison Morpeko (Mode Affamé)
 RESOURCE ID: avatar_shirt_mustard
 TEXT: Veste style Mustar
 
+RESOURCE ID: avatar_shirt_newyearsblazer2027
+TEXT: Veste Nouvel An 2027
+
+RESOURCE ID: avatar_shirt_newyearsjacket2027
+TEXT: Haut de costume Nouvel An 2027
+
 RESOURCE ID: avatar_shirt_nightout
 TEXT: Maillot de base-ball
 Soirée électrisante Pokémon
@@ -8103,6 +8112,9 @@ TEXT: T-shirt Meloetta chromatique
 RESOURCE ID: avatar_shirt_staryusweater
 TEXT: Pull Stari
 
+RESOURCE ID: avatar_shirt_stunfiskcardigan
+TEXT: Cardigan Limonde
+
 RESOURCE ID: avatar_shirt_suitblue
 TEXT: Haut Festival GO 2025 (bleu)
 
@@ -8120,6 +8132,9 @@ TEXT: Haut Team Yell (crop)
 
 RESOURCE ID: avatar_shirt_teamyellshirt
 TEXT: Haut Team Yell
+
+RESOURCE ID: avatar_shirt_uglysweatertangrowth
+TEXT: Pull Bouldeneu
 
 RESOURCE ID: avatar_shirt_volcanion
 TEXT: T-shirt Volcanion
@@ -32140,6 +32155,9 @@ TEXT: Pour plus d’informations, rends-toi sur le <a href="https://pokemongo.co
 RESOURCE ID: details_link_key_mega_falinks_raid_day
 TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/falinks-super-mega-raid-day-2026">site Web</a>.
 
+RESOURCE ID: details_link_key_mega_froslass_raid_day_2027jan9
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/froslass-super-mega-raid-day-2027">site Web</a>.
+
 RESOURCE ID: details_link_key_mega_rayquaza_research
 TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/ozone-ascent-2026">site Web</a>.
 
@@ -35119,6 +35137,9 @@ TEXT: Journée de Super Méga-Raids Hexadron
 RESOURCE ID: event_mega_falinks_raid_day_timed_research
 TEXT: Étude ponctuelle Journée de Super Méga-Raids Hexadron
 
+RESOURCE ID: event_mega_froslass_raid_day_timed_research
+TEXT: Étude ponctuelle Journée de Super Méga-Raids Momartik
+
 RESOURCE ID: event_mega_raichu_raid_day_timed_research
 TEXT: Étude ponctuelle Journée de Super Méga-Raids Raichu
 
@@ -35763,6 +35784,9 @@ TEXT: Récompense obtenue au rang 1
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_generic_rank
 TEXT: Récompense obtenue au rang {0}
+
+RESOURCE ID: event_pass_premium_reward_banner_bottom_text_gone_fishing_2027
+TEXT: Récompense obtenue au rang 15
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_rank_15_reward
 TEXT: Récompense obtenue au rang 15
@@ -48836,6 +48860,9 @@ TEXT: Festival GO mondial : gagne {0} combats d’Arène
 RESOURCE ID: gold_box_title
 TEXT: Boîte Or
 
+RESOURCE ID: gone_fishing_2027_event_title
+TEXT: À la pêche
+
 RESOURCE ID: google_auth_failed
 TEXT: Authentification impossible. Essaye à nouveau.
 
@@ -55738,6 +55765,9 @@ TEXT: Ce ticket s’activera automatiquement le 28 novembre pour te donner acc�
 RESOURCE ID: item_event_ticket_gray_details_megafalinksraidday
 TEXT: Ce ticket s’activera automatiquement le 23 mai pour te donner accès à des bonus spéciaux, où que tu sois.
 
+RESOURCE ID: item_event_ticket_gray_details_megafroslassraidday
+TEXT: Ce ticket s’activera automatiquement le 9 janvier pour te donner accès à des bonus spéciaux, où que tu sois.
+
 RESOURCE ID: item_event_ticket_gray_details_megagalladeraidday
 TEXT: Ce ticket s’activera automatiquement pour te donner accès à des bonus spéciaux le 11 janvier, où que tu sois.
 
@@ -56821,6 +56851,9 @@ TEXT: Si tu en donnes à manger à un Pokémon, il sera bien plus facile à attr
 
 RESOURCE ID: item_golden_razz_berry_name
 TEXT: Baie Framby dorée
+
+RESOURCE ID: item_gone_fishing_2027_milestone_name
+TEXT: Pose pêche
 
 RESOURCE ID: item_gotour2023_event_ticket_details_no_version_selected
 TEXT: Ce ticket sera automatiquement activé et te donnera accès à des bonus et contenus spéciaux du Circuit Pokémon GO : Hoenn.
@@ -61000,6 +61033,15 @@ TEXT: Passe GO deluxe : Paradis tropical + 6 rangs
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: Passe GO deluxe : Paradis tropical
 
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_base_track_title
+TEXT: Passe GO : À la pêche
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_plus_6_ranks_title
+TEXT: Passe GO deluxe : À la pêche + 6 rangs
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_track_title
+TEXT: Passe GO deluxe : À la pêche
+
 RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
 TEXT: Passe GO : Marathon hivernal
 
@@ -61052,6 +61094,26 @@ TEXT: Achète le Passe GO deluxe : Fêtes d’hiver pour déverrouiller des r�
 • Un passe de combat premium
 • 1 000 Méga-Énergies Oniglali
 • Des Super Bonbons L
+• Et bien plus encore !
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_details_link
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/gone-fishing-2027">site Web</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_event_duration
+TEXT: Du 19 au 25 janvier
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_01_free_bonus
+TEXT: Les Modules Leurre Pluvieux durent 2 fois plus longtemps
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_20_free_bonus
+TEXT: 2 fois plus de PX pour chaque Joli, Super ou Excellent lancer
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_upgrade_description
+TEXT: Achète le Passe GO deluxe : À la pêche pour déverrouiller les récompenses suivantes !
+
+• La Pose pêche
+• Des rencontres avec des Pokémon sur le thème de l’évènement
+• Des Super Bonbons L
 • Et bien plus encore !
 
 RESOURCE ID: live_ops_event_pass_2027_synapse_winter_details_link
@@ -63478,6 +63540,31 @@ TEXT: Après une première Méga-Évolution d’un Pokémon, tu peux le refaire 
 RESOURCE ID: mega_evolve_prompt_title
 TEXT: Faire méga-évoluer {0}
 
+RESOURCE ID: mega_froslass_global_challenge
+TEXT: Défi global Journée de Super Méga-Raids Momartik
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_title
+TEXT: Ticket pour la Journée de Super Méga-Raids Momartik
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_description
+TEXT: Un ticket pour accéder à des bonus spéciaux le samedi 9 janvier 2027 de 14h à 17h, heures locales, où que tu sois.
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_rewards
+TEXT: <b>Donne accès aux bonus suivants :</b>
+• 8 passes de Raid supplémentaires en faisant tourner les PhotoDisques des Arènes
+• Plus de chances de recevoir un Super Bonbon L des Raids
+• 5 000 Poussières Étoiles supplémentaires pour chaque Super Méga-Raid remporté
+• 5 000 PX supplémentaires pour chaque Super Méga-Raid remporté
+
+RESOURCE ID: mega_froslass_raid_day_event_name
+TEXT: Journée de Super Méga-Raids Momartik
+
+RESOURCE ID: mega_froslass_raid_day_level_4_cp_boost_bonus
+TEXT: Les PC de Méga-Momartik ayant atteint le Super Niveau Max seront augmentés du 11 janvier à midi au 24 janvier 2027 à midi PST.
+
+RESOURCE ID: mega_froslass_raid_day_weather_ball_ice_power_boost_bonus
+TEXT: L’attaque Ball’Météo + de type Glace sera plus puissante du 11 janvier à midi au 24 janvier 2027 à midi PST.
+
 RESOURCE ID: mega_gallade_raid_day_event_name
 TEXT: Journée de Raids : Méga-Gallame
 
@@ -63881,10 +63968,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for fr-FR
-at SHA a3313a8a652
-Pipeline 4213132, job 62061509
-Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
+TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for fr-FR
+at SHA b332b518703
+Pipeline 4221262, job 62165142
+Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: PLUIE DE MÉTÉORES
@@ -88292,6 +88379,9 @@ TEXT: Gagne contre un Boss de Raid de type Vol
 
 RESOURCE ID: quest_defeat_ghost_fire_type_raid_singular
 TEXT: Gagne contre un Boss de Raid de type Feu ou Spectre
+
+RESOURCE ID: quest_defeat_ice_ghost_type_raid_singular
+TEXT: Gagne contre un Boss de Raid de type Glace ou Spectre
 
 RESOURCE ID: quest_defeat_jessie_james_plural
 TEXT: Bats Jessie ou James {0} fois
@@ -120271,6 +120361,9 @@ TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/go-pass-
 RESOURCE ID: season_pass_details_link_january2026
 TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/go-pass-january-2026">site Web</a>.
 
+RESOURCE ID: season_pass_details_link_january2027
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/go-pass">site Web</a>.
+
 RESOURCE ID: season_pass_details_link_july
 TEXT: Tous les détails sont sur le <a href="https://pokemongolive.com/post/go-pass-july-2025">site Web</a>.
 
@@ -120401,6 +120494,9 @@ TEXT: Achète le Passe GO deluxe : Taxi volant pour déverrouiller les récomp
 • 3 passes de combat premium
 • Et bien plus encore !
 
+RESOURCE ID: season_pass_gone_fishing_2027_track_upgrade_header_description
+TEXT: Gagne des récompenses supplémentaires et déverrouille la <b>Pose pêche</b> au rang 15 !
+
 RESOURCE ID: season_pass_halloween_2025_event_duration
 TEXT: Du 21 octobre au 2 novembre
 
@@ -120467,6 +120563,19 @@ TEXT: Achète le Passe GO deluxe : janvier pour déverrouiller les récompense
 
 • Un Super-Incubateur
 • Un <a href="https://scopelyexplore.helpshift.com/hc/faq/1147-what-is-the-lucky-trinket/">Bibelot Chance</a>, qui te permet de devenir instantanément Ami Chanceux avec l’ami de ton choix
+• Et plus encore !
+
+RESOURCE ID: season_pass_january2027_event_duration
+TEXT: Du 5 janvier au 2 février
+
+RESOURCE ID: season_pass_january2027_track_upgrade_header_description
+TEXT: Gagne des récompenses supplémentaires et déverrouille un <b>Bibelot Chance</b> lorsque tu atteins le rang 100 !
+
+RESOURCE ID: season_pass_january2027_upgrade_description
+TEXT: Achète le Passe GO deluxe : janvier pour déverrouiller les récompenses suivantes !
+
+• Un Super-Incubateur
+• Un <a href="https://niantic.helpshift.com/hc/faq/4945-what-is-the-lucky-trinket/">Bibelot Chance</a>, qui te permet de devenir instantanément Ami Chanceux avec l’ami de ton choix
 • Et plus encore !
 
 RESOURCE ID: season_pass_july2025_event_duration
@@ -139772,6 +139881,9 @@ TEXT: Vœux d’hiver
 
 RESOURCE ID: winter_wonderland_event_name
 TEXT: Hiver merveilleux
+
+RESOURCE ID: wishiwashi_transform
+TEXT: Froussardine a changé de forme !
 
 RESOURCE ID: wonder_ticket
 TEXT: Ticket merveilleux

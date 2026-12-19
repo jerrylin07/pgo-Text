@@ -5266,6 +5266,9 @@ TEXT: Diadema de Applin
 RESOURCE ID: avatar_hat_captainpikachu
 TEXT: Gorra de Capitán Pikachu
 
+RESOURCE ID: avatar_hat_clodsiresanta
+TEXT: Diadema festiva
+
 RESOURCE ID: avatar_hat_duraludon
 TEXT: Casco de Duraludon
 
@@ -8188,6 +8191,12 @@ TEXT: Overol de Morpeko (Forma Voraz)
 RESOURCE ID: avatar_shirt_mustard
 TEXT: Chamarra estilo Mostaz
 
+RESOURCE ID: avatar_shirt_newyearsblazer2027
+TEXT: Chamarra corta de Año Nuevo 2027
+
+RESOURCE ID: avatar_shirt_newyearsjacket2027
+TEXT: Chamarra de Año Nuevo 2027
+
 RESOURCE ID: avatar_shirt_nightout
 TEXT: Camiseta de béisbol de
 Noche Electrizante Pokémon
@@ -8213,6 +8222,9 @@ TEXT: Camiseta de Meloetta brillante
 RESOURCE ID: avatar_shirt_staryusweater
 TEXT: Suéter de Staryu
 
+RESOURCE ID: avatar_shirt_stunfiskcardigan
+TEXT: Cárdigan de Stunfisk
+
 RESOURCE ID: avatar_shirt_suitblue
 TEXT: Chamarra azul del Festival de GO 2025
 
@@ -8230,6 +8242,9 @@ TEXT: Top corto del Equipo Yell
 
 RESOURCE ID: avatar_shirt_teamyellshirt
 TEXT: Top largo del Equipo Yell
+
+RESOURCE ID: avatar_shirt_uglysweatertangrowth
+TEXT: Suéter de Tangrowth
 
 RESOURCE ID: avatar_shirt_volcanion
 TEXT: Camiseta de Volcanion
@@ -29895,6 +29910,9 @@ TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/n
 RESOURCE ID: details_link_key_mega_falinks_raid_day
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/falinks-super-mega-raid-day-2026">sitio web</a>.
 
+RESOURCE ID: details_link_key_mega_froslass_raid_day_2027jan9
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/froslass-super-mega-raid-day-2027">sitio web</a>.
+
 RESOURCE ID: details_link_key_mega_rayquaza_research
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/ozone-ascent-2026">sitio web</a>.
 
@@ -32870,6 +32888,9 @@ TEXT: Día de Supermegaincursiones de Falinks
 RESOURCE ID: event_mega_falinks_raid_day_timed_research
 TEXT: Investigación Temporal del Día de Supermegaincursiones de Falinks
 
+RESOURCE ID: event_mega_froslass_raid_day_timed_research
+TEXT: Investigación Temporal del Día de Supermegaincursiones de Froslass
+
 RESOURCE ID: event_mega_raichu_raid_day_timed_research
 TEXT: Investigación Temporal del Día de Supermegaincursiones de Raichu
 
@@ -33514,6 +33535,9 @@ TEXT: Se obtiene en el rango 1
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_generic_rank
 TEXT: Se obtiene en el rango {0}
+
+RESOURCE ID: event_pass_premium_reward_banner_bottom_text_gone_fishing_2027
+TEXT: Se obtiene en el rango 15
 
 RESOURCE ID: event_pass_premium_reward_banner_bottom_text_rank_15_reward
 TEXT: Se obtiene en el rango 15
@@ -46473,6 +46497,9 @@ TEXT: Festival de Pokémon GO Global: Gana {0} combates de Gimnasio
 RESOURCE ID: gold_box_title
 TEXT: Caja Oro
 
+RESOURCE ID: gone_fishing_2027_event_title
+TEXT: De pesca
+
 RESOURCE ID: google_auth_failed
 TEXT: No se puede verificar esta cuenta. Vuelve a intentarlo más tarde o prueba con otra cuenta vinculada.
 
@@ -53343,6 +53370,9 @@ TEXT: Esta entrada se activará automáticamente el 28 de noviembre para darte a
 RESOURCE ID: item_event_ticket_gray_details_megafalinksraidday
 TEXT: Esta entrada se activará automáticamente el 23 de mayo para darte acceso a las bonificaciones especiales, estés donde estés.
 
+RESOURCE ID: item_event_ticket_gray_details_megafroslassraidday
+TEXT: Esta entrada se activará automáticamente el 9 de enero para darte acceso a las bonificaciones especiales, estés donde estés.
+
 RESOURCE ID: item_event_ticket_gray_details_megagalladeraidday
 TEXT: Esta entrada se activará automáticamente para darte acceso a las bonificaciones especiales el 11 de enero, estés donde estés.
 
@@ -54408,6 +54438,9 @@ TEXT: Al usarla con un Pokémon, se atrapa con más facilidad.
 
 RESOURCE ID: item_golden_razz_berry_name
 TEXT: Baya Frambu Dorada
+
+RESOURCE ID: item_gone_fishing_2027_milestone_name
+TEXT: Pose de Pesca
 
 RESOURCE ID: item_gotour2023_event_ticket_details_no_version_selected
 TEXT: Esta entrada se activará automáticamente para darte acceso a bonificaciones especiales asociadas con el Tour de Pokémon GO: Hoenn.
@@ -58576,6 +58609,15 @@ TEXT: Pase de GO Deluxe: Paraíso tropical + 6 rangos
 RESOURCE ID: live_ops_event_pass_2026_tropical_paradise_deluxe_track_title
 TEXT: Pase de GO Deluxe: Paraíso tropical
 
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_base_track_title
+TEXT: Pase de GO: De pesca
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_plus_6_ranks_title
+TEXT: Pase de GO Deluxe: De pesca + 6 rangos
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_deluxe_track_title
+TEXT: Pase de GO Deluxe: De pesca
+
 RESOURCE ID: live_ops_event_pass_2027_winter_marathon_base_track_title
 TEXT: Pase de GO: Maratón del hielo
 
@@ -58627,6 +58669,26 @@ TEXT: Adquiere el Pase de GO Deluxe: Fiestas invernales para desbloquear recompe
 • Encuentros con Pokémon del evento
 • Pase de Combate Prémium
 • 1,000 Megaenergías Glalie
+• Caramelos Raros XL
+• ¡Y mucho más!
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_details_link
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/gone-fishing-2027">sitio web</a>.
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_event_duration
+TEXT: Del 19 al 25 de enero
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_01_free_bonus
+TEXT: 2× duración de los Módulos Señuelo Lluviosos
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_rank_20_free_bonus
+TEXT: 2× EXP por hacer lanzamientos buenos, geniales y excelentes
+
+RESOURCE ID: live_ops_event_pass_2027_gone_fishing_upgrade_description
+TEXT: ¡Adquiere el Pase de GO Deluxe: De pesca para desbloquear las siguientes recompensas!
+
+• Pose de Pesca
+• Encuentros con Pokémon del evento
 • Caramelos Raros XL
 • ¡Y mucho más!
 
@@ -61026,6 +61088,31 @@ TEXT: Una vez que hayas megaevolucionado a un Pokémon por primera vez, puedes m
 RESOURCE ID: mega_evolve_prompt_title
 TEXT: Megaevoluciona a {0}
 
+RESOURCE ID: mega_froslass_global_challenge
+TEXT: Desafío Global del Día de Supermegaincursiones de Froslass
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_title
+TEXT: Entrada: Día de Supermegaincursiones de Froslass
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_description
+TEXT: Una entrada para acceder a bonificaciones especiales el sábado 9 de enero de 2027 de 2:00 p. m. a 5:00 p. m. en tu hora local, estés donde estés.
+
+RESOURCE ID: mega_froslass_raid_day_2027_ticket_rewards
+TEXT: <b>Las bonificaciones incluyen:</b>
+• Ocho Pases de Incursión adicionales al girar fotodiscos en Gimnasios
+• Mayor probabilidad de recibir Caramelos Raros XL en incursiones
+• 5,000 Polvos Estrella adicionales al completar supermegaincursiones
+• 5,000 EXP adicionales al completar supermegaincursiones
+
+RESOURCE ID: mega_froslass_raid_day_event_name
+TEXT: Día de Supermegaincursiones de Froslass
+
+RESOURCE ID: mega_froslass_raid_day_level_4_cp_boost_bonus
+TEXT: Los Mega-Froslass en el nivel supermáximo verán sus PC incrementados del 11 de noviembre a las 12:00 p. m. al 24 de enero de 2027 a las 12:00 p. m. PST.
+
+RESOURCE ID: mega_froslass_raid_day_weather_ball_ice_power_boost_bonus
+TEXT: El ataque de tipo Hielo Meteorobola+ incrementará su poder del 11 de enero a las 12:00 p. m. al 24 de enero de 2027 a las 12:00 p. m. PST.
+
 RESOURCE ID: mega_gallade_raid_day_event_name
 TEXT: Día de Incursiones: Mega-Gallade
 
@@ -61429,10 +61516,10 @@ at SHA 0b3915937aff7
 Pipeline 2177475, job 26434025
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-17T03:00:49.584490+00:00 for es-MX
-at SHA a3313a8a652
-Pipeline 4213132, job 62061509
-Patch from: 0.443.0-SHA-c412ad09-RC2, 0.441.2-SHA-3e3a27a3-RC1
+TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for es-MX
+at SHA b332b518703
+Pipeline 4221262, job 62165142
+Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEOROS
@@ -85691,6 +85778,9 @@ TEXT: Derrota a un Jefe de Incursión de tipo Volador
 
 RESOURCE ID: quest_defeat_ghost_fire_type_raid_singular
 TEXT: Derrota a un Jefe de Incursión de tipo Fuego o Fantasma
+
+RESOURCE ID: quest_defeat_ice_ghost_type_raid_singular
+TEXT: Derrota a un Jefe de Incursión de tipo Hielo o Fantasma
 
 RESOURCE ID: quest_defeat_jessie_james_plural
 TEXT: Derrota a Jessie o James {0} veces
@@ -117079,6 +117169,9 @@ TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/n
 RESOURCE ID: season_pass_details_link_january2026
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/go-pass-january-2026">sitio web</a>.
 
+RESOURCE ID: season_pass_details_link_january2027
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/go-pass">sitio web</a>.
+
 RESOURCE ID: season_pass_details_link_july
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/post/go-pass-july-2025">sitio web</a>.
 
@@ -117209,6 +117302,9 @@ TEXT: ¡Compra el Pase de GO Deluxe: Taxi volador para desbloquear las siguiente
 • 3 Pases de Combate Prémium
 • ¡Y mucho más!
 
+RESOURCE ID: season_pass_gone_fishing_2027_track_upgrade_header_description
+TEXT: ¡Obtén recompensas adicionales y desbloquea la <b>Pose de Pesca</b> en el rango 15!
+
 RESOURCE ID: season_pass_halloween_2025_event_duration
 TEXT: Del 21 de octubre al 2 de noviembre
 
@@ -117271,6 +117367,19 @@ TEXT: ¡Adquiere el Pase de GO Deluxe: Enero para desbloquear las siguientes rec
 
 • Una Superincubadora
 • Un <a href="https://scopelyexplore.helpshift.com/hc/faq/1147-what-is-the-lucky-trinket/">Adorno Suerte</a>, que te permite entablar una Amistad con Suerte al instante con quien elijas
+• ¡Y mucho más!
+
+RESOURCE ID: season_pass_january2027_event_duration
+TEXT: Del 5 de enero al 2 de febrero
+
+RESOURCE ID: season_pass_january2027_track_upgrade_header_description
+TEXT: ¡Obtén recompensas adicionales y desbloquea un <b>Adorno Suerte</b> en el rango 100!
+
+RESOURCE ID: season_pass_january2027_upgrade_description
+TEXT: ¡Adquiere el Pase de GO Deluxe: Enero para desbloquear las siguientes recompensas!
+
+• Una Superincubadora
+• Un <a href="https://niantic.helpshift.com/hc/faq/4945-what-is-the-lucky-trinket/">Adorno Suerte</a>, que te permite entablar una Amistad con Suerte al instante con quien elijas
 • ¡Y mucho más!
 
 RESOURCE ID: season_pass_july2025_event_duration
@@ -136506,6 +136615,9 @@ TEXT: Deseos invernales
 
 RESOURCE ID: winter_wonderland_event_name
 TEXT: Paraíso Invernal
+
+RESOURCE ID: wishiwashi_transform
+TEXT: ¡Wishiwashi cambió de forma!
 
 RESOURCE ID: wonder_ticket
 TEXT: Entrada Maravillosa
