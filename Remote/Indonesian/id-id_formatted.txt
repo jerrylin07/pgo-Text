@@ -35109,6 +35109,9 @@ TEXT: ditukarkan
 RESOURCE ID: filter_key_year
 TEXT: tahun
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: latarbelakang
 
@@ -51506,6 +51509,18 @@ TEXT: Penelitian Berwaktu Premium Inteleon Gigantamax
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Tiket Hari Pertarungan Max Inteleon Gigantamax
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Event Pertarungan Max Spesial Inteleon Gigantamax
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Bonus Tiket Event Pertarungan Max Spesial Inteleon Gigantamax
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Penelitian Berwaktu Premium Event Spesial Inteleon Gigantamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Tiket Event Pertarungan Max Spesial Inteleon Gigantamax
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">situs web</a>.
 
@@ -51522,6 +51537,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_rewards
 TEXT: <b>Termasuk:</b>
 • XP ×2 dari Pertarungan Max
 • Penelitian Berwaktu yang berhadiah 6.400 Partikel Max, 25.000 XP, dan 1 Jamur Max
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Untuk detail lebih lanjut, kunjungi <a href="https://pokemongo.com/news/gmax-inteleon-returns">situs web</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Inteleon Gigantamax muncul di Pertarungan Max
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Tiket untuk mengakses bonus spesial pada 17 Januari 2027, mulai pukul 14.00 hingga 17.00 waktu setempat, di mana pun kamu berada.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Tiket ini akan aktif secara otomatis dan memberimu akses ke bonus spesial pada tanggal 17 Januari, di mana pun kamu berada.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
+TEXT: <b>Termasuk:</b>
+• XP ×2 dari Pertarungan Max
+• Penelitian Berwaktu yang berhadiah 6.400 Partikel Max, 25.000 XP, dan 1 Jamur Max.
 
 RESOURCE ID: into_depths_event_name
 TEXT: Menuju Kedalaman
@@ -60938,7 +60970,7 @@ RESOURCE ID: mega_froslass_raid_day_2027_ticket_title
 TEXT: Tiket Hari Raid Mega Super Froslass
 
 RESOURCE ID: mega_froslass_raid_day_2027_ticket_description
-TEXT: Tiket untuk mengakses bonus spesial pada Sabtu, 9 Januari 2027, mulai pukul 14.00 hingga 22.00 waktu setempat, di mana pun kamu berada.
+TEXT: Tiket untuk mengakses bonus spesial pada Sabtu, 9 Januari 2027, mulai pukul 14.00 hingga 17.00 waktu setempat, di mana pun kamu berada.
 
 RESOURCE ID: mega_froslass_raid_day_2027_ticket_rewards
 TEXT: <b>Termasuk Bonus:</b>
@@ -61359,10 +61391,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for id-ID
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for id-ID
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: HUJAN METEOR
@@ -119004,8 +119036,14 @@ TEXT: Laju Penyegaran telah diatur ke Tinggi.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Laju Penyegaran telah diatur ke Rendah.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Remember Last-Used Poké Ball
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: The type of Poké Ball you last used will be automatically selected at the beginning of your next Pokémon encounter.

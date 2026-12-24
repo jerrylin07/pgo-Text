@@ -37636,6 +37636,9 @@ TEXT: Scambiato
 RESOURCE ID: filter_key_year
 TEXT: year
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: sfondo
 
@@ -54090,6 +54093,18 @@ TEXT: Ricerca a tempo premium dedicata ad Inteleon Gigamax
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Biglietto per la giornata Lotte Dynamax dedicata ad Inteleon Gigamax
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Evento speciale con Lotta Dynamax contro Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Bonus del biglietto per l’evento speciale con Lotta Dynamax contro Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Ricerca a tempo premium dell’evento speciale dedicato a Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Biglietto dell’evento speciale con Lotta Dynamax contro Inteleon Gigamax
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Per ulteriori informazioni, visita il <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">sito</a>.
 
@@ -54103,6 +54118,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_details
 TEXT: Questo biglietto si attiverà automaticamente garantendoti l’accesso ai bonus speciali il 5 dicembre, ovunque ti trovi.
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Include:</b>
+• Doppio dei PE dalle Lotte Dynamax
+• Una ricerca a tempo che avrà come ricompensa 6.400 particelle Dynamax, 25.000 PE e un Fungomax
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Per ulteriori informazioni, visita il <a href="https://pokemongo.com/news/gmax-inteleon-returns">sito</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Inteleon Gigamax sta apparendo nelle Lotte Dynamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Un biglietto per accedere ai bonus speciali il 17 gennaio 2027 dalle 14:00 alle 17:00 ora locale, ovunque ti trovi.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Questo biglietto si attiverà automaticamente garantendoti l’accesso ai bonus speciali il 17 gennaio, ovunque ti trovi.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>Include:</b>
 • Doppio dei PE dalle Lotte Dynamax
 • Una ricerca a tempo che avrà come ricompensa 6.400 particelle Dynamax, 25.000 PE e un Fungomax
@@ -63981,10 +64013,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for it-IT
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for it-IT
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: PIOGGIA DI METEORE
@@ -121780,8 +121812,14 @@ TEXT: Frequenza di aggiornamento impostata su alta.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Frequenza di aggiornamento impostata su bassa.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Ricorda l'ultima Poké Ball usata
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: Il tipo di Poké Ball usato più di recente sarà selezionato automaticamente all'inizio del tuo prossimo incontro con un Pokémon.

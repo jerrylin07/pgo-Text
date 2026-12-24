@@ -37467,6 +37467,9 @@ TEXT: обменянные
 RESOURCE ID: filter_key_year
 TEXT: год
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: фон
 
@@ -53933,6 +53936,18 @@ TEXT: Премиум-Квест на Время Гигантамакс-Инте
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Билет: День Битв Макс: Гигантамакс-Интелеон
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Особое Событие Битва Макс: Гигантамакс-Интелеон
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Бонусы Билета на Особое Событие Битва Макс: Гигантамакс-Интелеон
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Премиум-Квест на Время Особое Событие: Гигантамакс-Интелеон
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Билет: Особое Событие Битва Макс: Гигантамакс-Интелеон
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">этот сайт</a>.
 
@@ -53946,6 +53961,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_details
 TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам 5 декабря, вне зависимости от твоего местонахождения.
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Включает:</b>
+• 2× XP в Битвах Макс
+• Квест на Время с такими наградами, как 6400 Частиц Макс, 25 000 XP и Гриб Макс
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Чтобы узнать больше, посети <a href="https://pokemongo.com/news/gmax-inteleon-returns">этот сайт</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Гигантамакс-Интелеон появляется в Битвах Макс
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Билет, дающий доступ к специальным бонусам 17 января 2027 с 14:00 до 17:00 по местному времени, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Этот билет активируется автоматически, чтобы дать тебе доступ к специальным бонусам 17 января, вне зависимости от твоего местонахождения.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>Включает:</b>
 • 2× XP в Битвах Макс
 • Квест на Время с такими наградами, как 6400 Частиц Макс, 25 000 XP и Гриб Макс
@@ -57546,7 +57578,7 @@ RESOURCE ID: journal_received_fitness_rewards_distance
 TEXT: Received {0} items from Weekly Adventure Sync Rewards for walking {1:0.#} {2}!
 
 RESOURCE ID: journal_received_raid_ticket
-TEXT: Ты получил приглашение на участие в EX-рейде в Гиме {0}.
+TEXT: Было получено приглашение на участие в EX-Рейде в Гиме {0}.
 
 RESOURCE ID: journal_route_complete
 TEXT: Маршрут пройден!
@@ -63824,10 +63856,10 @@ at SHA bacc02371739993984570a6f5b31a993cf3b031b
 Pipeline 498004, job 4265729
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for ru-RU
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for ru-RU
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: МЕТЕОРИТНЫЙ ПОТОК
@@ -121607,8 +121639,14 @@ TEXT: Частота Обновления Экрана изменена на В�
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Частота Обновления Экрана изменена на Низкую.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Запомнить последний использованный Поке-Болл
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: Тип Поке-Болла, использованного при последнем броске, будет автоматически выбран в начале следующей встречи с Покемоном.

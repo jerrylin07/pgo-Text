@@ -37615,6 +37615,9 @@ TEXT: 交換
 RESOURCE ID: filter_key_year
 TEXT: year
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: 背卡
 
@@ -53990,6 +53993,18 @@ TEXT: 超極巨化千面避役特級限時調查
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: 千面避役（超極巨化）極巨對戰日入場券
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: 超極巨化千面避役特別極巨對戰活動
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: 超極巨化千面避役特別極巨對戰活動入場券獎勵
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: 超極巨化千面避役特別活動特級限時調查
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: 超極巨化千面避役特別極巨對戰活動入場券
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: 詳情請至<a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">網站</a>確認
 
@@ -54004,6 +54019,23 @@ TEXT: 入場券將會自動啟動。不論你身在何處，都可以在當地�
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
 TEXT: <b>可獲得的獎勵</b>
+・在極巨對戰獲勝時XP變成2倍
+・完成後即可獲得6400極巨粒子、25000XP及1個極巨菇菇的限時調查課題
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: 詳情請至<a href="https://pokemongo.com/news/gmax-inteleon-returns">網站</a>確認
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: 超極巨化的千面避役在極巨對戰中出現了
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: 只要擁有這張入場券，不論你身在何處，都能在當地時間2027年1月17日14:00～17:00領取特別的獎勵。
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: 入場券將會自動啟動。不論你身在何處，都能在當地時間1月17日領取特別的獎勵。
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
+TEXT: <b>可獲得的獎勵：</b>
 ・在極巨對戰獲勝時XP變成2倍
 ・完成後即可獲得6400極巨粒子、25000XP及1個極巨菇菇的限時調查課題
 
@@ -63890,10 +63922,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for zh-TW
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for zh-TW
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: 流星雨
@@ -121860,8 +121892,14 @@ TEXT: 已將更新率設定為「高」
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: 已將更新率設定為「低」
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: 記得最後使用的精靈球
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: 在下次捕捉寶可夢時會自動顯示上次最後投出的精靈球

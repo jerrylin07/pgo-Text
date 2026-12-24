@@ -35257,6 +35257,9 @@ TEXT: takaslanan
 RESOURCE ID: filter_key_year
 TEXT: yıl
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: arkaplan
 
@@ -51639,6 +51642,18 @@ TEXT: Gigantamaks Inteleon Premium Süreli Araştırması
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Gigantamaks Inteleon Maksi Maç Günü Bileti
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Gigantamaks Inteleon Özel Maksi Maç Etkinliği
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Gigantamaks Inteleon Özel Maksi Maç Etkinliği Bileti Bonusları
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Gigantamaks Inteleon Özel Etkinlik Premium Süreli Araştırması
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Gigantamaks Inteleon Özel Maksi Maç Etkinliği Bileti
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Ayrıntıları <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">internet sitemizden</a> öğrenebilirsiniz.
 
@@ -51652,6 +51667,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_details
 TEXT: Bu bilet 5 Aralık’ta geçerli olacak özel bonuslara dilediğiniz yerden hak kazanabilmeniz için otomatik olarak etkinleştirilecek.
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Şu bonusları içerir:</b>
+• Maksi Maçlardan 2× TP
+• 6400 Maksi Parçacık, 25.000 TP ve bir Maksi Mantar kazandıran süreli araştırma
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Ayrıntıları <a href="https://pokemongo.com/news/gmax-inteleon-returns">internet sitemizden</a> öğrenebilirsiniz.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Gigantamaks Inteleon Maksi Maçlarda ortaya çıkıyor
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: 17 Ocak 2027’de, yerel saatle 14.00-17.00 arasında geçerli olacak özel bonuslara dilediğiniz yerden hak kazanmanıza olanak tanıyan bir bilet.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Bu bilet 17 Ocak tarihinde geçerli olacak özel bonuslara dilediğiniz yerden hak kazanabilmeniz için otomatik olarak etkinleştirilecek.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>Şu bonusları içerir:</b>
 • Maksi Maçlardan 2× TP
 • 6400 Maksi Parçacık, 25.000 TP ve bir Maksi Mantar kazandıran süreli araştırma
@@ -61511,10 +61543,10 @@ at SHA 413df5befdbe0d00a543f8a142221526d63b719a
 Pipeline 834428, job 8736424
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for tr-TR
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for tr-TR
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEOR YAĞMURU
@@ -119089,8 +119121,14 @@ TEXT: Yenileme Hızı "Yüksek" olarak güncellendi.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Yenileme Hızı "Düşük" olarak güncellendi.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Son Kullanılan Poké Topunu Hatırla
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: En son kullanılan Poké Topu türü bir sonraki Pokémon karşılaşmasının başında otomatik olarak seçilir.

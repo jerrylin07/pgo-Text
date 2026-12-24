@@ -37957,6 +37957,9 @@ TEXT: Getauscht
 RESOURCE ID: filter_key_year
 TEXT: Jahr
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: Hintergrund
 
@@ -54421,6 +54424,18 @@ TEXT: Befristete Premium-Forschung: Gigadynamax-Intelleon
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Ticket: Dyna-Kampftag mit Gigadynamax-Intelleon
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Besonderes Dyna-Kampf-Event mit Gigadynamax-Intelleon
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Ticket-Boni: Besonderes Dyna-Kampf-Event mit Gigadynamax-Intelleon
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Befristete Premium-Forschung: Spezial-Event mit Gigadynamax-Intelleon
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Ticket: Besonderes Dyna-Kampf-Event mit Gigadynamax-Intelleon
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">Website</a>.
 
@@ -54434,6 +54449,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_details
 TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zu besonderen Boni am 5. Dezember (wo immer du dich befindest).
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Enthält:</b>
+• 2× EP aus Dyna-Kämpfen
+• Befristete Forschung, die dich mit 6400 Dyna-Partikeln, 25 000 EP und einem Dyna-Pilz belohnt.
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Weitere Infos findest du auf der <a href="https://pokemongo.com/news/gmax-inteleon-returns">Website</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Gigadynamax-Intelleon erscheint in Dyna-Kämpfen
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Ein Ticket für den Zugang zu besonderen Boni am 17. Januar 2027 von 14:00 bis 17:00 Uhr Ortszeit (wo immer du dich befindest).
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Dieses Ticket aktiviert sich automatisch und gewährt dir Zugang zu besonderen Boni am 17. Januar (wo immer du dich befindest).
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>Enthält:</b>
 • 2× EP aus Dyna-Kämpfen
 • Befristete Forschung, die dich mit 6400 Dyna-Partikeln, 25 000 EP und einem Dyna-Pilz belohnt.
@@ -63868,7 +63900,7 @@ RESOURCE ID: mega_evolve_instructions_multiform_raid_help
 TEXT: {0}, die in Super-Mega-Raids gefangen werden, haben erhöhte Mega-Level und benötigen keine Mega-Energie für die Mega-Entwicklung.
 
 RESOURCE ID: mega_evolve_instructions_raid_help
-TEXT: {0}, die in Super-Mega-Raids gefangen werden, haben bereits mindestens 1 Mega-Level freigeschaltet und benötigen keine Mega-Energie für die Mega-Entwicklung.
+TEXT: {0}, die in Super-Mega-Raids gefangen werden, können mindestens 1 Mega-Level freigeschaltet haben und benötigen keine Mega-Energie für die Mega-Entwicklung.
 
 RESOURCE ID: mega_evolve_lobby_callout
 TEXT: Mega-Entwicklung verfügbar
@@ -64316,10 +64348,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for de-DE
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for de-DE
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: METEORSCHAUER
@@ -85939,10 +85971,10 @@ RESOURCE ID: primal_evolve_instructions_multiform
 TEXT: Löse die Protomorphose aus für zusätzliche Bonbons und erhöhte WP.
 
 RESOURCE ID: primal_evolve_instructions_multiform_raid_help
-TEXT: {0}, die in Super-Proto-Raids gefangen werden, haben bereits mindestens 1 Proto-Level freigeschaltet und benötigen keine Proto-Energie für die Protomorphose.
+TEXT: {0}, die in Super-Proto-Raids gefangen werden, können mindestens 1 Proto-Level freigeschaltet haben und benötigen keine Proto-Energie für die Protomorphose.
 
 RESOURCE ID: primal_evolve_instructions_raid_help
-TEXT: {0}, die in Super-Proto-Raids gefangen werden, haben bereits mindestens 1 Proto-Level freigeschaltet und benötigen keine Proto-Energie für die Protomorphose.
+TEXT: {0}, die in Super-Proto-Raids gefangen werden, können mindestens 1 Proto-Level freigeschaltet haben und benötigen keine Proto-Energie für die Protomorphose.
 
 RESOURCE ID: primal_evolve_preview_first_time
 TEXT: Nachdem du bei einem Pokémon zum ersten Mal die Protomorphose ausgelöst hast, kannst du bei ihm nach einer Ruhephase die Protomorphose ohne Proto-Energie erneut auslösen.
@@ -122121,8 +122153,14 @@ TEXT: Aktualisierungsrate auf „Hoch“ aktualisiert.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Aktualisierungsrate auf „Niedrig“ aktualisiert.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Zuletzt benutzten Pokéball merken
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: Der Pokéball-Typ, den du zuletzt benutzt hast, wird zu Beginn deiner nächsten Pokémon-Begegnung automatisch ausgewählt.

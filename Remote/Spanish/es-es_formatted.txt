@@ -38051,6 +38051,9 @@ TEXT: intercambiados
 RESOURCE ID: filter_key_year
 TEXT: year
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: fondo
 
@@ -54502,6 +54505,18 @@ TEXT: Investigación temporal prémium de Inteleon Gigamax
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Entrada: Día de Combates Max de Inteleon Gigamax
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Evento especial de Combates Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Bonus de la entrada del Evento especial de Combates Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Investigación temporal prémium del Evento especial de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Entrada del Evento especial de Combates Max de Inteleon Gigamax
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">sitio web</a>.
 
@@ -54515,6 +54530,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_details
 TEXT: Esta entrada se activará automáticamente para darte acceso a los bonus especiales el 5 de diciembre, estés donde estés.
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Incluye:</b>
+• Doble de PX por ganar en Combates Max
+• Una investigación temporal que tiene como recompensas 6400 Partículas Max, 25 000 PX y una Maxiseta
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/gmax-inteleon-returns">sitio web</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Inteleon Gigamax está apareciendo en los Combates Max
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Una entrada para acceder a bonus especiales el 17 de enero de 2027 de 14:00 a 17:00 en tu hora local, estés donde estés.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Esta entrada se activará automáticamente para darte acceso a bonus especiales el 17 de enero, estés donde estés.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>Incluye:</b>
 • Doble de PX por ganar en Combates Max
 • Una investigación temporal que tiene como recompensas 6400 Partículas Max, 25 000 PX y una Maxiseta
@@ -64400,10 +64432,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for es-ES
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for es-ES
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEORITOS
@@ -122199,8 +122231,14 @@ TEXT: Se ha configurado la frecuencia de actualización a Alto.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Se ha configurado la frecuencia de actualización a Bajo.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Recordar última Poké Ball empleada
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: El tipo de Poké Ball que usaste la última vez se seleccionará automáticamente al inicio de tu próximo encuentro con Pokémon.

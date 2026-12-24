@@ -15387,7 +15387,7 @@ RESOURCE ID: badge_type_dragon_value_format
 TEXT: N0
 
 RESOURCE ID: badge_type_electric_title
-TEXT: นักดนตรีร็อก
+TEXT: กลุ่มไฟฟ้า
 
 RESOURCE ID: badge_type_electric_value_format
 TEXT: N0
@@ -15441,7 +15441,7 @@ RESOURCE ID: badge_type_ice_value_format
 TEXT: N0
 
 RESOURCE ID: badge_type_normal_title
-TEXT: เด็กนักเรียน
+TEXT: เด็กกวดวิชา
 
 RESOURCE ID: badge_type_normal_value_format
 TEXT: N0
@@ -15459,7 +15459,7 @@ RESOURCE ID: badge_type_psychic_value_format
 TEXT: N0
 
 RESOURCE ID: badge_type_rock_title
-TEXT: นักปีนเขา
+TEXT: หนุ่มนักปีนเขา
 
 RESOURCE ID: badge_type_rock_value_format
 TEXT: N0
@@ -15471,7 +15471,7 @@ RESOURCE ID: badge_type_steel_value_format
 TEXT: N0
 
 RESOURCE ID: badge_type_water_title
-TEXT: นักว่ายน้ำ
+TEXT: นักว่ายน้ำชาย
 
 RESOURCE ID: badge_type_water_value_format
 TEXT: N0
@@ -15894,7 +15894,7 @@ RESOURCE ID: battle_day
 TEXT: โกแบตเทิลเดย์
 
 RESOURCE ID: battle_night
-TEXT: โกแบตเทิลไนต์
+TEXT: โกแบตเทิลไนท์
 
 RESOURCE ID: battle_summary
 TEXT: ผลสรุป
@@ -32261,7 +32261,7 @@ RESOURCE ID: defeat_npcs_buddy_plural
 TEXT: เอาชนะผู้ท้าชิง GO Tour {0} คนด้วยคู่หู
 
 RESOURCE ID: defender_bonus_title
-TEXT: โบนัสผู้ป้องกันยิม
+TEXT: โบนัสป้องกันยิม
 
 RESOURCE ID: defender_bonus_header
 TEXT: มีโปเกมอนที่ได้รับมอบหมายอยู่ {0} ตัว
@@ -32273,7 +32273,7 @@ RESOURCE ID: defender_bonus_collect_now
 TEXT: รับทันที!
 
 RESOURCE ID: defender_bonus_nothing_deployed
-TEXT: คุณจำเป็นต้องมอบหมายให้โปเกมอนเฝ้ายิมเพื่อจะได้รับโบนัสผู้ป้องกันยิม
+TEXT: คุณจำเป็นต้องมอบหมายให้โปเกมอนเฝ้ายิมเพื่อจะได้รับโบนัสป้องกันยิม
 
 RESOURCE ID: defense_string_key
 TEXT: พลังป้องกัน
@@ -38119,6 +38119,9 @@ TEXT: แลกเปลี่ยน
 
 RESOURCE ID: filter_key_year
 TEXT: ปี
+
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
 
 RESOURCE ID: filter_key_any_background
 TEXT: พื้นหลัง
@@ -57012,6 +57015,18 @@ TEXT: งานวิจัยแบบจำกัดเวลาพรีเ�
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: ตั๋ว "วันแบตเทิลแมกซ์อินเทเลียนกิกะแมกซ์"
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: อีเวนต์แบตเทิลแมกซ์พิเศษอินเทเลียนกิกะแมกซ์
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: โบนัสตั๋ว "อีเวนต์แบตเทิลแมกซ์พิเศษอินเทเลียนกิกะแมกซ์"
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: งานวิจัยแบบจำกัดเวลาพรีเมียม: อีเวนต์พิเศษอินเทเลียนกิกะแมกซ์
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: ตั๋ว "อีเวนต์แบตเทิลแมกซ์พิเศษอินเทเลียนกิกะแมกซ์"
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">เว็บไซต์</a>นี้
 
@@ -57030,6 +57045,28 @@ TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
 ตามเวลาท้องถิ่นทั่วโลก
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>สิ่งที่จะได้รับ:</b>
+- 2× XP เมื่อแบตเทิลแมกซ์เสร็จสิ้น
+- งานวิจัยแบบจำกัดเวลาที่มีรางวัลเป็น 6,400 อนุภาคแมกซ์, 25,000 XP และไดมัชรูม
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: ตรวจสอบรายละเอียดได้ที่<a href="https://pokemongo.com/news/gmax-inteleon-returns">เว็บไซต์</a>นี้
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: อินเทเลียนกิกะแมกซ์ปรากฏตัวในแบตเทิลแมกซ์
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษในวันที่
+17 มกราคม 2027 เวลา 14:00-17:00 น.
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: ตั๋วสำหรับรับโบนัสพิเศษ
+ในวันที่ 17 มกราคม
+คุณจะสามารถเข้าร่วมได้โดยอัตโนมัติ
+ตามเวลาท้องถิ่นทั่วโลก
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>สิ่งที่จะได้รับ:</b>
 - 2× XP เมื่อแบตเทิลแมกซ์เสร็จสิ้น
 - งานวิจัยแบบจำกัดเวลาที่มีรางวัลเป็น 6,400 อนุภาคแมกซ์, 25,000 XP และไดมัชรูม
@@ -68724,10 +68761,10 @@ at SHA da71d231c41a4d4f7aef0d6fd71061652ff15a0a
 Pipeline 441624, job 3600523
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for th-TH
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for th-TH
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: ฝนดาวตก
@@ -87927,7 +87964,7 @@ RESOURCE ID: pokemon_info_caught_quest_referral
 TEXT: จับได้จากการทำภารกิจเชิญชวนเพื่อนสำเร็จ
 
 RESOURCE ID: pokemon_info_caught_quest_stamp
-TEXT: จับจากภารกิจความก้าวหน้าในงานวิจัย
+TEXT: จับจากความก้าวหน้าในงานวิจัย
 
 RESOURCE ID: pokemon_info_caught_quest_story
 TEXT: จับจากภารกิจงานวิจัยพิเศษ
@@ -94818,7 +94855,7 @@ RESOURCE ID: quest_catch_pokemon_legendary_singular
 TEXT: จับโปเกมอนในตำนาน
 
 RESOURCE ID: quest_catch_pokemon_legendary_ultra_beast_singular
-TEXT: จับโปเกมอนในตำนานหรืออัลตราบีสต์
+TEXT: จับโปเกมอนในตำนานหรืออัลตร้าบีสต์
 
 RESOURCE ID: quest_catch_pokemon_party_plural
 TEXT: จับโปเกมอน {0} ตัว ระหว่างเล่นแบบปาร์ตี้
@@ -132821,7 +132858,7 @@ TEXT: ตั้งค่าให้สามารถถ่ายโอน
 RESOURCE ID: settings_legendary_multi_selection_confirmation_description
 TEXT: เมื่อเปิดการตั้งค่านี้ จะสามารถถ่ายโอน
 โปเกมอนในตำนาน โปเกมอนมายาบางส่วน
-และอัลตราบีสต์ได้
+และอัลตร้าบีสต์ได้
 เมื่อดำเนินการถ่ายโอนโปเกมอน
 ให้ศาสตราจารย์วิลโลว์แล้ว
 จะไม่สามารถยกเลิกได้
@@ -133010,8 +133047,14 @@ TEXT: ตั้งค่าอัตราการรีเฟรชเป็�
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: ตั้งค่าอัตราการรีเฟรชเป็นต่ำแล้ว
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: จดจำมอนสเตอร์บอลล่าสุดที่เลือก
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: มอนสเตอร์บอลที่ใช้ล่าสุดจะถูกเลือกโดยอัตโนมัติ

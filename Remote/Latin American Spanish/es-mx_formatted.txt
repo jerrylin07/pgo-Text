@@ -1259,7 +1259,7 @@ RESOURCE ID: app_requires_location_message
 TEXT: Pokémon GO requiere permisos de ubicación para jugar. Ve a la configuración de tu dispositivo para activar los permisos de ubicación.
 
 RESOURCE ID: app_store_age_level_mismatch
-TEXT: Please create a child account with the login provider.
+TEXT: Crea una cuenta de menor con el proveedor de inicio de sesión.
 
 RESOURCE ID: apple_encounters_evo_item_drop_bonus
 TEXT: Será más probable que los Pokémon que aparezcan al tocar las manzanas tengan objetos de evolución de Applin
@@ -35346,6 +35346,9 @@ TEXT: intercambiados
 RESOURCE ID: filter_key_year
 TEXT: año
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: fondo
 
@@ -51696,6 +51699,18 @@ TEXT: Investigación Temporal Prémium de Inteleon Gigamax
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Entrada: Día de Combates Max de Inteleon Gigamax
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Evento especial de Combates Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Bonificaciones de la entrada del Evento especial de Combates Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Investigación Temporal Prémium del Evento especial de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Entrada del Evento especial de Combates Max de Inteleon Gigamax
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">sitio web</a>.
 
@@ -51711,6 +51726,23 @@ TEXT: Esta entrada se activará automáticamente para darte acceso a las bonific
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
 TEXT: <b>Incluye:</b>
 • 2× EXP en los combates Max
+• Una Investigación Temporal que tiene como recompensas 6,400 Partículas Max, 25,000 EXP y un Maxihongo
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Para obtener más información, visita el <a href="https://pokemongo.com/news/gmax-inteleon-returns">sitio web</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Inteleon Gigamax está apareciendo en los combates Max
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Una entrada para acceder a bonificaciones especiales el 17 de enero de 2027 de 2:00 p. m. a 5:00 p. m. en tu hora local, estés donde estés.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Esta entrada se activará automáticamente para darte acceso a las bonificaciones especiales el 17 de enero, estés donde estés.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
+TEXT: <b>Incluye:</b>
+• 2× EXP por ganar en combates Max
 • Una Investigación Temporal que tiene como recompensas 6,400 Partículas Max, 25,000 EXP y un Maxihongo
 
 RESOURCE ID: into_depths_event_name
@@ -61516,10 +61548,10 @@ at SHA 0b3915937aff7
 Pipeline 2177475, job 26434025
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for es-MX
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for es-MX
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: LLUVIA DE METEOROS
@@ -118567,8 +118599,14 @@ TEXT: Se configuró la frecuencia de actualización a Alta.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Se configuró la frecuencia de actualización a Baja.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Recordar última Pokébola empleada
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: El tipo de Pokébola que usaste la última vez se seleccionará automáticamente al inicio de tu próximo encuentro con Pokémon.

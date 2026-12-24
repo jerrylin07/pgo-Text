@@ -35083,6 +35083,9 @@ TEXT: ट्रेड किये गए
 RESOURCE ID: filter_key_year
 TEXT: साल
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: बैकग्राउंड
 
@@ -51440,6 +51443,18 @@ TEXT: जायगैंटामैक्स इंटेलयिन प्र
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल डे टकिट
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: जायगैंटामैक्स इंटेलयिन स्पेशल मैक्स बैटल इवेंट
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: जायगैंटामैक्स इंटेलयिन स्पेशल मैक्स बैटल इवेंट टकिट बोनस
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: जायगैंटामैक्स इंटेलयिन स्पेशल इवेंट प्रीमयिम सीमति समय वाली रसिर्च
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: जायगैंटामैक्स इंटेलयिन स्पेशल मैक्स बैटल इवेंट टकिट
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">वेबसाइट</a> पर जाएँ।
 
@@ -51456,6 +51471,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_rewards
 TEXT: <b>शामलि रविॉर्ड -</b>
 • मैक्स बैटल से 2× XP
 • सीमति समय वाली रसिर्च जो 6,400 मैक्स पार्टकिल, 25,000 XP, और एक मैक्स मशरूम देगी
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: अधकि जानकारी की लिए <a href="https://pokemongo.com/news/gmax-inteleon-returns">वेबसाइट</a> पर जाएँ।
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: जायगैंटामैक्स इंटेलयिन मैक्स बैटल में दखिीई दे रहे हैं
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: स्थानीय समयानुसार, 17 जनवरी, 2027 को दुपहर 2:00 बजे से लेकर शाम 5:00 बजे तक स्पेशल बोनस को ऐक्सेस करने की टकिट।
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: यह टकिट 17 जनवरी को अपने आप ऐक्टविेट होकर, आपको स्पेशल बोनस का ऐक्सेस देगी।
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
+TEXT: <b>शामलि -</b>
+• मैक्स बैटल से 2× XP
+• 6,400 मैक्स पार्टकिल, 25,000 XP, और एक मैक्स मशरूम देने वाली सीमति समय वाली रसिर्च
 
 RESOURCE ID: into_depths_event_name
 TEXT: गुफाओं की गहराई में
@@ -61288,10 +61320,10 @@ at SHA 12701f1c07ae7f07a5d50583f697320977df7988
 Pipeline 1139111, job 13470914
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for hi-IN
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for hi-IN
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: मीटयिोर शावर
@@ -118873,8 +118905,14 @@ TEXT: रफ़्रिेश रेट "अधकि" पर सेट कर 
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: रफ़्रिेश रेट "कम" पर सेट कर दयिा गया।
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Remember Last-Used Poké Ball
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: The type of Poké Ball you last used will be automatically selected at the beginning of your next Pokémon encounter.

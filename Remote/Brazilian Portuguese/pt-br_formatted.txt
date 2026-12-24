@@ -15898,10 +15898,10 @@ RESOURCE ID: batch_transfer_unique_mega_level_pokemon
 TEXT: {0} Pokémon com Meganível
 
 RESOURCE ID: batch_transfer_unique_mega_level_pokemon_plural
-TEXT: {0} Meganível ou Nível Primitivo
+TEXT: {0} com Meganível ou Nível Primitivo
 
 RESOURCE ID: batch_transfer_unique_mega_level_pokemon_singular
-TEXT: {0} Meganível ou Nível Primitivo
+TEXT: {0} com Meganível ou Nível Primitivo
 
 RESOURCE ID: batch_transfer_unique_not_included
 TEXT: Você não selecionou nenhum Pokémon Lendário, Mítico ou de evento.
@@ -37682,6 +37682,9 @@ TEXT: Trocado
 RESOURCE ID: filter_key_year
 TEXT: year
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: fundo
 
@@ -54124,6 +54127,18 @@ TEXT: Pesquisa Temporária Premium de Inteleon Gigamax
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Ingresso para o Dia de Batalhas Max: Inteleon Gigamax
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Evento Especial de Batalhas Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Bônus do Ingresso do Evento Especial de Batalhas Max de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Pesquisa Temporária Premium do Evento Especial de Inteleon Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Ingresso do Evento Especial de Batalhas Max de Inteleon Gigamax
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">site</a>.
 
@@ -54137,6 +54152,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_details
 TEXT: Este ingresso será ativado automaticamente para lhe garantir acesso a bônus especiais em 5 de dezembro, de onde você estiver.
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Inclui:</b>
+• 2× PE de Batalhas Max
+• Pesquisa Temporária que concede 6.400 Partículas Max, 25.000 PE e 1 Cogumelo Max
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Para mais informações, visite o <a href="https://pokemongo.com/news/gmax-inteleon-returns">site</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Inteleon Gigamax está aparecendo em Batalhas Max
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Um ingresso para acessar bônus especiais em 17 de janeiro de 2027, das 14h às 17h do seu horário local, de onde você estiver.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Este ingresso será ativado automaticamente para lhe garantir acesso a bônus especiais em 17 de janeiro, de onde você estiver.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>Inclui:</b>
 • 2× PE de Batalhas Max
 • Pesquisa Temporária que concede 6.400 Partículas Max, 25.000 PE e 1 Cogumelo Max
@@ -64023,10 +64055,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for pt-BR
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for pt-BR
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: CHUVA DE METEOROS
@@ -121822,8 +121854,14 @@ TEXT: Taxa de atualização alterada para Alta.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Taxa de atualização alterada para Baixa.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Lembrar da última Poké Bola usada
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: O tipo de Poké Bola que você usou por último será selecionado automaticamente no início do seu próximo encontro com Pokémon.
@@ -123027,7 +123065,7 @@ RESOURCE ID: single_transfer_special_background_pokemon
 TEXT: Fundo Especial
 
 RESOURCE ID: single_transfer_unique_mega_level_pokemon
-TEXT: Meganível ou Nível Primitivo
+TEXT: Com Meganível ou Nível Primitivo
 
 RESOURCE ID: single_transfer_xxl_pokemon
 TEXT: XXL

@@ -37626,6 +37626,9 @@ TEXT: échangé
 RESOURCE ID: filter_key_year
 TEXT: year
 
+RESOURCE ID: filter_key_100_percent
+TEXT: 100%
+
 RESOURCE ID: filter_key_any_background
 TEXT: fond
 
@@ -54073,6 +54076,18 @@ TEXT: Étude ponctuelle premium Lézargus Gigamax
 RESOURCE ID: inteleon_gmax_2026_ticket_title
 TEXT: Ticket pour la Journée Combat Dynamax Lézargus Gigamax
 
+RESOURCE ID: inteleon_gmax_2027_event_title
+TEXT: Évènement spécial Combat Dynamax Lézargus Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_premium_title
+TEXT: Bonus du ticket de l’Évènement spécial Combat Dynamax Lézargus Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_research_title
+TEXT: Étude ponctuelle premium Évènement spécial Lézargus Gigamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_title
+TEXT: Bonus du ticket de l’Évènement spécial Combat Dynamax Lézargus Gigamax
+
 RESOURCE ID: inteleon_gmax_2026_details_link
 TEXT: Pour plus d’informations, rends-toi sur le <a href="https://pokemongo.com/news/gigantamax-inteleon-max-battle-day-2026">site Web</a>.
 
@@ -54086,6 +54101,23 @@ RESOURCE ID: inteleon_gmax_2026_ticket_details
 TEXT: Ce ticket s’activera automatiquement pour te donner accès à des bonus spéciaux le 5 décembre, où que tu sois.
 
 RESOURCE ID: inteleon_gmax_2026_ticket_rewards
+TEXT: <b>Donne accès aux bonus suivants :</b>
+• 2 fois plus de PX pour chaque Combat Dynamax remporté
+• Une Étude ponctuelle qui offre en récompense 6 400 Particules Max, 25 000 PX et un Maxi Champi
+
+RESOURCE ID: inteleon_gmax_2027_details_link
+TEXT: Tous les détails sont sur le <a href="https://pokemongo.com/news/gmax-inteleon-returns">site Web</a>.
+
+RESOURCE ID: inteleon_gmax_2027_gmax_boss
+TEXT: Lézargus Gigamax apparaît dans les Combats Dynamax
+
+RESOURCE ID: inteleon_gmax_2027_ticket_description
+TEXT: Un ticket pour accéder à des bonus spéciaux le 17 janvier 2027 de 14h à 17h, heures locales, où que tu sois.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_details
+TEXT: Ce ticket s’activera automatiquement pour te donner accès à des bonus spéciaux le 17 janvier, où que tu sois.
+
+RESOURCE ID: inteleon_gmax_2027_ticket_rewards
 TEXT: <b>Donne accès aux bonus suivants :</b>
 • 2 fois plus de PX pour chaque Combat Dynamax remporté
 • Une Étude ponctuelle qui offre en récompense 6 400 Particules Max, 25 000 PX et un Maxi Champi
@@ -63968,10 +64000,10 @@ at SHA 4d4f3e80cc7fb911006bd14d198c9831ef66d005
 Pipeline 339838, job 2672172
 
 RESOURCE ID: metadata_patch
-TEXT: Built at 2026-12-19T01:20:59.871785+00:00 for fr-FR
-at SHA b332b518703
-Pipeline 4221262, job 62165142
-Patch from: 0.441.2-SHA-3e3a27a3-RC1, 0.443.0-SHA-cad92a35-RC3
+TEXT: Built at 2026-12-24T00:10:48.547879+00:00 for fr-FR
+at SHA aada6c0ccff
+Pipeline 4233010, job 62309314
+Patch from: 0.443.0-SHA-4b5dc6c3-RC6, 0.441.2-SHA-3e3a27a3-RC1, 0.445.0-SHA-3e48afca-RC1
 
 RESOURCE ID: meteor_title_1
 TEXT: PLUIE DE MÉTÉORES
@@ -121763,8 +121795,14 @@ TEXT: Fréquence de rafraîchissement maintenant élevée.
 RESOURCE ID: settings_refresh_rate_updated_low
 TEXT: Fréquence de rafraîchissement maintenant faible.
 
+RESOURCE ID: settings_remember_last_berry
+TEXT: Remember Last-Used Berry
+
 RESOURCE ID: settings_remember_last_pokeball
 TEXT: Garder en mémoire la dernière Poké Ball utilisée
+
+RESOURCE ID: settings_remember_last_berry_tip
+TEXT: The type of berry you last used will be automatically selected at the beginning of your next Pokémon encounter.
 
 RESOURCE ID: settings_remember_last_pokeball_tip
 TEXT: Le type de Poké Ball que tu as utilisée en dernier sera automatiquement sélectionné au début de ta prochaine rencontre avec un Pokémon.
